@@ -22,13 +22,13 @@ jobs:
           xcode-version: latest-stable
       - name: Build OpenEmu
         working-directory: ${{github.workspace}}
-        run: xcodebuild -workspace "OpenEmu.xcworkspace" -scheme "OpenEmu" -configuration Release -sdk macosx -destination 'platform=macOS,arch=arm64' -derivedDataPath DerivedData ARCHS=arm64 EXCLUDED_ARCHS='x86_64' MACOSX_DEPLOYMENT_TARGET=12.0 CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES
+        run: xcodebuild -workspace "OpenEmu.xcworkspace" -scheme "OpenEmu" -configuration Release -sdk macosx -destination 'platform=macOS,arch=arm64' -derivedDataPath DerivedData ARCHS=arm64 EXCLUDED_ARCHS='x86_64' MACOSX_DEPLOYMENT_TARGET=27.0 CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES
       - name: Zip OpenEmu
         working-directory: ${{github.workspace}}/DerivedData/Build/Products/Release/
         run: zip -y -r OpenEmu.zip OpenEmu.app
       - name: Build OpenEmu Experimental
         working-directory: ${{github.workspace}}
-        run: xcodebuild -workspace "OpenEmu.xcworkspace" -scheme "OpenEmu (Experimental)" -configuration Release -sdk macosx -destination 'platform=macOS,arch=arm64' -derivedDataPath DerivedData ARCHS=arm64 EXCLUDED_ARCHS='x86_64' MACOSX_DEPLOYMENT_TARGET=12.0 CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES
+        run: xcodebuild -workspace "OpenEmu.xcworkspace" -scheme "OpenEmu (Experimental)" -configuration Release -sdk macosx -destination 'platform=macOS,arch=arm64' -derivedDataPath DerivedData ARCHS=arm64 EXCLUDED_ARCHS='x86_64' MACOSX_DEPLOYMENT_TARGET=27.0 CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES
       - name: Zip OpenEmu Experimental
         working-directory: ${{github.workspace}}/DerivedData/Build/Products/Release/
         run: zip -y -r OpenEmu-experimental.zip OpenEmu.app

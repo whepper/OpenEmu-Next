@@ -28,7 +28,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 SPARKLE_NAMESPACE = "http://www.andymatuschak.org/xml-namespaces/sparkle"
-DEFAULT_MINIMUM_SYSTEM_VERSION = "12.0"
+DEFAULT_MINIMUM_SYSTEM_VERSION = "27.0"
 DEFAULT_REPOSITORY = "whepper/OpenEmu-Next"
 DEFAULT_TAG = "cores"
 

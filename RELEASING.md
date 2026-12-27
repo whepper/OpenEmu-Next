@@ -89,7 +89,7 @@ The rolling `cores` prerelease contains:
 - `<slug>_appcast.xml`: one Sparkle-style appcast per core with enclosure
   pointing at the arm64 zip, `sparkle:version` from `CFBundleVersion`,
   `sparkle:shortVersionString` when `CFBundleShortVersionString` is present, and
-  `sparkle:minimumSystemVersion` from `LSMinimumSystemVersion` (default `12.0`).
+  `sparkle:minimumSystemVersion` from `LSMinimumSystemVersion` (default `27.0`).
 - `<slug>_<version>.zip`: each `.oecoreplugin` packaged with
   `ditto -c -k --sequesterRsrc --keepParent` so the plugin bundle is at the
   archive root, as expected by `CoreDownload`.
@@ -154,7 +154,7 @@ The `Release` workflow:
 2. Writes the resolved app version/build into `OpenEmu-Info.plist` before
    building.
 3. Builds the Release arm64 app and all cores with the `OpenEmu + Cores` scheme
-   using `MACOSX_DEPLOYMENT_TARGET=12.0` and ad-hoc signing
+   using `MACOSX_DEPLOYMENT_TARGET=27.0` and ad-hoc signing
    (`CODE_SIGN_IDENTITY=-`).
 4. Runs `Scripts/generate_core_feed.py` against
    `DerivedData/Build/Products/Release` into `dist/cores`, validating 18

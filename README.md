@@ -44,7 +44,7 @@ Minimum Requirements
 
 Apple Silicon Mac (arm64)
 
-macOS 12.0
+macOS 27.0
 
 Building requires a current Xcode release on an Apple Silicon Mac.
 
