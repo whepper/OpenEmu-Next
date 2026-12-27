@@ -25,11 +25,27 @@
 import Foundation
 import OpenEmuSystem
 
+protocol GameInfoDatabase: AnyObject {
+    func executeQuery(_ sql: String) throws -> [[String : Any]]
+}
+
+extension OpenVGDB: GameInfoDatabase {}
+extension SQLiteDatabase: GameInfoDatabase {}
+
 final class GameInfoHelper {
     
     static let shared = GameInfoHelper()
     
-    var database: OpenVGDB? {
+    private let databaseOverride: GameInfoDatabase?
+    
+    init(databaseOverride: GameInfoDatabase? = nil) {
+        self.databaseOverride = databaseOverride
+    }
+    
+    var database: GameInfoDatabase? {
+        if let databaseOverride {
+            return databaseOverride
+        }
         return OpenVGDB.shared.isAvailable ? OpenVGDB.shared : nil
     }
     

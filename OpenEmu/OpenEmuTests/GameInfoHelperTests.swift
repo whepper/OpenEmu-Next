@@ -23,12 +23,71 @@
 // SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 import XCTest
+import SQLite3
 @testable import OpenEmu
+
+private enum GameInfoHelperTestFixture {
+    
+    static let databaseURL = FileManager.default.temporaryDirectory
+        .appendingPathComponent("GameInfoHelperTests-\(UUID().uuidString).sqlite")
+    
+    static func create() throws {
+        var connection: OpaquePointer?
+        guard sqlite3_open(databaseURL.path, &connection) == SQLITE_OK else {
+            let message = connection.flatMap { String(cString: sqlite3_errmsg($0)) } ?? "unknown error"
+            sqlite3_close(connection)
+            throw NSError(domain: "GameInfoHelperTests", code: 1, userInfo: [
+                NSLocalizedDescriptionKey: "Could not create test database: \(message)"
+            ])
+        }
+        defer { sqlite3_close(connection) }
+        
+        let sql = """
+            CREATE TABLE systems (
+                systemoeid TEXT,
+                systemhashless INTEGER,
+                systemheader INTEGER,
+                systemserial TEXT,
+                systemheadersizebytes INTEGER
+            );
+            INSERT INTO systems VALUES ('openemu.system.arcade', 1, 0, '0', 0);
+            INSERT INTO systems VALUES ('openemu.system.saturn', 0, 1, '0', 0);
+            INSERT INTO systems VALUES ('openemu.system.psx', 0, 0, '1', 0);
+            INSERT INTO systems VALUES ('openemu.system.nes', 0, 0, '0', 16);
+            INSERT INTO systems VALUES ('openemu.system.c64', 0, 0, '0', 0);
+            """
+        
+        var errorMessage: UnsafeMutablePointer<CChar>?
+        guard sqlite3_exec(connection, sql, nil, nil, &errorMessage) == SQLITE_OK else {
+            let message = errorMessage.map { String(cString: $0) } ?? "unknown error"
+            sqlite3_free(errorMessage)
+            throw NSError(domain: "GameInfoHelperTests", code: 2, userInfo: [
+                NSLocalizedDescriptionKey: "Could not populate test database: \(message)"
+            ])
+        }
+    }
+    
+    static func remove() {
+        try? FileManager.default.removeItem(at: databaseURL)
+    }
+}
 
 class GameInfoHelperTests: XCTestCase {
     
-    func testROMChecks() {
-        let helper = GameInfoHelper.shared
+    override func setUpWithError() throws {
+        try super.setUpWithError()
+        GameInfoHelperTestFixture.remove()
+        try GameInfoHelperTestFixture.create()
+    }
+    
+    override func tearDownWithError() throws {
+        GameInfoHelperTestFixture.remove()
+        try super.tearDownWithError()
+    }
+    
+    func testROMChecks() throws {
+        let database = try SQLiteDatabase(url: GameInfoHelperTestFixture.databaseURL)
+        let helper = GameInfoHelper(databaseOverride: database)
         
         let arcade = "openemu.system.arcade"
         let saturn = "openemu.system.saturn"
