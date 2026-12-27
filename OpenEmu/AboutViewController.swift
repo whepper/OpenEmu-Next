@@ -52,11 +52,27 @@ final class AboutViewController: NSViewController {
     }
     
     @objc dynamic var appVersion: String {
-        return Bundle.main.infoDictionary!["CFBundleVersion"] as! String
+        let info = Bundle.main.infoDictionary
+        if let shortVersion = info?["CFBundleShortVersionString"] as? String, !shortVersion.isEmpty {
+            return shortVersion
+        }
+        return info?["CFBundleVersion"] as? String ?? ""
     }
     
     @objc dynamic var buildVersion: String {
-        return Bundle.main.infoDictionary!["OEBuildVersion"] as? String ?? ""
+        let info = Bundle.main.infoDictionary
+        let buildNumber = (info?["CFBundleVersion"] as? String)?
+            .trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+        let buildRef = (info?["OEBuildVersion"] as? String)?
+            .trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+        
+        if buildNumber.isEmpty {
+            return buildRef
+        }
+        if buildRef.isEmpty || buildRef == buildNumber {
+            return "Build \(buildNumber)"
+        }
+        return "Build \(buildNumber) · \(buildRef)"
     }
     
     @objc dynamic lazy var specialThanks: NSAttributedString = {
