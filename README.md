@@ -69,6 +69,29 @@ DeSmuME) are not built by OpenEmu Next.
 - macOS 27.0
 - A current Xcode release for building on an Apple Silicon Mac
 
+## Building from Source
+
+Clone the repository and initialize all submodules (including nested
+submodules) with the helper script:
+
+```bash
+git clone https://github.com/whepper/OpenEmu-Next.git
+cd OpenEmu-Next
+./Scripts/init-submodules.sh
+```
+
+Some nested submodules (notably picodrive's `platform/libpicofe` and
+`cpu/cyclone`) use `git@github.com:` SSH URLs. The helper rewrites those URLs
+to HTTPS for the command only, without requiring SSH keys or changing your
+global Git configuration. To initialize manually instead:
+
+```bash
+GIT_CONFIG_COUNT=1 \
+GIT_CONFIG_KEY_0='url.https://github.com/.insteadOf' \
+GIT_CONFIG_VALUE_0='git@github.com:' \
+git submodule update --init --recursive
+```
+
 ## Downloads and Feedback
 
 - Download releases from [GitHub Releases](https://github.com/whepper/OpenEmu-Next/releases).
