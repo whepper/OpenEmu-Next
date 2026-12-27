@@ -297,6 +297,12 @@ extension MainWindowController: LibraryControllerDelegate {
                 else if let error = error as? OEGameDocument.Errors,
                         case OEGameDocument.Errors.noCore = error,
                         !retry {
+                    guard CoreUpdater.remoteUpdatesEnabled else {
+                        DispatchQueue.main.async {
+                            self.presentError(error)
+                        }
+                        return
+                    }
                     // Try downloading the core list before bailing out definitively
                     let alert = OEAlert()
                     alert.messageText = NSLocalizedString("Downloading core list...", comment: "")

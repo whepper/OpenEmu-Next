@@ -51,6 +51,7 @@ final class CoreDownload: NSObject {
     }
     
     func start() {
+        guard CoreUpdater.remoteUpdatesEnabled else { return }
         guard let appcastItem = appcastItem, !isDownloading else { return }
         
         assert(downloadSession == nil, "There shouldn't be a previous download session.")

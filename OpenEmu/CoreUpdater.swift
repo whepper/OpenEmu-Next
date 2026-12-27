@@ -36,6 +36,12 @@ final class CoreUpdater: NSObject {
     
     static let shared = CoreUpdater()
     
+    /// Remote core list and core update traffic is intentionally disabled until
+    /// the OpenEmu Next core feed is implemented (Phase 4). To re-enable later,
+    /// set this to `true`, configure `OECoreListURL` (and new core appcast URLs
+    /// in the core plugins), and remove the upstream-blocking guards.
+    static let remoteUpdatesEnabled = false
+    
     @objc dynamic private(set) var coreList: [CoreDownload] = []
     
     var completionHandler: ((_ plugin: OECorePlugin?, Error?) -> Void)?
@@ -69,6 +75,13 @@ final class CoreUpdater: NSObject {
     }
     
     @objc func checkForUpdates() {
+        guard Self.remoteUpdatesEnabled else {
+            if #available(macOS 11.0, *) {
+                Logger.download.info("Remote core update checks are disabled in this build.")
+            }
+            return
+        }
+        
         guard Thread.isMainThread else {
             performSelector(onMainThread: #selector(checkForUpdates), with: nil, waitUntilDone: false)
             return
@@ -132,6 +145,13 @@ final class CoreUpdater: NSObject {
     }
     
     func checkForUpdatesAndInstall() {
+        guard Self.remoteUpdatesEnabled else {
+            if #available(macOS 11.0, *) {
+                Logger.download.info("Remote core update checks and auto-install are disabled in this build.")
+            }
+            return
+        }
+        
         if let val = ProcessInfo.processInfo.environment["OE_DISABLE_UPDATE_CHECK"] as? NSString, val.boolValue {
             if #available(macOS 11.0, *) {
                 Logger.download.info("OE_DISABLE_UPDATE_CHECK found; skipping check for updates.")
@@ -143,12 +163,25 @@ final class CoreUpdater: NSObject {
     }
     
     func checkForNewCores(completionHandler handler: ((_ error: Error?) -> Void)? = nil) {
+        guard Self.remoteUpdatesEnabled else {
+            if let handler {
+                DispatchQueue.main.async {
+                    handler(nil)
+                }
+            }
+            return
+        }
+        
         guard lastCoreListURLTask == nil else {
             handler?(Errors.newCoreCheckAlreadyPendingError)
             return
         }
         
-        let coreListURL = URL(string: Bundle.main.infoDictionary!["OECoreListURL"] as! String)!
+        guard let coreListURLString = Bundle.main.infoDictionary?["OECoreListURL"] as? String,
+              let coreListURL = URL(string: coreListURLString) else {
+            handler?(Errors.noDownloadableCoreForIdentifierError)
+            return
+        }
         
         lastCoreListURLTask = URLSession.shared.dataTask(with: coreListURL) { data, response, error in
             defer {
@@ -241,6 +274,10 @@ final class CoreUpdater: NSObject {
     // MARK: - Installing with OEAlert
     
     func installCore(for game: OEDBGame, withCompletionHandler handler: @escaping (_ plugin: OECorePlugin?, _ error: Error?) -> Void) {
+        guard Self.remoteUpdatesEnabled else {
+            handler(nil, Errors.noDownloadableCoreForIdentifierError)
+            return
+        }
         
         let systemIdentifier = game.system?.systemIdentifier ?? ""
         var validPlugins = coreList.filter { $0.systemIdentifiers.contains(systemIdentifier) }
@@ -281,6 +318,10 @@ final class CoreUpdater: NSObject {
     }
     
     func installCore(for state: OEDBSaveState, withCompletionHandler handler: @escaping (_ plugin: OECorePlugin?, _ error: Error?) -> Void) {
+        guard Self.remoteUpdatesEnabled else {
+            handler(nil, Errors.noDownloadableCoreForIdentifierError)
+            return
+        }
         
         let coreID = state.coreIdentifier.lowercased()
         if let download = coresDict[coreID] {
@@ -294,6 +335,10 @@ final class CoreUpdater: NSObject {
     }
     
     func installCore(with download: CoreDownload, message: String, completionHandler handler: @escaping (_ plugin: OECorePlugin?, _ error: Error?) -> Void) {
+        guard Self.remoteUpdatesEnabled else {
+            handler(nil, Errors.noDownloadableCoreForIdentifierError)
+            return
+        }
         
         let alert = OEAlert()
         alert.messageText = NSLocalizedString("Missing Core", comment: "")
@@ -319,6 +364,10 @@ final class CoreUpdater: NSObject {
     }
     
     func installCore(with download: CoreDownload, completionHandler handler: @escaping (_ plugin: OECorePlugin?, _ error: Error?) -> Void) {
+        guard Self.remoteUpdatesEnabled else {
+            handler(nil, Errors.noDownloadableCoreForIdentifierError)
+            return
+        }
         
         let alert = OEAlert()
         
@@ -350,6 +399,10 @@ final class CoreUpdater: NSObject {
     }
     
     @objc func startInstall() {
+        guard Self.remoteUpdatesEnabled else {
+            cancelInstall()
+            return
+        }
         alert?.messageText = NSLocalizedString("Downloading and Installing Core…", comment: "")
         alert?.informativeText = ""
         alert?.defaultButtonTitle = ""
@@ -398,6 +451,7 @@ final class CoreUpdater: NSObject {
     // MARK: - Other user-initiated (= with error reporting) downloads
     
     func installCoreInBackgroundUserInitiated(_ download: CoreDownload) {
+        guard Self.remoteUpdatesEnabled else { return }
         assert(download.delegate === self, "download \(download)'s delegate is not the singleton CoreUpdater!?")
         
         pendingUserInitiatedDownloads.insert(download)

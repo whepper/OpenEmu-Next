@@ -49,8 +49,10 @@ final class PrefCoresController: NSViewController {
             object, _ in
             self.coresTableView.reloadData()
         }
-        CoreUpdater.shared.checkForNewCores()   // TODO: check error from completion handler
-        CoreUpdater.shared.checkForUpdates()
+        if CoreUpdater.remoteUpdatesEnabled {
+            CoreUpdater.shared.checkForNewCores()   // TODO: check error from completion handler
+            CoreUpdater.shared.checkForUpdates()
+        }
         
         for column in coresTableView.tableColumns {
             switch column.identifier {
@@ -73,6 +75,7 @@ final class PrefCoresController: NSViewController {
     }
     
     private func updateOrInstallItem(_ row: Int) {
+        guard CoreUpdater.remoteUpdatesEnabled else { return }
         CoreUpdater.shared.installCoreInBackgroundUserInitiated(coreDownload(row))
     }
     
@@ -101,15 +104,16 @@ extension PrefCoresController: NSTableViewDataSource {
             return plugin.systemNames.joined(separator: ", ")
             
         } else if ident == .versionColumn {
-            if plugin.isDownloading {
-                return plugin
-            } else if plugin.canBeInstalled {
-                return NSLocalizedString("Install", comment: "Install Core")
-            } else if plugin.hasUpdate {
-                return NSLocalizedString("Update", comment: "Update Core")
-            } else {
-                return plugin.version
+            if CoreUpdater.remoteUpdatesEnabled {
+                if plugin.isDownloading {
+                    return plugin
+                } else if plugin.canBeInstalled {
+                    return NSLocalizedString("Install", comment: "Install Core")
+                } else if plugin.hasUpdate {
+                    return NSLocalizedString("Update", comment: "Update Core")
+                }
             }
+            return plugin.version
         }
         return plugin
     }
@@ -137,13 +141,14 @@ extension PrefCoresController: NSTableViewDelegate {
             return view
             
         } else if ident == .versionColumn {
-            if plugin.isDownloading {
-                return tableView.makeView(withIdentifier: .installProgressCell, owner: self)
-            } else if plugin.canBeInstalled || plugin.hasUpdate {
-                return tableView.makeView(withIdentifier: .installButtonCell, owner: self)
-            } else {
-                return tableView.makeView(withIdentifier: .versionCell, owner: self)
+            if CoreUpdater.remoteUpdatesEnabled {
+                if plugin.isDownloading {
+                    return tableView.makeView(withIdentifier: .installProgressCell, owner: self)
+                } else if plugin.canBeInstalled || plugin.hasUpdate {
+                    return tableView.makeView(withIdentifier: .installButtonCell, owner: self)
+                }
             }
+            return tableView.makeView(withIdentifier: .versionCell, owner: self)
         }
         return nil
     }

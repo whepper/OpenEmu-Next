@@ -33,7 +33,8 @@ private extension NSUserInterfaceItemIdentifier {
 
 final class HomebrewViewController: NSViewController {
     
-    private let homebrewGamesURL = URL(string: "https://raw.githubusercontent.com/OpenEmu/OpenEmu-Update/master/games.xml")!
+    // The upstream games feed is disabled until an OpenEmu Next feed exists.
+    private let homebrewGamesURL: URL? = nil
     
     @IBOutlet var tableView: NSTableView!
     private var blankSlate: BlankSlateView?
@@ -85,6 +86,14 @@ final class HomebrewViewController: NSViewController {
     // MARK: - Data Handling
     
     private func updateGames() {
+        guard let homebrewGamesURL else {
+            let error = NSError(domain: NSCocoaErrorDomain, code: NSFeatureUnsupportedError, userInfo: [
+                NSLocalizedDescriptionKey: NSLocalizedString("Homebrew games are not available in this version of OpenEmu Next.", comment: "Homebrew Blank Slate View Error Info")
+            ])
+            displayError(error)
+            return
+        }
+        
         // Indicate that we're fetching some remote resources
         displayUpdate()
         

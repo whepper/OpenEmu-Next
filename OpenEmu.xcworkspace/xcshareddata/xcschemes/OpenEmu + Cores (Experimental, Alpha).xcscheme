@@ -5,24 +5,6 @@
    <BuildAction
       parallelizeBuildables = "YES"
       buildImplicitDependencies = "YES">
-      <PostActions>
-         <ExecutionAction
-            ActionType = "Xcode.IDEStandardExecutionActionsCore.ExecutionActionType.ShellScriptAction">
-            <ActionContent
-               title = "Run Script"
-               scriptText = "# Reset Sparkle Appcast URLs&#10;/usr/libexec/PlistBuddy -c &quot;Set :OECoreListURL https://raw.github.com/OpenEmu/OpenEmu-Update/master/oecores.xml&quot; ${SOURCE_ROOT}/${INFOPLIST_FILE}&#10;&#10;/usr/libexec/PlistBuddy -c &quot;Set :SUFeedURL https://raw.github.com/OpenEmu/OpenEmu-Update/master/appcast.xml&quot; ${SOURCE_ROOT}/${INFOPLIST_FILE}">
-               <EnvironmentBuildable>
-                  <BuildableReference
-                     BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "8D15AC270486D014006FF6A4"
-                     BuildableName = "OpenEmu.app"
-                     BlueprintName = "OpenEmu"
-                     ReferencedContainer = "container:OpenEmu/OpenEmu.xcodeproj">
-                  </BuildableReference>
-               </EnvironmentBuildable>
-            </ActionContent>
-         </ExecutionAction>
-      </PostActions>
       <BuildActionEntries>
          <BuildActionEntry
             buildForTesting = "YES"
@@ -437,24 +419,6 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
-      <PostActions>
-         <ExecutionAction
-            ActionType = "Xcode.IDEStandardExecutionActionsCore.ExecutionActionType.ShellScriptAction">
-            <ActionContent
-               title = "Run Script"
-               scriptText = "# Reset Sparkle Appcast URLs&#10;/usr/libexec/PlistBuddy -c &quot;Set :OECoreListURL https://raw.github.com/OpenEmu/OpenEmu-Update/master/oecores.xml&quot; ${SOURCE_ROOT}/${INFOPLIST_FILE}&#10;&#10;/usr/libexec/PlistBuddy -c &quot;Set :SUFeedURL https://raw.github.com/OpenEmu/OpenEmu-Update/master/appcast.xml&quot; ${SOURCE_ROOT}/${INFOPLIST_FILE}">
-               <EnvironmentBuildable>
-                  <BuildableReference
-                     BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "8D15AC270486D014006FF6A4"
-                     BuildableName = "OpenEmu.app"
-                     BlueprintName = "OpenEmu"
-                     ReferencedContainer = "container:OpenEmu/OpenEmu.xcodeproj">
-                  </BuildableReference>
-               </EnvironmentBuildable>
-            </ActionContent>
-         </ExecutionAction>
-      </PostActions>
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
@@ -487,24 +451,6 @@
       debugDocumentVersioning = "YES"
       debugServiceExtension = "internal"
       allowLocationSimulation = "YES">
-      <PostActions>
-         <ExecutionAction
-            ActionType = "Xcode.IDEStandardExecutionActionsCore.ExecutionActionType.ShellScriptAction">
-            <ActionContent
-               title = "Run Script"
-               scriptText = "# Reset Sparkle Appcast URLs&#10;/usr/libexec/PlistBuddy -c &quot;Set :OECoreListURL https://raw.github.com/OpenEmu/OpenEmu-Update/master/oecores.xml&quot; ${SOURCE_ROOT}/${INFOPLIST_FILE}&#10;&#10;/usr/libexec/PlistBuddy -c &quot;Set :SUFeedURL https://raw.github.com/OpenEmu/OpenEmu-Update/master/appcast.xml&quot; ${SOURCE_ROOT}/${INFOPLIST_FILE}">
-               <EnvironmentBuildable>
-                  <BuildableReference
-                     BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "8D15AC270486D014006FF6A4"
-                     BuildableName = "OpenEmu.app"
-                     BlueprintName = "OpenEmu"
-                     ReferencedContainer = "container:OpenEmu/OpenEmu.xcodeproj">
-                  </BuildableReference>
-               </EnvironmentBuildable>
-            </ActionContent>
-         </ExecutionAction>
-      </PostActions>
       <BuildableProductRunnable
          runnableDebuggingMode = "0">
          <BuildableReference
@@ -522,24 +468,6 @@
       savedToolIdentifier = ""
       useCustomWorkingDirectory = "NO"
       debugDocumentVersioning = "YES">
-      <PostActions>
-         <ExecutionAction
-            ActionType = "Xcode.IDEStandardExecutionActionsCore.ExecutionActionType.ShellScriptAction">
-            <ActionContent
-               title = "Run Script"
-               scriptText = "# Reset Sparkle Appcast URLs&#10;/usr/libexec/PlistBuddy -c &quot;Set :OECoreListURL https://raw.github.com/OpenEmu/OpenEmu-Update/master/oecores.xml&quot; ${SOURCE_ROOT}/${INFOPLIST_FILE}&#10;&#10;/usr/libexec/PlistBuddy -c &quot;Set :SUFeedURL https://raw.github.com/OpenEmu/OpenEmu-Update/master/appcast.xml&quot; ${SOURCE_ROOT}/${INFOPLIST_FILE}">
-               <EnvironmentBuildable>
-                  <BuildableReference
-                     BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "8D15AC270486D014006FF6A4"
-                     BuildableName = "OpenEmu.app"
-                     BlueprintName = "OpenEmu"
-                     ReferencedContainer = "container:OpenEmu/OpenEmu.xcodeproj">
-                  </BuildableReference>
-               </EnvironmentBuildable>
-            </ActionContent>
-         </ExecutionAction>
-      </PostActions>
       <BuildableProductRunnable
          runnableDebuggingMode = "0">
          <BuildableReference
@@ -557,23 +485,5 @@
    <ArchiveAction
       buildConfiguration = "Release"
       revealArchiveInOrganizer = "YES">
-      <PostActions>
-         <ExecutionAction
-            ActionType = "Xcode.IDEStandardExecutionActionsCore.ExecutionActionType.ShellScriptAction">
-            <ActionContent
-               title = "Run Script"
-               scriptText = "# Reset Sparkle Appcast URLs&#10;/usr/libexec/PlistBuddy -c &quot;Set :OECoreListURL https://raw.github.com/OpenEmu/OpenEmu-Update/master/oecores.xml&quot; ${SOURCE_ROOT}/${INFOPLIST_FILE}&#10;&#10;/usr/libexec/PlistBuddy -c &quot;Set :SUFeedURL https://raw.github.com/OpenEmu/OpenEmu-Update/master/appcast.xml&quot; ${SOURCE_ROOT}/${INFOPLIST_FILE}">
-               <EnvironmentBuildable>
-                  <BuildableReference
-                     BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "8D15AC270486D014006FF6A4"
-                     BuildableName = "OpenEmu.app"
-                     BlueprintName = "OpenEmu"
-                     ReferencedContainer = "container:OpenEmu/OpenEmu.xcodeproj">
-                  </BuildableReference>
-               </EnvironmentBuildable>
-            </ActionContent>
-         </ExecutionAction>
-      </PostActions>
    </ArchiveAction>
 </Scheme>

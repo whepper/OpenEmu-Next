@@ -56,9 +56,9 @@ final class SetupAssistant: NSViewController {
     }()
     private var fsm = StateMachine<State>(initial: .videoIntro) { c in
         c.allow(from: .videoIntro, to: .welcome)
-        c.allow(from: .welcome, to: [.videoIntro, .coreSelection])
+        c.allow(from: .welcome, to: [.videoIntro, .coreSelection, .lastScreen])
         c.allow(from: .coreSelection, to: [.welcome, .lastScreen])
-        c.allow(from: .lastScreen, to: [.coreSelection, .end])
+        c.allow(from: .lastScreen, to: [.coreSelection, .welcome, .end])
         c.allow(from: .end, to: .lastScreen)
     }
     
@@ -76,12 +76,21 @@ final class SetupAssistant: NSViewController {
     }
     
     @IBAction private func backEvent(_ sender: Any?) {
+        if fsm.state == .lastScreen, !CoreUpdater.remoteUpdatesEnabled {
+            try? fsm.transition(to: .welcome)
+            return
+        }
         if let state = State(rawValue: fsm.state.rawValue-1) {
             try? fsm.transition(to: state)
         }
     }
     
     @IBAction private func nextEvent(_ sender: Any?) {
+        if fsm.state == .welcome, !CoreUpdater.remoteUpdatesEnabled {
+            // Core downloads/updates are disabled in this build, so skip the core selection step.
+            try? fsm.transition(to: .lastScreen)
+            return
+        }
         if let state = State(rawValue: fsm.state.rawValue+1) {
             try? fsm.transition(to: state)
         }
@@ -121,6 +130,12 @@ final class SetupAssistant: NSViewController {
         }
         fsm.onTransitions(from: .welcome, to: .coreSelection) { [unowned self] in
             goForwardToView(coreSelectionView)
+        }
+        fsm.onTransitions(from: .welcome, to: .lastScreen) { [unowned self] in
+            goForwardToView(lastStepView)
+        }
+        fsm.onTransitions(from: .lastScreen, to: .welcome) { [unowned self] in
+            goBackToView(welcomeView)
         }
         
         // Core selection screen
@@ -162,9 +177,22 @@ final class SetupAssistant: NSViewController {
     }
     
     private func attemptInitialCoreListUpdate() {
+        guard CoreUpdater.remoteUpdatesEnabled else {
+            coreListDownloadView.isHidden = true
+            scheduleAdvanceAfterVideoIntroduction()
+            return
+        }
         coreListDownloadProgress.startAnimation(nil)
         CoreUpdater.shared.checkForNewCores { error in
             self.initialCoreListUpdateDidComplete(error: error)
+        }
+    }
+    
+    private func scheduleAdvanceAfterVideoIntroduction() {
+        let deltaT = Date().timeIntervalSince(startTimeOfSetupAssistant)
+        let timeLeft = Int(max(0, Self.videoIntroductionDuration - deltaT))
+        DispatchQueue.main.asyncAfter(deadline: .now() + .seconds(timeLeft)) {
+            self.nextEvent(nil)
         }
     }
     
@@ -173,12 +201,7 @@ final class SetupAssistant: NSViewController {
         
         if error == nil {
             coreListDownloadView.isHidden = true
-            
-            let deltaT = Date().timeIntervalSince(startTimeOfSetupAssistant)
-            let timeLeft = Int(max(0, Self.videoIntroductionDuration - deltaT))
-            DispatchQueue.main.asyncAfter(deadline: .now() + .seconds(timeLeft)) {
-                self.nextEvent(nil)
-            }
+            scheduleAdvanceAfterVideoIntroduction()
             return
         }
         
