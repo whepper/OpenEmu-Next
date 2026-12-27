@@ -34,6 +34,7 @@ jobs:
     runs-on: macos-15
     env:
       UPDATE_FEED_TAG: update-feed
+      CORES_FEED_TAG: cores
       DEVELOPMENT_TEAM: ''
 
     steps:
@@ -110,10 +111,10 @@ jobs:
           /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString ${{ steps.meta.outputs.version }}" OpenEmu/OpenEmu-Info.plist
           /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${{ steps.meta.outputs.build }}" OpenEmu/OpenEmu-Info.plist
 
-      - name: Build OpenEmu Release
+      - name: Build OpenEmu and Cores Release
         working-directory: ${{ github.workspace }}
         run: >-
-          xcodebuild -workspace "OpenEmu.xcworkspace" -scheme "OpenEmu"
+          xcodebuild -workspace "OpenEmu.xcworkspace" -scheme "OpenEmu + Cores"
           -configuration Release -sdk macosx
           -destination 'platform=macOS,arch=arm64'
           -derivedDataPath DerivedData
@@ -121,6 +122,24 @@ jobs:
           MACOSX_DEPLOYMENT_TARGET=12.0
           CODE_SIGN_IDENTITY=-
           CODE_SIGNING_REQUIRED=YES
+
+      - name: Generate core feed
+        id: core_feed
+        env:
+          CORES_TAG: ${{ env.CORES_FEED_TAG }}
+        run: |
+          set -euo pipefail
+          CORES_DIR="${GITHUB_WORKSPACE}/dist/cores"
+          rm -rf "${CORES_DIR}"
+          mkdir -p "${CORES_DIR}"
+          python3 Scripts/generate_core_feed.py \
+            --products-dir "${GITHUB_WORKSPACE}/DerivedData/Build/Products/Release" \
+            --output-dir "${CORES_DIR}" \
+            --repository "${GITHUB_REPOSITORY}" \
+            --tag "${CORES_TAG}" \
+            --expected-cores 18
+          test -f "${CORES_DIR}/oecores.xml"
+          echo "cores_dir=${CORES_DIR}" >> "${GITHUB_OUTPUT}"
 
       - name: Locate Sparkle tools
         run: |
@@ -240,6 +259,44 @@ jobs:
           gh release upload "${UPDATE_FEED_TAG}" "${FEED_DIR}/appcast.xml" \
             --repo "${GITHUB_REPOSITORY}" --clobber
 
+      - name: Publish core feed to cores release
+        env:
+          CORES_DIR: ${{ steps.core_feed.outputs.cores_dir }}
+        run: |
+          set -euo pipefail
+          if ! gh release view "${CORES_FEED_TAG}" --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            gh release create "${CORES_FEED_TAG}" \
+              --repo "${GITHUB_REPOSITORY}" \
+              --title "OpenEmu Next Core Feed" \
+              --notes "Rolling core feed (manifest, appcasts, arm64 core zips) for OpenEmu Next. Maintained by the release workflow; do not delete." \
+              --prerelease
+          fi
+
+          shopt -s nullglob
+          zips=("${CORES_DIR}"/*.zip)
+          appcasts=("${CORES_DIR}"/*_appcast.xml)
+          if [[ ${#zips[@]} -eq 0 || ${#appcasts[@]} -eq 0 || ! -f "${CORES_DIR}/oecores.xml" ]]; then
+            echo "Core feed artifacts are incomplete in ${CORES_DIR}" >&2
+            exit 1
+          fi
+
+          existing_assets="$(gh release view "${CORES_FEED_TAG}" --repo "${GITHUB_REPOSITORY}" --json assets --jq '.assets[].name')"
+          for zip in "${zips[@]}"; do
+            asset_name="$(basename "${zip}")"
+            if grep -Fxq "${asset_name}" <<< "${existing_assets}"; then
+              echo "Preserving existing core archive ${asset_name}"
+            else
+              gh release upload "${CORES_FEED_TAG}" "${zip}" --repo "${GITHUB_REPOSITORY}"
+            fi
+          done
+
+          # Publish appcasts first, then the manifest, and clobber XMLs so readers
+          # only switch to the new feed after all referenced core zips exist.
+          gh release upload "${CORES_FEED_TAG}" "${appcasts[@]}" \
+            --repo "${GITHUB_REPOSITORY}" --clobber
+          gh release upload "${CORES_FEED_TAG}" "${CORES_DIR}/oecores.xml" \
+            --repo "${GITHUB_REPOSITORY}" --clobber
+
       - name: Upload release artifacts
         if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@v4
@@ -248,3 +305,5 @@ jobs:
           path: |
             dist/OpenEmu-${{ steps.meta.outputs.version }}.zip
             dist/appcast.xml
+            dist/cores/oecores.xml
+            dist/cores/*_appcast.xml
