@@ -3,3 +3,8 @@
 
 #include "CodeSignDefault.xcconfig"
 #include? "../CodeSign.xcconfig"
+
+// OpenEmu-Next targets Apple Silicon only.
+ARCHS = arm64
+EXCLUDED_ARCHS[sdk=macosx*] = x86_64
+MACOSX_DEPLOYMENT_TARGET = 12.0
