@@ -59,13 +59,13 @@
 
 "Back" = "前へ";
 
-"Welcome to OpenEmu!" = "OpenEmuへようこそ！";
+"Welcome to OpenEmu Next!" = "OpenEmu Nextへようこそ！";
 
-"An exciting world of video games is within your grasp. To help you get started, we’d like to ask you a few quick questions which will guide you through the following…\n\n• Ensure you are running the correct system plugins (cores)." = "ビデオゲームの興奮をもう一度。OpenEmuを始めるにあたって、いくつかの簡単な質問にお答えください。\n\n• システムに合ったプラグイン(コア)をご利用ください。";
+"An exciting world of video games is within your grasp. To help you get started, we’d like to ask you a few quick questions which will guide you through the following…\n\n• Ensure you are running the correct system plugins (cores)." = "ビデオゲームの興奮をもう一度。OpenEmu Nextを始めるにあたって、いくつかの簡単な質問にお答えください。\n\n• システムに合ったプラグイン(コア)をご利用ください。";
 
 "Click on the ‘Next’ button to begin!" = "「次へ」ボタンを押して先に進みます。";
 
-"OpenEmu is modular, and thanks to the work of other great open source projects, it can emulate a wide variety of video game systems (‘cores’). A select few require you tick and confirm that you want to install and use them. Your favorite game systems and games may not run without these cores." = "OpenEmuオープンソースプロジェクトの貢献に寄与する全ての方々へ感謝します。OpenEmuは様々な種類のビデオゲームを起動することが出来ます。いくつかのシステムではコアを別途必要とする場合があります。 ";
+"OpenEmu Next is modular, and thanks to the work of other great open source projects, it can emulate a wide variety of video game systems (‘cores’). A select few require you tick and confirm that you want to install and use them. Your favorite game systems and games may not run without these cores." = "OpenEmu Nextオープンソースプロジェクトの貢献に寄与する全ての方々へ感謝します。OpenEmu Nextは様々な種類のビデオゲームを起動することが出来ます。いくつかのシステムではコアを別途必要とする場合があります。 ";
 
 "System Cores Installation" = "システムコアをインストール";
 

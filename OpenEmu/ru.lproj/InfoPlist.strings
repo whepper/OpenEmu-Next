@@ -10,3 +10,7 @@
 "OpenEmu Shader" = "Шейдер OpenEmu";
 
 "%@ Game" = "Игра %@";  // Used in OESystemPluginPostInstall to dynamically generate localized file type names
+
+"CFBundleDisplayName" = "OpenEmu Next";
+
+"CFBundleName" = "OpenEmu Next";

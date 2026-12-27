@@ -66,3 +66,7 @@
 "Virtual Boy Game" = "Virtual Boy 游戏";
 
 "WonderSwan Game" = "WonderSwan 游戏";
+
+"CFBundleDisplayName" = "OpenEmu Next";
+
+"CFBundleName" = "OpenEmu Next";

@@ -39,10 +39,10 @@ extension OEDBRom: CachedLastPlayedInfoItem {}
 @objcMembers
 class AppDelegate: NSObject {
     
-    static let websiteAddress = "http://openemu.org/"
-    static let userGuideAddress = "https://github.com/OpenEmu/OpenEmu/wiki/User-guide"
-    static let releaseNotesAddress = "https://github.com/OpenEmu/OpenEmu/wiki/Release-notes"
-    static let feedbackAddress = "https://github.com/OpenEmu/OpenEmu/issues"
+    static let websiteAddress = "https://github.com/whepper/OpenEmu-Next"
+    static let userGuideAddress = "https://github.com/whepper/OpenEmu-Next/blob/master/README.md"
+    static let releaseNotesAddress = "https://github.com/whepper/OpenEmu-Next/releases"
+    static let feedbackAddress = "https://github.com/whepper/OpenEmu-Next/issues"
     
     @IBOutlet weak var fileMenu: NSMenu!
     @IBOutlet weak var helpMenu: NSMenu!
@@ -521,12 +521,6 @@ class AppDelegate: NSObject {
     
     @IBAction func showPreferencesWindow(_ sender: AnyObject?) {
         preferencesWindowController.showWindow(nil)
-    }
-    
-    // MARK: - Donation Link
-    
-    @IBAction func showDonationPage(_ sender: AnyObject?) {
-        NSWorkspace.shared.open(URL(string: "http://openemu.org/donate/")!)
     }
     
     // MARK: - KVO

@@ -79,7 +79,7 @@
 
 "Perform Sanity Check on Database" = "データベース上のSanity Checkを開始";
 
-"While performing this operation OpenEmu will be unresponsive." = "これをしている間、OpenEmu は責任を負いかねます。";
+"While performing this operation OpenEmu will be unresponsive." = "これをしている間、OpenEmu Next は責任を負いかねます。";
 
 "Delete useless image objects" = "Delete useless image objects"; // TODO
 

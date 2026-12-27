@@ -33,15 +33,14 @@
 
 "Preferences…" = "Voorkeuren…";
 
-"Check for Updates…" = "Zoek naar nieuwe versie…";
 
-"About OpenEmu" = "Over OpenEmu";
+"About OpenEmu Next" = "Over OpenEmu Next";
 
-"Hide OpenEmu" = "Verberg OpenEmu";
+"Hide OpenEmu Next" = "Verberg OpenEmu Next";
 
 "Show All" = "Toon alles";
 
-"Quit OpenEmu" = "Stop OpenEmu";
+"Quit OpenEmu Next" = "Stop OpenEmu Next";
 
 "Services" = "Voorzieningen";
 
@@ -119,7 +118,7 @@
 
 "Release Notes" = "Releaseopmerkingen";
 
-"OpenEmu Web Site" = "OpenEmu-website";
+"OpenEmu Next on GitHub" = "OpenEmu Next op GitHub";
 
 "Always Hide HUD" = "Verberg HUD altijd";
 
@@ -127,7 +126,6 @@
 
 "User Guide" = "Gebruikershandleiding";
 
-"Send a Donation…" = "Stuur een donatie…";
 
 "Next Display Mode" = "Next Display Mode"; // TODO
 

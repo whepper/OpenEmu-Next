@@ -10,3 +10,7 @@
 "OpenEmu Shader" = "Plugin de filtre vidéo OpenEmu";
 
 "%@ Game" = "Jeu %@";  // Used in OESystemPluginPostInstall to dynamically generate localized file type names
+
+"CFBundleDisplayName" = "OpenEmu Next";
+
+"CFBundleName" = "OpenEmu Next";

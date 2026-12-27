@@ -5,7 +5,7 @@
 
 "%@ games will appear here. Check out %@ on how to add disc-based games." = "Els jocs de %@ apareixaran aquí. Per afegir jocs basats en disc veieu %@.";
 
-"%@ games you add to OpenEmu will appear in this Console Library" = "Els jocs de %@ que afegiu a l'OpenEmu apareixeran en aquesta biblioteca";
+"%@ games you add to OpenEmu will appear in this Console Library" = "Els jocs de %@ que afegiu a l'OpenEmu Next apareixeran en aquesta biblioteca";
 
 "%ux" = "%ux";
 
@@ -33,17 +33,17 @@
 
 "Already in library, but manually deleted or unreachable:" = "Ja és a la biblioteca, però s'ha esborrat o és inaccessible:";
 
-"Are you sure you want to delete %ld save states from your OpenEmu library?" = "Esteu segur que voleu esborrar %ld partides desades de la biblioteca de l'OpenEmu?";
+"Are you sure you want to delete %ld save states from your OpenEmu library?" = "Esteu segur que voleu esborrar %ld partides desades de la biblioteca de l'OpenEmu Next?";
 
-"Are you sure you want to delete %ld screenshots from your OpenEmu library?" = "Esteu segur que voleu esborrar %ld captures de pantalla de la biblioteca de l'OpenEmu?";
+"Are you sure you want to delete %ld screenshots from your OpenEmu library?" = "Esteu segur que voleu esborrar %ld captures de pantalla de la biblioteca de l'OpenEmu Next?";
 
-"Are you sure you want to delete the save state called '%@' from your OpenEmu library?" = "Esteu segur que voleu esborrar la partida desada anomenada '%@' de la biblioteca de l'OpenEmu?";
+"Are you sure you want to delete the save state called '%@' from your OpenEmu library?" = "Esteu segur que voleu esborrar la partida desada anomenada '%@' de la biblioteca de l'OpenEmu Next?";
 
-"Are you sure you want to delete the screenshot called '%@' from your OpenEmu library?" = "Esteu segur que voleu esborrar la captura de pantalla anomenada '%@' de la biblioteca de l'OpenEmu?";
+"Are you sure you want to delete the screenshot called '%@' from your OpenEmu library?" = "Esteu segur que voleu esborrar la captura de pantalla anomenada '%@' de la biblioteca de l'OpenEmu Next?";
 
-"Are you sure you want to delete the selected game from your OpenEmu library?" = "Esteu segur que voleu esborrar el joc seleccionat de la biblioteca de l'OpenEmu?";
+"Are you sure you want to delete the selected game from your OpenEmu library?" = "Esteu segur que voleu esborrar el joc seleccionat de la biblioteca de l'OpenEmu Next?";
 
-"Are you sure you want to delete the selected games from your OpenEmu library?" = "Esteu segur que voleu esborrar els jocs seleccionats de la biblioteca de l'OpenEmu?";
+"Are you sure you want to delete the selected games from your OpenEmu library?" = "Esteu segur que voleu esborrar els jocs seleccionats de la biblioteca de l'OpenEmu Next?";
 
 "Are you sure you want to quit the application?" = "Esteu segur que voleu sortir de l'aplicació?";
 
@@ -319,15 +319,15 @@
 
 "Open Library" = "Obre la biblioteca";
 
-"OpenEmu could not find a Core to launch the game" = "L'OpenEmu no ha trobat el nucli per executar el joc";
+"OpenEmu could not find a Core to launch the game" = "L'OpenEmu Next no ha trobat el nucli per executar el joc";
 
-"OpenEmu includes a save state feature that allows you to continue playing exactly where you left off." = "L'OpenEmu inclou una funcionalitat que us permet continuar la partida exactament on la vau deixar.";
+"OpenEmu includes a save state feature that allows you to continue playing exactly where you left off." = "L'OpenEmu Next inclou una funcionalitat que us permet continuar la partida exactament on la vau deixar.";
 
-"OpenEmu needs a library to continue. You may choose an existing OpenEmu library or create a new one" = "L'OpenEmu necessita una biblioteca per continuar. Podeu triar una biblioteca existent o crear-ne una de nova";
+"OpenEmu needs a library to continue. You may choose an existing OpenEmu library or create a new one" = "L'OpenEmu Next necessita una biblioteca per continuar. Podeu triar una biblioteca existent o crear-ne una de nova";
 
-"OpenEmu uses 'Cores' to emulate games. You need the %@ Core to play %@" = "L'OpenEmu utilitza 'nuclis' per emular els jocs. Necessiteu el nucli %1$@ per jugar a %2$@";
+"OpenEmu uses 'Cores' to emulate games. You need the %@ Core to play %@" = "L'OpenEmu Next utilitza 'nuclis' per emular els jocs. Necessiteu el nucli %1$@ per jugar a %2$@";
 
-"OpenEmu will save and quit all games that are currently running." = "L'OpenEmu guardarà i tancarà tots els jocs que s'estan executant.";
+"OpenEmu will save and quit all games that are currently running." = "L'OpenEmu Next guardarà i tancarà tots els jocs que s'estan executant.";
 
 "Options" = "Opcions";
 
@@ -441,7 +441,7 @@
 
 "Some migrations failed to complete properly" = "No s'ha completat correctament algunes migracions";
 
-"Special thanks to everyone that made\nOpenEmu possible. To find out more\nabout our contributors, emulator cores,\ndocumentation, licenses and to issue\nbugs please visit us on our GitHub." = "Un agraïment especial a tothom qui ha fet\n possible l'OpenEmu. Per saber més sobre els\nnostres col·laboradors, nuclis dels emuladors,\ndocumentació, llicències i per informar sobre\nincidències i/o errors visiteu el nostre GitHub.";
+"Special thanks to everyone that made\nOpenEmu possible. To find out more\nabout our contributors, emulator cores,\ndocumentation, licenses and to issue\nbugs please visit us on our GitHub." = "Un agraïment especial a tothom qui ha fet\n possible l'OpenEmu Next. Per saber més sobre els\nnostres col·laboradors, nuclis dels emuladors,\ndocumentació, llicències i per informar sobre\nincidències i/o errors visiteu el nostre GitHub.";
 
 "Start Scanning" = "Escaneja";
 
@@ -511,7 +511,7 @@
 
 "Warning" = "Avís";
 
-"With OpenEmu you can save your progress at any time using save states. We will even make auto saves for you, when you leave a game. Come back here to get an overview of all your saves." = "Amb l'OpenEmu podeu desar el vostre progrés en qualsevol moment. L'OpenEmu fins i tot desarà la partida automàticament quan sortiu del joc. Torneu aquí per obtenir una visió general de totes les partides desades.";
+"With OpenEmu you can save your progress at any time using save states. We will even make auto saves for you, when you leave a game. Come back here to get an overview of all your saves." = "Amb l'OpenEmu Next podeu desar el vostre progrés en qualsevol moment. L'OpenEmu Next fins i tot desarà la partida automàticament quan sortiu del joc. Torneu aquí per obtenir una visió general de totes les partides desades.";
 
 "Won't be able to recognize it as special save state…" = "No es podrà reconèixer com una partida desada especial…";
 
@@ -545,15 +545,15 @@
 
 "An issue was detected with one of your controllers." = "S'ha detectat un problema en un dels controladors.";   // Headline for bindings repaired alert
 
-"The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected." = "El perfil de botons d'uns dels controladors no concorda amb el darrer perfil usat amb l'OpenEmu. S'ha restablert alguns dels controls associats al controlador.\n\nPodeu anar a les preferències dels controls per comprovar quines associacions s'han vist afectades.";   // Message for bindings repaired alert
+"The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected." = "El perfil de botons d'uns dels controladors no concorda amb el darrer perfil usat amb l'OpenEmu Next. S'ha restablert alguns dels controls associats al controlador.\n\nPodeu anar a les preferències dels controls per comprovar quines associacions s'han vist afectades.";   // Message for bindings repaired alert
 
 "Keycode 0x%lX" = "Codi de tecla 0x%lX";  // Fallback for unknown keys
 
-"Your Mac is too old for this version of OpenEmu" = "Aquest Mac és massa antic per a aquesta versió de l'OpenEmu";  // Message for the alert which appears when no Metal-enabled GPUs are detected
+"Your Mac is too old for this version of OpenEmu" = "Aquest Mac és massa antic per a aquesta versió de l'OpenEmu Next";  // Message for the alert which appears when no Metal-enabled GPUs are detected
 
-"Since version 2.1, OpenEmu requires a GPU which supports Metal. Metal is available on all Macs that support macOS 10.14 or later.\n\nAs OpenEmu does not work with your current hardware/software configuration, it will now close." = "Des de la versió 2.1, l'OpenEmu requereix una GPU que suporti Metal. Metal està disponible en tots els Macs que suporten macOS 10.14 o posterior.\n\nCom que l'OpenEmu no funciona amb la teva configuració actual de maquinari/programari, es tancarà.";  // Informative text for the alert which appears when no Metal-enabled GPUs are detected
+"Since version 2.1, OpenEmu requires a GPU which supports Metal. Metal is available on all Macs that support macOS 10.14 or later.\n\nAs OpenEmu does not work with your current hardware/software configuration, it will now close." = "Des de la versió 2.1, l'OpenEmu Next requereix una GPU que suporti Metal. Metal està disponible en tots els Macs que suporten macOS 10.14 o posterior.\n\nCom que l'OpenEmu Next no funciona amb la teva configuració actual de maquinari/programari, es tancarà.";  // Informative text for the alert which appears when no Metal-enabled GPUs are detected
 
-"Quit OpenEmu" = "Surt de l'OpenEmu";  // Button title for the alert which appears when no Metal-enabled GPUs are detected
+"Quit OpenEmu" = "Surt de l'OpenEmu Next";  // Button title for the alert which appears when no Metal-enabled GPUs are detected
 
 "The %@ core plugin is deprecated" = "El connector del nucli %@ està obsolet";  // Message title (removal far away)
 
@@ -573,9 +573,9 @@
 
 "Ignore" = "Ignora";
 
-"ALERT_INPUT_MONITORING_HEADLINE" = "L'OpenEmu necessita permisos addicionals";
+"ALERT_INPUT_MONITORING_HEADLINE" = "L'OpenEmu Next necessita permisos addicionals";
 
-"ALERT_INPUT_MONITORING_PART1" = "L'OpenEmu ha de tenir concedit el permís de monitorització d'entrada per poder utilitzar el teclat com a dispositiu d'entrada.";
+"ALERT_INPUT_MONITORING_PART1" = "L'OpenEmu Next ha de tenir concedit el permís de monitorització d'entrada per poder utilitzar el teclat com a dispositiu d'entrada.";
 
 "ALERT_INPUT_MONITORING_PART2" = "Commutar el permís també pot resoldre problemes del teclat.";
 
@@ -585,7 +585,7 @@
 
 "Moving the Game Library is not recommended" = "No es recomana moure la biblioteca dels jocs";  //Message headline (attempted to change location of library)
 
-"ALERT_MOVE_LIBRARY_HTML" = "La biblioteca dels jocs de l'OpenEmu conté un fitxer de base de dades que podria corrompre's si la biblioteca es mou als següents llocs:<br><br><ul><li>Carpetes gestionades per programari de sincronització en el núvol (com ara <b>iCloud Drive</b>)</li><li>Unitats de xarxa</li></ul><br>A més, <b>compartir la mateixa biblioteca entre diversos ordinadors o usuaris</b> també pot corrompre-la. Això també s'aplica a moure la biblioteca a unitats USB externes.";  // Message text (attempted to change location of library, HTML
+"ALERT_MOVE_LIBRARY_HTML" = "La biblioteca dels jocs de l'OpenEmu Next conté un fitxer de base de dades que podria corrompre's si la biblioteca es mou als següents llocs:<br><br><ul><li>Carpetes gestionades per programari de sincronització en el núvol (com ara <b>iCloud Drive</b>)</li><li>Unitats de xarxa</li></ul><br>A més, <b>compartir la mateixa biblioteca entre diversos ordinadors o usuaris</b> també pot corrompre-la. Això també s'aplica a moure la biblioteca a unitats USB externes.";  // Message text (attempted to change location of library, HTML
 
 "I understand the risks" = "Comprenc els riscs";  // OK button (attempted to change location of library)
 
@@ -611,7 +611,7 @@
 
 "NOT FOUND: \"%@\"" = "No s'ha trobat: \"%@\"";  // Import error description: referenced file not found
 
-"Choose Apple menu  > System Preferences, click Security & Privacy then select the Privacy tab. Remove the existing Files and Folders permission for OpenEmu, if exists, and instead grant Full Disk Access." = "Tria el menú Apple  > Preferències del Sistema, fes clic en Seguretat i Privadesa, després selecciona la pestanya Privadesa. Elimina el permís existent de Fitxers i Carpetes per a OpenEmu, si existeix, i en el seu lloc concedeix Accés Complet al Disc.";
+"Choose Apple menu  > System Preferences, click Security & Privacy then select the Privacy tab. Remove the existing Files and Folders permission for OpenEmu, if exists, and instead grant Full Disk Access." = "Tria el menú Apple  > Preferències del Sistema, fes clic en Seguretat i Privadesa, després selecciona la pestanya Privadesa. Elimina el permís existent de Fitxers i Carpetes per a OpenEmu Next, si existeix, i en el seu lloc concedeix Accés Complet al Disc.";
 
 "Decrease Grid Size" = "Redueix la mida de la graella";
 
@@ -625,7 +625,7 @@
 
 "Not assigned" = "Sense assignar"; // Controls preferences, accessibility title (key is not mapped, “empty”)
 
-"OpenEmu could not download required data from the internet" = "L'OpenEmu no ha pogut baixar les dades necessàries d'Internet";  // Setup Assistant
+"OpenEmu could not download required data from the internet" = "L'OpenEmu Next no ha pogut baixar les dades necessàries d'Internet";  // Setup Assistant
 
 "An error occurred while preparing the setup assistant. (%@) Make sure you are connected to the internet and try again." = "S'ha produït un error mentre es preparava l'assistent de configuració. (%@) Assegureu-vos que esteu connectat a Internet i torneu-ho a intentar.";  // Setup Assistant
 
@@ -645,7 +645,7 @@
 
 "MOVE_ALERT_TITLE" = "Move to Applications folder"; // TODO
 
-"MOVE_ALERT_INFO_TEXT" = "OpenEmu must move to your Applications folder in order to work properly."; // TODO
+"MOVE_ALERT_INFO_TEXT" = "OpenEmu Next must move to your Applications folder in order to work properly."; // TODO
 
 "MOVE_ALERT_NEEDS_AUTH" = "You need to authenticate with an administrator name and password to complete this step. Alternatively, you can choose a different location or quit the App and move it manually."; // TODO
 

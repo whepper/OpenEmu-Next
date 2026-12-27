@@ -33,15 +33,14 @@
 
 "Preferences…" = "Preferences…";
 
-"Check for Updates…" = "Check for Updates…";
 
-"About OpenEmu" = "About OpenEmu";
+"About OpenEmu Next" = "About OpenEmu Next";
 
-"Hide OpenEmu" = "Hide OpenEmu";
+"Hide OpenEmu Next" = "Hide OpenEmu Next";
 
 "Show All" = "Show All";
 
-"Quit OpenEmu" = "Quit OpenEmu";
+"Quit OpenEmu Next" = "Quit OpenEmu Next";
 
 "Services" = "Services";
 
@@ -125,13 +124,12 @@
 
 "Next Display Mode" = "Next Display Mode";
 
-"OpenEmu Web Site" = "OpenEmu Web Site";
+"OpenEmu Next on GitHub" = "OpenEmu Next on GitHub";
 
 "Always Hide HUD" = "Always Hide HUD";
 
 "Submit Feedback" = "Submit Feedback";
 
-"Send a Donation…" = "Send a Donation…";
 
 "User Guide" = "User Guide";
 

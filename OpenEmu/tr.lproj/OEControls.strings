@@ -59,13 +59,13 @@
 
 "Back" = "Geri";
 
-"Welcome to OpenEmu!" = "OpenEmu'ya hoş geldiniz !";
+"Welcome to OpenEmu Next!" = "OpenEmu Next'ya hoş geldiniz !";
 
 "An exciting world of video games is within your grasp. To help you get started, we’d like to ask you a few quick questions which will guide you through the following…\n\n• Ensure you are running the correct system plugins (cores)." = "Video oyunlarının heyecan verici dünyası elinizin altında. Başlamanıza yardımcı olmak için, size aşağıdaki konularda yol gösterecek birkaç hızlı soru sormak istiyoruz.\n\n• Doğru sistem eklentilerini (çekirdekleri) çalıştırdığınızdan emin olun.";
 
 "Click on the ‘Next’ button to begin!" = "Başlamak için 'ileri' butonuna bas!";
 
-"OpenEmu is modular, and thanks to the work of other great open source projects, it can emulate a wide variety of video game systems (‘cores’). A select few require you tick and confirm that you want to install and use them. Your favorite game systems and games may not run without these cores." = "OpenEmu modülerdir ve diğer harika açık kaynak projelerinin çalışmaları sayesinde çok çeşitli video oyun sistemlerini ('çekirdeklerini') taklit edebilir. Bazı oyunlar, çekirdekleri yüklemek ve kullanmak istediğinizi işaretlemenizi ve onaylamanızı isteyebilir. Favori oyun sistemleriniz ve oyunlarınız bu çekirdekler olmadan çalışmayabilir.";
+"OpenEmu Next is modular, and thanks to the work of other great open source projects, it can emulate a wide variety of video game systems (‘cores’). A select few require you tick and confirm that you want to install and use them. Your favorite game systems and games may not run without these cores." = "OpenEmu Next modülerdir ve diğer harika açık kaynak projelerinin çalışmaları sayesinde çok çeşitli video oyun sistemlerini ('çekirdeklerini') taklit edebilir. Bazı oyunlar, çekirdekleri yüklemek ve kullanmak istediğinizi işaretlemenizi ve onaylamanızı isteyebilir. Favori oyun sistemleriniz ve oyunlarınız bu çekirdekler olmadan çalışmayabilir.";
 
 "System Cores Installation" = "Sistem çekirdek indirmesi";
 

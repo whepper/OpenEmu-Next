@@ -33,15 +33,14 @@
 
 "Preferences…" = "環境設定…";
 
-"Check for Updates…" = "アップデートを確認する…";
 
-"About OpenEmu" = "OpenEmuについて";
+"About OpenEmu Next" = "OpenEmu Nextについて";
 
-"Hide OpenEmu" = "OpenEmuを隠す";
+"Hide OpenEmu Next" = "OpenEmu Nextを隠す";
 
 "Show All" = "全て表示";
 
-"Quit OpenEmu" = "OpenEmuを終了する";
+"Quit OpenEmu Next" = "OpenEmu Nextを終了する";
 
 "Services" = "サービス";
 
@@ -119,13 +118,12 @@
 
 "Release Notes" = "リリースノート";
 
-"OpenEmu Web Site" = "OpenEmuウェブサイト";
+"OpenEmu Next on GitHub" = "GitHubのOpenEmu Next";
 
 "Always Hide HUD" = "HUDを常に隠す";
 
 "Submit Feedback" = "フィードバックを送信";
 
-"Send a Donation…" = "寄付…";
 
 "User Guide" = "ユーザーガイド";
 

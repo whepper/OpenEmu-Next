@@ -79,7 +79,7 @@
 
 "Perform Sanity Check on Database" = "Veritabanı sağlık kontrolü gerçekleştir";
 
-"While performing this operation OpenEmu will be unresponsive." = "Bu işlem gerçekleştirilirken OpenEmu işlevsiz kalacaktır.";
+"While performing this operation OpenEmu will be unresponsive." = "Bu işlem gerçekleştirilirken OpenEmu Next işlevsiz kalacaktır.";
 
 "Delete useless image objects" = "Gereksiz resim objelerini sil";
 

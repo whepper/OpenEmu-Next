@@ -79,7 +79,7 @@
 
 "Perform Sanity Check on Database" = "Realizar comprobación de integridad en base de datos";
 
-"While performing this operation OpenEmu will be unresponsive." = "Mientras realiza esta operación OpenEmu no responderá.";
+"While performing this operation OpenEmu will be unresponsive." = "Mientras realiza esta operación OpenEmu Next no responderá.";
 
 "Delete useless image objects" = "Eliminar objetos de imagen inservibles";
 

@@ -33,15 +33,14 @@
 
 "Preferences…" = "Tercihler…";
 
-"Check for Updates…" = "Güncellemeleri Kontol et…";
 
-"About OpenEmu" = "OpenEmu Hakkında";
+"About OpenEmu Next" = "OpenEmu Next Hakkında";
 
-"Hide OpenEmu" = "OpenEmu'yu gizle";
+"Hide OpenEmu Next" = "OpenEmu Next'yu gizle";
 
 "Show All" = "Hepsini Göster";
 
-"Quit OpenEmu" = "OpenEmu'dan çık";
+"Quit OpenEmu Next" = "OpenEmu Next'dan çık";
 
 "Services" = "Servisler";
 
@@ -125,13 +124,12 @@
 
 "Next Display Mode" = "Sonraki Ekran Modu";
 
-"OpenEmu Web Site" = "OpenEmu İnternet Sitesi";
+"OpenEmu Next on GitHub" = "OpenEmu Next GitHub'da";
 
 "Always Hide HUD" = "Herzaman HUD gizle";
 
 "Submit Feedback" = "Görüş Belirt";
 
-"Send a Donation…" = "Bağış Yap…";
 
 "User Guide" = "Kullanıcı Kılavuzu ";
 

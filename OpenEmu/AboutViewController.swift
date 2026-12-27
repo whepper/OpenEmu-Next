@@ -73,9 +73,10 @@ final class AboutViewController: NSViewController {
     }()
     
     @IBAction func openWeblink(_ sender: AnyObject?) {
-        if let button = sender as? NSButton {
-            let url = URL(string: "http://" + button.title)!
-            NSWorkspace.shared.open(url)
-        }
+        guard let button = sender as? NSButton else { return }
+        let title = button.title.trimmingCharacters(in: .whitespacesAndNewlines)
+        let urlString = title.hasPrefix("https://") || title.hasPrefix("http://") ? title : "https://" + title
+        guard let url = URL(string: urlString) else { return }
+        NSWorkspace.shared.open(url)
     }
 }

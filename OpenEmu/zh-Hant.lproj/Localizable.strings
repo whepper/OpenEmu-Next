@@ -5,7 +5,7 @@
 
 "%@ games will appear here. Check out %@ on how to add disc-based games." = "%@ 遊戲會出現在這裡。查詢 %@ 獲知如何加入光碟遊戲。";
 
-"%@ games you add to OpenEmu will appear in this Console Library" = "加入到 OpenEmu 的 %@ 遊戲會出現在該主機遊戲庫中";
+"%@ games you add to OpenEmu will appear in this Console Library" = "加入到 OpenEmu Next 的 %@ 遊戲會出現在該主機遊戲庫中";
 
 "%ux" = "%ux";
 
@@ -33,17 +33,17 @@
 
 "Already in library, but manually deleted or unreachable:" = "已在遊戲庫中，但被手動刪除或無法訪問:";
 
-"Are you sure you want to delete %ld save states from your OpenEmu library?" = "你確定要從 OpenEmu 資源庫刪除 %ld 個已保存遊戲？";
+"Are you sure you want to delete %ld save states from your OpenEmu library?" = "你確定要從 OpenEmu Next 資源庫刪除 %ld 個已保存遊戲？";
 
-"Are you sure you want to delete %ld screenshots from your OpenEmu library?" = "你確定要從 OpenEmu 資源庫刪除 %ld 個螢幕快照？";
+"Are you sure you want to delete %ld screenshots from your OpenEmu library?" = "你確定要從 OpenEmu Next 資源庫刪除 %ld 個螢幕快照？";
 
-"Are you sure you want to delete the save state called '%@' from your OpenEmu library?" = "你確定要從 OpenEmu 資源庫刪除名為“%@”的遊戲？";
+"Are you sure you want to delete the save state called '%@' from your OpenEmu library?" = "你確定要從 OpenEmu Next 資源庫刪除名為“%@”的遊戲？";
 
-"Are you sure you want to delete the screenshot called '%@' from your OpenEmu library?" = "你確定要從 OpenEmu 資源庫刪除名為“%@”的螢幕快照？";
+"Are you sure you want to delete the screenshot called '%@' from your OpenEmu library?" = "你確定要從 OpenEmu Next 資源庫刪除名為“%@”的螢幕快照？";
 
-"Are you sure you want to delete the selected game from your OpenEmu library?" = "你確定要從 OpenEmu 資源庫刪除所選遊戲？";
+"Are you sure you want to delete the selected game from your OpenEmu library?" = "你確定要從 OpenEmu Next 資源庫刪除所選遊戲？";
 
-"Are you sure you want to delete the selected games from your OpenEmu library?" = "你確定要從 OpenEmu 資源庫刪除所選遊戲？";
+"Are you sure you want to delete the selected games from your OpenEmu library?" = "你確定要從 OpenEmu Next 資源庫刪除所選遊戲？";
 
 "Are you sure you want to quit the application?" = "你確定要結束應用程式？";
 
@@ -319,15 +319,15 @@
 
 "Open Library" = "開啟遊戲庫";
 
-"OpenEmu could not find a Core to launch the game" = "OpenEmu 無法找到核心來啟動遊戲";
+"OpenEmu could not find a Core to launch the game" = "OpenEmu Next 無法找到核心來啟動遊戲";
 
-"OpenEmu includes a save state feature that allows you to continue playing exactly where you left off." = "OpenEmu 有保存遊戲的特性，允許你從之前離開的位置繼續玩。";
+"OpenEmu includes a save state feature that allows you to continue playing exactly where you left off." = "OpenEmu Next 有保存遊戲的特性，允許你從之前離開的位置繼續玩。";
 
-"OpenEmu needs a library to continue. You may choose an existing OpenEmu library or create a new one" = "OpenEmu 需要一個庫以繼續。你可以選擇一個已存在的 OpenEmu 庫或創建一個新的。";
+"OpenEmu needs a library to continue. You may choose an existing OpenEmu library or create a new one" = "OpenEmu Next 需要一個庫以繼續。你可以選擇一個已存在的 OpenEmu Next 庫或創建一個新的。";
 
-"OpenEmu uses 'Cores' to emulate games. You need the %@ Core to play %@" = "OpenEmu 使用「核心」來模擬遊戲。你需要 %1$@ 核心來玩 %2$@";
+"OpenEmu uses 'Cores' to emulate games. You need the %@ Core to play %@" = "OpenEmu Next 使用「核心」來模擬遊戲。你需要 %1$@ 核心來玩 %2$@";
 
-"OpenEmu will save and quit all games that are currently running." = "OpenEmu 會保存並退出當前運行的所有遊戲。";
+"OpenEmu will save and quit all games that are currently running." = "OpenEmu Next 會保存並退出當前運行的所有遊戲。";
 
 "Options" = "選項";
 
@@ -441,7 +441,7 @@
 
 "Some migrations failed to complete properly" = "部分轉移未能正確完成";
 
-"Special thanks to everyone that made\nOpenEmu possible. To find out more\nabout our contributors, emulator cores,\ndocumentation, licenses and to issue\nbugs please visit us on our GitHub." = "特別感謝每個讓 OpenEmu 成為可能的\n人。要了解更多有關我們的貢獻者、\n模擬核心、文檔、許可的信息以及報告\n漏洞，請訪問我們的 GitHub。";
+"Special thanks to everyone that made\nOpenEmu possible. To find out more\nabout our contributors, emulator cores,\ndocumentation, licenses and to issue\nbugs please visit us on our GitHub." = "特別感謝每個讓 OpenEmu Next 成為可能的\n人。要了解更多有關我們的貢獻者、\n模擬核心、文檔、許可的信息以及報告\n漏洞，請訪問我們的 GitHub。";
 
 "Start Scanning" = "開始掃描";
 
@@ -511,7 +511,7 @@
 
 "Warning" = "警告";
 
-"With OpenEmu you can save your progress at any time using save states. We will even make auto saves for you, when you leave a game. Come back here to get an overview of all your saves." = "使用 OpenEmu 你可以使用保存狀態來隨時保存你的進度。在你離開遊戲時，我們甚至會幫你自動保存。回到這裡來看你所有存檔的概覽。";
+"With OpenEmu you can save your progress at any time using save states. We will even make auto saves for you, when you leave a game. Come back here to get an overview of all your saves." = "使用 OpenEmu Next 你可以使用保存狀態來隨時保存你的進度。在你離開遊戲時，我們甚至會幫你自動保存。回到這裡來看你所有存檔的概覽。";
 
 "Won't be able to recognize it as special save state…" = "將無法識別它為特別保存狀態…";
 
@@ -545,15 +545,15 @@
 
 "An issue was detected with one of your controllers." = "An issue was detected with one of your controllers.";  // Headline for bindings repaired alert
 
-"The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected." = "The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected.";  // Message for bindings repaired alert
+"The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected." = "The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu Next. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected.";  // Message for bindings repaired alert
 
 "Keycode 0x%lX" = "Keycode 0x%lX";  // Fallback for unknown keys
 
-"Your Mac is too old for this version of OpenEmu" = "你的 Mac 對於此版本的 OpenEmu 來說太舊了";  // Message for the alert which appears when no Metal-enabled GPUs are detected
+"Your Mac is too old for this version of OpenEmu" = "你的 Mac 對於此版本的 OpenEmu Next 來說太舊了";  // Message for the alert which appears when no Metal-enabled GPUs are detected
 
-"Since version 2.1, OpenEmu requires a GPU which supports Metal. Metal is available on all Macs that support macOS 10.14 or later.\n\nAs OpenEmu does not work with your current hardware/software configuration, it will now close." = "從版本 2.1 起，OpenEmu 需要一個支援 Metal 的 GPU。Metal 在所有支援 macOS 10.14 或更高版本的 Mac 上均可用。\n\n由於 OpenEmu 不適用於當前的軟硬體配置，因此即將關閉.";  // Informative text for the alert which appears when no Metal-enabled GPUs are detected
+"Since version 2.1, OpenEmu requires a GPU which supports Metal. Metal is available on all Macs that support macOS 10.14 or later.\n\nAs OpenEmu does not work with your current hardware/software configuration, it will now close." = "從版本 2.1 起，OpenEmu Next 需要一個支援 Metal 的 GPU。Metal 在所有支援 macOS 10.14 或更高版本的 Mac 上均可用。\n\n由於 OpenEmu Next 不適用於當前的軟硬體配置，因此即將關閉.";  // Informative text for the alert which appears when no Metal-enabled GPUs are detected
 
-"Quit OpenEmu" = "退出 OpenEmu";  // Button title for the alert which appears when no Metal-enabled GPUs are detected
+"Quit OpenEmu" = "退出 OpenEmu Next";  // Button title for the alert which appears when no Metal-enabled GPUs are detected
 
 "The %@ core plugin is deprecated" = "%@ 核心外掛程式已棄用";  // Message title (removal far away)
 
@@ -573,9 +573,9 @@
 
 "Ignore" = "忽略";
 
-"ALERT_INPUT_MONITORING_HEADLINE" = "OpenEmu 需要額外的許可權";
+"ALERT_INPUT_MONITORING_HEADLINE" = "OpenEmu Next 需要額外的許可權";
 
-"ALERT_INPUT_MONITORING_PART1" = "OpenEmu 必須被授予輸入監控許可權才能將鍵盤用作輸入設備。";
+"ALERT_INPUT_MONITORING_PART1" = "OpenEmu Next 必須被授予輸入監控許可權才能將鍵盤用作輸入設備。";
 
 "ALERT_INPUT_MONITORING_PART2" = "切換許可權還可以解決鍵盤輸入問題。";
 
@@ -585,7 +585,7 @@
 
 "Moving the Game Library is not recommended" = "不建議移動遊戲庫";  //Message headline (attempted to change location of library)
 
-"ALERT_MOVE_LIBRARY_HTML" = "OpenEmu 遊戲庫包含一個資料庫檔，若將遊戲庫移動至以下位置，該檔可能會損壞:<br><br><ul><li>雲同步軟體管理的檔案夾 (如 <b>iCloud Drive</b>)</li><li>網路磁碟</li></ul><br>此外，<b>在多台電腦或用戶之間共用同一遊戲庫</b>也可能造成毀損。這也適用於將遊戲庫移動到外接 USB 碟。";  // Message text (attempted to change location of library, HTML
+"ALERT_MOVE_LIBRARY_HTML" = "OpenEmu Next 遊戲庫包含一個資料庫檔，若將遊戲庫移動至以下位置，該檔可能會損壞:<br><br><ul><li>雲同步軟體管理的檔案夾 (如 <b>iCloud Drive</b>)</li><li>網路磁碟</li></ul><br>此外，<b>在多台電腦或用戶之間共用同一遊戲庫</b>也可能造成毀損。這也適用於將遊戲庫移動到外接 USB 碟。";  // Message text (attempted to change location of library, HTML
 
 "I understand the risks" = "我了解風險";  // OK button (attempted to change location of library)
 
@@ -611,7 +611,7 @@
 
 "NOT FOUND: \"%@\"" = "NOT FOUND: \"%@\"";  // Import error description: referenced file not found
 
-"Choose Apple menu  > System Preferences, click Security & Privacy then select the Privacy tab. Remove the existing Files and Folders permission for OpenEmu, if exists, and instead grant Full Disk Access." = "選取蘋果功能表  > 系統設定, 點選「隱私權與安全性」，然後在「隱私權」的「檔案與檔案夾」頁面，刪除 OpenEmu 的現有許可權（如果存在），並授予「完全取用磁碟」許可權。";
+"Choose Apple menu  > System Preferences, click Security & Privacy then select the Privacy tab. Remove the existing Files and Folders permission for OpenEmu, if exists, and instead grant Full Disk Access." = "選取蘋果功能表  > 系統設定, 點選「隱私權與安全性」，然後在「隱私權」的「檔案與檔案夾」頁面，刪除 OpenEmu Next 的現有許可權（如果存在），並授予「完全取用磁碟」許可權。";
 
 "Decrease Grid Size" = "減少圖像大小";
 
@@ -625,7 +625,7 @@
 
 "Not assigned" = "未分配"; // Controls preferences, accessibility title (key is not mapped, “empty”)
 
-"OpenEmu could not download required data from the internet" = "OpenEmu 無法從網路下載所需資料";  // Setup Assistant
+"OpenEmu could not download required data from the internet" = "OpenEmu Next 無法從網路下載所需資料";  // Setup Assistant
 
 "An error occurred while preparing the setup assistant. (%@) Make sure you are connected to the internet and try again." = "準備設置助理時出錯。(%@) 確認你已連接網際網路後重試。";  // Setup Assistant
 
@@ -645,7 +645,7 @@
 
 "MOVE_ALERT_TITLE" = "移動到「應用程式」 檔案夾";
 
-"MOVE_ALERT_INFO_TEXT" = "OpenEmu 必須移動到您的「應用程式」檔案夾才能正常工作。";
+"MOVE_ALERT_INFO_TEXT" = "OpenEmu Next 必須移動到您的「應用程式」檔案夾才能正常工作。";
 
 "MOVE_ALERT_NEEDS_AUTH" = "你需要使用管理員名稱和密碼進行身份驗證才能完成此步驟。或者，你可以選擇其他位置或退出應用程式並手動移動它。";
 

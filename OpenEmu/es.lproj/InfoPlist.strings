@@ -10,3 +10,7 @@
 "OpenEmu Shader" = "OpenEmu Shader";  //TODO
 
 "%@ Game" = "Juego %@";
+
+"CFBundleDisplayName" = "OpenEmu Next";
+
+"CFBundleName" = "OpenEmu Next";

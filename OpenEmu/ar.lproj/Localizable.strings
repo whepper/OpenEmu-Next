@@ -52,7 +52,7 @@
 
 "%@ games will appear here. Check out %@ on how to add disc-based games." = "ألعاب %@ ستظهر هنا. تحقق من %@ لكيفيية إضافة الألعاب المعتمدة على الأقراص";
 
-"%@ games you add to OpenEmu will appear in this Console Library" = "ألعاب %@ التي تضيفها إلى OpenEmu ستظهر في مكتبة ألعاب الجهاز هذه";
+"%@ games you add to OpenEmu will appear in this Console Library" = "ألعاب %@ التي تضيفها إلى OpenEmu Next ستظهر في مكتبة ألعاب الجهاز هذه";
 
 "%ux" = "%ux";//TODO
 
@@ -80,17 +80,17 @@
 
 "Already in library, but manually deleted or unreachable:" = "موجودة بالفعل في المكتبة، لكن تم حذفها يدوياً أو لا يمكن الوصول إليها :";//UNTESTED
 
-"Are you sure you want to delete %ld save states from your OpenEmu library?" = "هل ترغب حقًا في حذف %ld حالات حفظ من مكتبة OpenEmu خاصتك؟";
+"Are you sure you want to delete %ld save states from your OpenEmu library?" = "هل ترغب حقًا في حذف %ld حالات حفظ من مكتبة OpenEmu Next خاصتك؟";
 
-"Are you sure you want to delete %ld screenshots from your OpenEmu library?" = "هل ترغب حقًا في حذف %ld لقطة شاشة من مكتبة OpenEmu خاصتك؟";
+"Are you sure you want to delete %ld screenshots from your OpenEmu library?" = "هل ترغب حقًا في حذف %ld لقطة شاشة من مكتبة OpenEmu Next خاصتك؟";
 
-"Are you sure you want to delete the save state called '%@' from your OpenEmu library?" = "هل ترغب حقا في حذف حالة الحفظ المساة “%@” من مكتبة OpenEmu خاصتك؟";
+"Are you sure you want to delete the save state called '%@' from your OpenEmu library?" = "هل ترغب حقا في حذف حالة الحفظ المساة “%@” من مكتبة OpenEmu Next خاصتك؟";
 
-"Are you sure you want to delete the screenshot called '%@' from your OpenEmu library?" = "هل ترغب حقا في حذف لقطة الشاشة المساة “%@” من مكتبة OpenEmu خاضتك؟";
+"Are you sure you want to delete the screenshot called '%@' from your OpenEmu library?" = "هل ترغب حقا في حذف لقطة الشاشة المساة “%@” من مكتبة OpenEmu Next خاضتك؟";
 
-"Are you sure you want to delete the selected game from your OpenEmu library?" = "هل ترغب حقًا في حذف اللعبة المحددة من مكتبة OpenEmu خاصتك؟";
+"Are you sure you want to delete the selected game from your OpenEmu library?" = "هل ترغب حقًا في حذف اللعبة المحددة من مكتبة OpenEmu Next خاصتك؟";
 
-"Are you sure you want to delete the selected games from your OpenEmu library?" = "هل ترغب حقًا في حذف الألعاب المحددة من مكتبة OpenEmu خاصتك؟";
+"Are you sure you want to delete the selected games from your OpenEmu library?" = "هل ترغب حقًا في حذف الألعاب المحددة من مكتبة OpenEmu Next خاصتك؟";
 
 "Are you sure you want to quit the application?" = "هل ترغب حقًا في الخروج من البرنامج؟";
 
@@ -366,15 +366,15 @@
 
 "Open Library" = "افتح مكتبة";
 
-"OpenEmu could not find a Core to launch the game" = "OpenEmu لم يجد نواة لتشغيل اللعبة";
+"OpenEmu could not find a Core to launch the game" = "OpenEmu Next لم يجد نواة لتشغيل اللعبة";
 
-"OpenEmu includes a save state feature that allows you to continue playing exactly where you left off." = "لدى OpenEmu ميزة حفظ الحالة التي تسمح لك بمواصلة اللعب من حيث توقفت بالضبط.";
+"OpenEmu includes a save state feature that allows you to continue playing exactly where you left off." = "لدى OpenEmu Next ميزة حفظ الحالة التي تسمح لك بمواصلة اللعب من حيث توقفت بالضبط.";
 
-"OpenEmu needs a library to continue. You may choose an existing OpenEmu library or create a new one" = "يحتاج OpenEmu إلى مكتبة للمتابعة. يمكنك اختيار مكتبة OpenEmu موجودة بالفعل أو إنشاء مكتبة جديدة";
+"OpenEmu needs a library to continue. You may choose an existing OpenEmu library or create a new one" = "يحتاج OpenEmu Next إلى مكتبة للمتابعة. يمكنك اختيار مكتبة OpenEmu Next موجودة بالفعل أو إنشاء مكتبة جديدة";
 
-"OpenEmu uses 'Cores' to emulate games. You need the %@ Core to play %@" = "OpenEmu يستخدم 'أنوية' لمحاكاة الألعاب. ستحتاج نواة %@ لِلَعِب %@ ";
+"OpenEmu uses 'Cores' to emulate games. You need the %@ Core to play %@" = "OpenEmu Next يستخدم 'أنوية' لمحاكاة الألعاب. ستحتاج نواة %@ لِلَعِب %@ ";
 
-"OpenEmu will save and quit all games that are currently running." = "سيحفظ OpenEmu جميع الألعاب التي يتم تشغيلها حاليًا ثم يغلقها.";
+"OpenEmu will save and quit all games that are currently running." = "سيحفظ OpenEmu Next جميع الألعاب التي يتم تشغيلها حاليًا ثم يغلقها.";
 
 "Options" = "الخيارات";
 
@@ -486,7 +486,7 @@
 
 "Some migrations failed to complete properly" = "لم تكتمل بعض عمليات الترحيل بشكل صحيح";
 
-"Special thanks to everyone that made\nOpenEmu possible. To find out more\nabout our contributors, emulator cores,\ndocumentation, licenses and to issue\nbugs please visit us on our GitHub." = "شكر خاص لكل من جعل من OpenEmu ممكنًا.\n لمزيدٍ من المعلومات عن المساهمين، وأنوية المحاكاة، والتراخيص، \n وللإبلاغ عن الأخطاء تفضل بزيارتنا على موقع GitHub";
+"Special thanks to everyone that made\nOpenEmu possible. To find out more\nabout our contributors, emulator cores,\ndocumentation, licenses and to issue\nbugs please visit us on our GitHub." = "شكر خاص لكل من جعل من OpenEmu Next ممكنًا.\n لمزيدٍ من المعلومات عن المساهمين، وأنوية المحاكاة، والتراخيص، \n وللإبلاغ عن الأخطاء تفضل بزيارتنا على موقع GitHub";
 
 "Start Scanning" = "بدأ المسح";
 
@@ -556,7 +556,7 @@
 
 "Warning" = "تحذير";
 
-"With OpenEmu you can save your progress at any time using save states. We will even make auto saves for you, when you leave a game. Come back here to get an overview of all your saves." = "مع OpenEmu يمكنك حفظ تقدمك في أي وقت باستخدام حفظ الحالة. سنقوم بعمل حالات حفظ تلقائية عند مغادرتك اللعبة. بامكانك استعراض جميع حالات الحفظ هنا.";
+"With OpenEmu you can save your progress at any time using save states. We will even make auto saves for you, when you leave a game. Come back here to get an overview of all your saves." = "مع OpenEmu Next يمكنك حفظ تقدمك في أي وقت باستخدام حفظ الحالة. سنقوم بعمل حالات حفظ تلقائية عند مغادرتك اللعبة. بامكانك استعراض جميع حالات الحفظ هنا.";
 
 "Won't be able to recognize it as special save state…" = "لن تكون قادرًا على التعرف عليها كحالة حفظ خاصة…";
 
@@ -590,15 +590,15 @@
 
 "An issue was detected with one of your controllers." = "تم اكتشاف مشكلة مع أحد وحدات التحكم خاصتك.";//UNTESTED  // Headline for bindings repaired alert
 
-"The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected." = "The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected.";//TODO  // Message for bindings repaired alert
+"The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected." = "The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu Next. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected.";//TODO  // Message for bindings repaired alert
 
 "Keycode 0x%lX" = "رمز المفتاح 0x%lX";//UNTESTED  // Fallback for unknown keys
 
-"Your Mac is too old for this version of OpenEmu" = "الـmac خاصتك لا يتوافق مع إصدار OpenEmu هذا";//UNTESTED  // Message for the alert which appears when no Metal-enabled GPUs are detected
+"Your Mac is too old for this version of OpenEmu" = "الـmac خاصتك لا يتوافق مع إصدار OpenEmu Next هذا";//UNTESTED  // Message for the alert which appears when no Metal-enabled GPUs are detected
 
-"Since version 2.1, OpenEmu requires a GPU which supports Metal. Metal is available on all Macs that support macOS 10.14 or later.\n\nAs OpenEmu does not work with your current hardware/software configuration, it will now close." = "منذ اصدار ٢.١،أصبح OpenEmu يحتاج إلى شريحة رسومات تدعم. Metel متوفرة على جميع أجهزة الـMac التي تعمل بنظام macOS ١٠.١٤";//UNTESTED  // Informative text for the alert which appears when no Metal-enabled GPUs are detected
+"Since version 2.1, OpenEmu requires a GPU which supports Metal. Metal is available on all Macs that support macOS 10.14 or later.\n\nAs OpenEmu does not work with your current hardware/software configuration, it will now close." = "منذ اصدار ٢.١،أصبح OpenEmu Next يحتاج إلى شريحة رسومات تدعم. Metel متوفرة على جميع أجهزة الـMac التي تعمل بنظام macOS ١٠.١٤";//UNTESTED  // Informative text for the alert which appears when no Metal-enabled GPUs are detected
 
-"Quit OpenEmu" = "الخروج من OpenEmu";  // Button title for the alert which appears when no Metal-enabled GPUs are detected
+"Quit OpenEmu" = "الخروج من OpenEmu Next";  // Button title for the alert which appears when no Metal-enabled GPUs are detected
 
 "The %@ core plugin is deprecated" = "إضافة النواة %@ تم إلغاء دعمها";//UNTESTED  // Message title (removal far away)
 
@@ -618,9 +618,9 @@
 
 "Ignore" = "تجاهل";
 
-"ALERT_INPUT_MONITORING_HEADLINE" = "يتطلب OpenEmu أُذونات إضافية";
+"ALERT_INPUT_MONITORING_HEADLINE" = "يتطلب OpenEmu Next أُذونات إضافية";
 
-"ALERT_INPUT_MONITORING_PART1" = "يجب منح OpenEmu الإذن لمراقبة الإدخال لاستخدام لوحة المفاتيح كجهاز إدخال.";
+"ALERT_INPUT_MONITORING_PART1" = "يجب منح OpenEmu Next الإذن لمراقبة الإدخال لاستخدام لوحة المفاتيح كجهاز إدخال.";
 
 "ALERT_INPUT_MONITORING_PART2" = "Toggling the permission may also resolve keyboard input issues.";//TODO
 
@@ -656,7 +656,7 @@
 
 "NOT FOUND: \"%@\"" = "تعذر العثور على: \"%@\"";//UNTESTED  // Import error description: referenced file not found
 
-"Choose Apple menu  > System Preferences, click Security & Privacy then select the Privacy tab. Remove the existing Files and Folders permission for OpenEmu, if exists, and instead grant Full Disk Access." = "اذهب الى قائمة أبل  > إعدادات النظام، ثم انقر على الأمان و الخصوصية تم حدد تبويب الحماية. قم بإزالة أذونات الوصول إلى الملفات و المجلدات الخاصة بـOpenEmu، إن وجدت، وبدلًا من ذلك امنح الإذن للوصول للقرص بالكامل";//UNTESTED
+"Choose Apple menu  > System Preferences, click Security & Privacy then select the Privacy tab. Remove the existing Files and Folders permission for OpenEmu, if exists, and instead grant Full Disk Access." = "اذهب الى قائمة أبل  > إعدادات النظام، ثم انقر على الأمان و الخصوصية تم حدد تبويب الحماية. قم بإزالة أذونات الوصول إلى الملفات و المجلدات الخاصة بـOpenEmu Next، إن وجدت، وبدلًا من ذلك امنح الإذن للوصول للقرص بالكامل";//UNTESTED
 
 "Decrease Grid Size" = "تقليل حجم الشبكة";//UNTESTED
 
@@ -670,7 +670,7 @@
 
 "Not assigned" = "لَمْ يَتِمْ تَعْيينُه"; // Controls preferences, accessibility title (key is not mapped, “empty”)
 
-"OpenEmu could not download required data from the internet" = "تعذر على OpenEmu تحميل البيانات المطلوبة من الإنترنت";//UNTESTED  // Setup Assistant
+"OpenEmu could not download required data from the internet" = "تعذر على OpenEmu Next تحميل البيانات المطلوبة من الإنترنت";//UNTESTED  // Setup Assistant
 
 "An error occurred while preparing the setup assistant. (%@) Make sure you are connected to the internet and try again." = "حدث خطأ أثناء القيام بتحضير مساعد التنصيب. (%@) تأكد من كونك متصلًا بالشبكة ثم حاول مجددًا";//TODO  // Setup Assistant
 
@@ -688,9 +688,9 @@
 
 "Reopen without loading state" = "أعد الفتح بدون تحميل الحالة";//UNTESTED
 
-"MOVE_ALERT_TITLE" = "انقل OpenEmu إلى مجلد التطبيقات";//UNTESTED
+"MOVE_ALERT_TITLE" = "انقل OpenEmu Next إلى مجلد التطبيقات";//UNTESTED
 
-"MOVE_ALERT_INFO_TEXT" = "يحب نقل OpenEmu إلى مجلد التطبيقات ليعمل بشكل صحيح";//UNTESTED
+"MOVE_ALERT_INFO_TEXT" = "يحب نقل OpenEmu Next إلى مجلد التطبيقات ليعمل بشكل صحيح";//UNTESTED
 
 "MOVE_ALERT_NEEDS_AUTH" = "You need to authenticate with an administrator name and password to complete this step. Alternatively, you can choose a different location or quit the App and move it manually.";//TODO
 

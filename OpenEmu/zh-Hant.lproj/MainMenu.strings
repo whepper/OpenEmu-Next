@@ -33,15 +33,14 @@
 
 "Preferences…" = "偏好設定…";
 
-"Check for Updates…" = "檢查更新…";
 
-"About OpenEmu" = "關於 OpenEmu";
+"About OpenEmu Next" = "關於 OpenEmu Next";
 
-"Hide OpenEmu" = "隱藏 OpenEmu";
+"Hide OpenEmu Next" = "隱藏 OpenEmu Next";
 
 "Show All" = "全部顯示";
 
-"Quit OpenEmu" = "退出 OpenEmu";
+"Quit OpenEmu Next" = "退出 OpenEmu Next";
 
 "Services" = "服務";
 
@@ -123,13 +122,12 @@
 
 "Next Display Mode" = "下一個顯示模式";
 
-"OpenEmu Web Site" = "OpenEmu 網站";
+"OpenEmu Next on GitHub" = "GitHub 上的 OpenEmu Next";
 
 "Always Hide HUD" = "總是隱藏 HUD";
 
 "Submit Feedback" = "提交反饋";
 
-"Send a Donation…" = "Send a Donation…";
 
 "User Guide" = "用戶指南";
 

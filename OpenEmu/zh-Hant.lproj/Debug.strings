@@ -79,7 +79,7 @@
 
 "Perform Sanity Check on Database" = "對資料庫執行完整性檢查";
 
-"While performing this operation OpenEmu will be unresponsive." = "執行此操作時 OpenEmu 將無響應。";
+"While performing this operation OpenEmu will be unresponsive." = "執行此操作時 OpenEmu Next 將無響應。";
 
 "Delete useless image objects" = "刪除無用的圖像物件";
 

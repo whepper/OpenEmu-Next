@@ -33,15 +33,14 @@
 
 "Preferences…" = "Preferenze…";
 
-"Check for Updates…" = "Controlla aggiornamenti…";
 
-"About OpenEmu" = "Informazioni su OpenEmu";
+"About OpenEmu Next" = "Informazioni su OpenEmu Next";
 
-"Hide OpenEmu" = "Nascondi OpenEmu";
+"Hide OpenEmu Next" = "Nascondi OpenEmu Next";
 
 "Show All" = "Mostra tutte";
 
-"Quit OpenEmu" = "Esci da OpenEmu";
+"Quit OpenEmu Next" = "Esci da OpenEmu Next";
 
 "Services" = "Servizi";
 
@@ -119,7 +118,7 @@
 
 "Release Notes" = "Note di rilascio";
 
-"OpenEmu Web Site" = "Sito Web OpenEmu";
+"OpenEmu Next on GitHub" = "OpenEmu Next su GitHub";
 
 "Always Hide HUD" = "Nascondi sempre i controlli";
 
@@ -127,7 +126,6 @@
 
 "User Guide" = "Manuale utente";
 
-"Send a Donation…" = "Invia una donazione…";
 
 "Next Display Mode" = "Vista successiva";
 

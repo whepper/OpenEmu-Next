@@ -33,15 +33,14 @@
 
 "Preferences…" = "Настройки…";
 
-"Check for Updates…" = "Проверить обновления…";
 
-"About OpenEmu" = "О программе OpenEmu";
+"About OpenEmu Next" = "О программе OpenEmu Next";
 
-"Hide OpenEmu" = "Скрыть OpenEmu";
+"Hide OpenEmu Next" = "Скрыть OpenEmu Next";
 
 "Show All" = "Показать все";
 
-"Quit OpenEmu" = "Завершить OpenEmu";
+"Quit OpenEmu Next" = "Завершить OpenEmu Next";
 
 "Services" = "Службы";
 
@@ -119,7 +118,7 @@
 
 "Release Notes" = "Примечания к выпуску";
 
-"OpenEmu Web Site" = "Сайт OpenEmu";
+"OpenEmu Next on GitHub" = "OpenEmu Next на GitHub";
 
 "Always Hide HUD" = "Прятать управление";
 
@@ -127,7 +126,6 @@
 
 "User Guide" = "Руководство пользователя";
 
-"Send a Donation…" = "Отправить пожертвование…";
 
 "Next Display Mode" = "Следующий режим отображения";
 

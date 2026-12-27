@@ -80,15 +80,14 @@
 
 "Preferences…" = "التفضيلات…";
 
-"Check for Updates…" = "تحقق من التحديثات…";
 
-"About OpenEmu" = "عن OpenEmu";
+"About OpenEmu Next" = "عن OpenEmu Next";
 
-"Hide OpenEmu" = "إخفاء OpenEmu";
+"Hide OpenEmu Next" = "إخفاء OpenEmu Next";
 
 "Show All" = "إظهار الجميع";
 
-"Quit OpenEmu" = "الخروج من OpenEmu";
+"Quit OpenEmu Next" = "الخروج من OpenEmu Next";
 
 "Services" = "الخدمات";
 
@@ -172,13 +171,12 @@
 
 "Next Display Mode" = "وضع العرض التالي";
 
-"OpenEmu Web Site" = "موقع OpenEmu";
+"OpenEmu Next on GitHub" = "OpenEmu Next على GitHub";
 
 "Always Hide HUD" = "دائمًا اخفي شريط التحكم داخل نافذة اللعبة";
 
 "Submit Feedback" = "إرسال ملاحظات";
 
-"Send a Donation…" = "تبرع…";
 
 "User Guide" = "دليل الاستخدام";
 

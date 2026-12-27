@@ -5,7 +5,7 @@
 
 "%@ games will appear here. Check out %@ on how to add disc-based games." = "„%@“-Spiele erscheinen hier. Erfahre in %@, wie man Disc-basierte Spiele hinzufügt.";
 
-"%@ games you add to OpenEmu will appear in this Console Library" = "„%@“-Spiele, die du zu OpenEmu hinzufügst, erscheinen in dieser Ansicht.";
+"%@ games you add to OpenEmu will appear in this Console Library" = "„%@“-Spiele, die du zu OpenEmu Next hinzufügst, erscheinen in dieser Ansicht.";
 
 "%ux" = "%ux";
 
@@ -45,7 +45,7 @@
 
 "Are you sure you want to delete the selected games from your OpenEmu library?" = "Möchtest du die ausgewählten Spiele wirklich aus der Mediathek löschen?";
 
-"Are you sure you want to quit the application?" = "Möchtest du OpenEmu wirklich beenden?";
+"Are you sure you want to quit the application?" = "Möchtest du OpenEmu Next wirklich beenden?";
 
 "Are you sure you want to remove the selected game from the collection?" = "Möchtest du das ausgewählte Spiel wirklich aus der Sammlung entfernen?";
 
@@ -319,15 +319,15 @@
 
 "Open Library" = "Konsole anzeigen";
 
-"OpenEmu could not find a Core to launch the game" = "OpenEmu konnte keinen Kern finden, um das Spiel zu starten";
+"OpenEmu could not find a Core to launch the game" = "OpenEmu Next konnte keinen Kern finden, um das Spiel zu starten";
 
-"OpenEmu includes a save state feature that allows you to continue playing exactly where you left off." = "OpenEmu besitzt eine Funktion, dank der du dort weiterspielen kannst, wo du zuletzt aufgehört hast.";
+"OpenEmu includes a save state feature that allows you to continue playing exactly where you left off." = "OpenEmu Next besitzt eine Funktion, dank der du dort weiterspielen kannst, wo du zuletzt aufgehört hast.";
 
-"OpenEmu needs a library to continue. You may choose an existing OpenEmu library or create a new one" = "OpenEmu benötigt zum Fortfahren eine Mediathek. Du kannst eine vorhandene OpenEmu-Mediathek wählen oder eine neue erstellen.";
+"OpenEmu needs a library to continue. You may choose an existing OpenEmu library or create a new one" = "OpenEmu Next benötigt zum Fortfahren eine Mediathek. Du kannst eine vorhandene OpenEmu Next-Mediathek wählen oder eine neue erstellen.";
 
-"OpenEmu uses 'Cores' to emulate games. You need the %@ Core to play %@" = "OpenEmu nutzt sogenannte „Kerne“, um Spiele zu emulieren. Du benötigst den „%1$@“-Kern, um „%2$@“ zu spielen.";
+"OpenEmu uses 'Cores' to emulate games. You need the %@ Core to play %@" = "OpenEmu Next nutzt sogenannte „Kerne“, um Spiele zu emulieren. Du benötigst den „%1$@“-Kern, um „%2$@“ zu spielen.";
 
-"OpenEmu will save and quit all games that are currently running." = "OpenEmu wird alle derzeit laufenden Spiele sichern und beenden.";
+"OpenEmu will save and quit all games that are currently running." = "OpenEmu Next wird alle derzeit laufenden Spiele sichern und beenden.";
 
 "Options" = "Optionen";
 
@@ -441,7 +441,7 @@
 
 "Some migrations failed to complete properly" = "Einige Migrationen konnten nicht korrekt durchgeführt werden";
 
-"Special thanks to everyone that made\nOpenEmu possible. To find out more\nabout our contributors, emulator cores,\ndocumentation, licenses and to issue\nbugs please visit us on our GitHub." = "Vielen Dank an alle, die\nOpenEmu möglich gemacht haben.\nUm mehr über unsere Mitwirkenden, Emulator-Kerne, Dokumentation und Lizenzen zu erfahren oder um Fehler zu melden, besuche uns auf GitHub.";
+"Special thanks to everyone that made\nOpenEmu possible. To find out more\nabout our contributors, emulator cores,\ndocumentation, licenses and to issue\nbugs please visit us on our GitHub." = "Vielen Dank an alle, die\nOpenEmu Next möglich gemacht haben.\nUm mehr über unsere Mitwirkenden, Emulator-Kerne, Dokumentation und Lizenzen zu erfahren oder um Fehler zu melden, besuche uns auf GitHub.";
 
 "Start Scanning" = "Wiimote suchen";
 
@@ -523,7 +523,7 @@
 
 "You can't move your library into one of its subfolders." = "Die Mediathek kann nicht in einen ihrer Unterordner verschoben werden.";
 
-"You need to restart the application to commit the change" = "OpenEmu muss neu gestartet werden, um die Änderung anzuwenden";
+"You need to restart the application to commit the change" = "OpenEmu Next muss neu gestartet werden, um die Änderung anzuwenden";
 
 "Your game finished importing, do you want to play it now?" = "Das Spiel wurde importiert. Möchtest du es jetzt spielen?";
 
@@ -545,15 +545,15 @@
 
 "An issue was detected with one of your controllers." = "Bei einem deiner Controller wurde ein Problem festgestellt.";  // Headline for bindings repaired alert
 
-"The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected." = "Das Tastenprofil eines deiner Controller hat sich seit dem letzten Verbinden mit OpenEmu verändert, daher wurden einige deiner Tastenzuordnungen des betroffenen Controllers zurückgesetzt.\n\nDu kannst die Tastenbelegung in den Einstellungen unter „Steuerung“ überprüfen.";  // Message for bindings repaired alert
+"The button profile for one of your controllers does not match the profile detected the last time it was connected to OpenEmu. Some of the controls associated to the affected controller were reset.\n\nYou can go to the Controls preferences to check which associations were affected." = "Das Tastenprofil eines deiner Controller hat sich seit dem letzten Verbinden mit OpenEmu Next verändert, daher wurden einige deiner Tastenzuordnungen des betroffenen Controllers zurückgesetzt.\n\nDu kannst die Tastenbelegung in den Einstellungen unter „Steuerung“ überprüfen.";  // Message for bindings repaired alert
 
 "Keycode 0x%lX" = "Tastencode 0x%lX";  // Fallback for unknown keys
 
-"Your Mac is too old for this version of OpenEmu" = "Dein Mac ist zu alt für diese OpenEmu-Version";  // Message for the alert which appears when no Metal-enabled GPUs are detected
+"Your Mac is too old for this version of OpenEmu" = "Dein Mac ist zu alt für diese OpenEmu Next-Version";  // Message for the alert which appears when no Metal-enabled GPUs are detected
 
-"Since version 2.1, OpenEmu requires a GPU which supports Metal. Metal is available on all Macs that support macOS 10.14 or later.\n\nAs OpenEmu does not work with your current hardware/software configuration, it will now close." = "OpenEmu benötigt seit Version 2.1 eine GPU, die Metal unterstützt. Metal ist auf allen Macs verfügbar, die macOS 10.14 oder neuer unterstützen.";  // Informative text for the alert which appears when no Metal-enabled GPUs are detected
+"Since version 2.1, OpenEmu requires a GPU which supports Metal. Metal is available on all Macs that support macOS 10.14 or later.\n\nAs OpenEmu does not work with your current hardware/software configuration, it will now close." = "OpenEmu Next benötigt seit Version 2.1 eine GPU, die Metal unterstützt. Metal ist auf allen Macs verfügbar, die macOS 10.14 oder neuer unterstützen.";  // Informative text for the alert which appears when no Metal-enabled GPUs are detected
 
-"Quit OpenEmu" = "OpenEmu beenden";  // Button title for the alert which appears when no Metal-enabled GPUs are detected
+"Quit OpenEmu" = "OpenEmu Next beenden";  // Button title for the alert which appears when no Metal-enabled GPUs are detected
 
 "The %@ core plugin is deprecated" = "Der Kern „%@“ ist veraltet";  // Message title (removal far away)
 
@@ -573,9 +573,9 @@
 
 "Ignore" = "Ignorieren";
 
-"ALERT_INPUT_MONITORING_HEADLINE" = "OpenEmu benötigt zusätzliche Rechte";
+"ALERT_INPUT_MONITORING_HEADLINE" = "OpenEmu Next benötigt zusätzliche Rechte";
 
-"ALERT_INPUT_MONITORING_PART1" = "OpenEmu benötigt Input-Monitoring-Rechte, damit die Tastatur als Eingabegerät verwendet werden kann.";
+"ALERT_INPUT_MONITORING_PART1" = "OpenEmu Next benötigt Input-Monitoring-Rechte, damit die Tastatur als Eingabegerät verwendet werden kann.";
 
 "ALERT_INPUT_MONITORING_PART2" = "Das Aus-/Abwählen der Berechtigung kann dabei helfen, Tastatureingabeprobleme zu beheben.";
 
@@ -587,7 +587,7 @@
 
 "Moving the Game Library is not recommended" = "Das Bewegen der Mediathek wird nicht empfohlen";  //Message headline (attempted to change location of library)
 
-"ALERT_MOVE_LIBRARY_HTML" = "Die OpenEmu-Mediathek enthät eine Datenbankdatei, die beschädigt werden kann, wenn sie an einen der folgenden Orte bewegt wird:<br><br><ul><li>Ordner, die von einem Synchronisierungsdienst (wie <b>iCloud Drive</b>) verwaltet werden</li><li>Netzwerklaufwerke</li></ul><br>Auch das <b>Teilen der Mediathek zwischen mehreren Computern oder Benutzer:innen</b> kann zur Beschädigung führen. Dies gilt auch dann, wenn sie auf ein externes Speichermedium verschoben wird.";  // Message text (attempted to change location of library, HTML
+"ALERT_MOVE_LIBRARY_HTML" = "Die OpenEmu Next-Mediathek enthät eine Datenbankdatei, die beschädigt werden kann, wenn sie an einen der folgenden Orte bewegt wird:<br><br><ul><li>Ordner, die von einem Synchronisierungsdienst (wie <b>iCloud Drive</b>) verwaltet werden</li><li>Netzwerklaufwerke</li></ul><br>Auch das <b>Teilen der Mediathek zwischen mehreren Computern oder Benutzer:innen</b> kann zur Beschädigung führen. Dies gilt auch dann, wenn sie auf ein externes Speichermedium verschoben wird.";  // Message text (attempted to change location of library, HTML
 
 "I understand the risks" = "Ich bin mir der Risiken bewusst";  // OK button (attempted to change location of library)
 
@@ -613,7 +613,7 @@
 
 "NOT FOUND: \"%@\"" = "NICHT GEFUNDEN: \"%@\"";  // Import error description: referenced file not found
 
-"Choose Apple menu  > System Preferences, click Security & Privacy then select the Privacy tab. Remove the existing Files and Folders permission for OpenEmu, if exists, and instead grant Full Disk Access." = "Wähle Apple-Menü  > Systemeinstellungen, klicke auf Sicherheit und wähle dann den Datenschutz-Tab aus. Entferne die eventuell bestehende „Dateien und Ordner“-Berechtigung für OpenEmu und gestatte stattdessen den Festplattenvollzugriff.";
+"Choose Apple menu  > System Preferences, click Security & Privacy then select the Privacy tab. Remove the existing Files and Folders permission for OpenEmu, if exists, and instead grant Full Disk Access." = "Wähle Apple-Menü  > Systemeinstellungen, klicke auf Sicherheit und wähle dann den Datenschutz-Tab aus. Entferne die eventuell bestehende „Dateien und Ordner“-Berechtigung für OpenEmu Next und gestatte stattdessen den Festplattenvollzugriff.";
 
 "Decrease Grid Size" = "Gitter verkleinern";
 
@@ -627,7 +627,7 @@
 
 "Not assigned" = "Nicht zugewiesen"; // Controls preferences, accessibility title (key is not mapped, “empty”)
 
-"OpenEmu could not download required data from the internet" = "OpenEmu konnte die erforderlichen Daten nicht laden";  // Setup Assistant
+"OpenEmu could not download required data from the internet" = "OpenEmu Next konnte die erforderlichen Daten nicht laden";  // Setup Assistant
 
 "An error occurred while preparing the setup assistant. (%@) Make sure you are connected to the internet and try again." = "Ein Fehler ist aufgetreten. (%@) Stelle sicher, dass du mit dem Internet verbunden bist und versuche es erneut.";  // Setup Assistant
 
@@ -647,7 +647,7 @@
 
 "MOVE_ALERT_TITLE" = "In „Programme“-Ordner verschieben";
 
-"MOVE_ALERT_INFO_TEXT" = "OpenEmu muss in den „Programme“-Ordner verschoben werden, um korrekt funktionieren zu können.";
+"MOVE_ALERT_INFO_TEXT" = "OpenEmu Next muss in den „Programme“-Ordner verschoben werden, um korrekt funktionieren zu können.";
 
 "MOVE_ALERT_NEEDS_AUTH" = "Hierfür musst du den Namen und das Passwort eines Admin-Kontos eingeben. Alternativ kannst du einen anderen Ort auswählen oder die App beenden und manuell verschieben.";
 
