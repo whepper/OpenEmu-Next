@@ -27,7 +27,6 @@
 
 "All Games" = "Tous les jeux";
 
-"All Homebrew" = "Tous les jeux homebrew";
 
 "Already in library:" = "Déjà dans la bibliothèque :";
 
@@ -75,7 +74,6 @@
 
 "Cheat Description" = "Description du code";
 
-"Check out some excellent homebrew games." = "Découvrez d’excellents jeux homebrew.";
 
 "Choose a valid file." = "Sélectionner un fichier valide.";
 
@@ -209,9 +207,7 @@
 
 "Everything" = "Tout";
 
-"Featured Games" = "Jeux en vedette";
 
-"Fetching Games…" = "Récupération des jeux…";
 
 "Filter by:" = "Filtrer par :";
 
@@ -229,7 +225,6 @@
 
 "Hide \"%@\"" = "Masquer « %@ »";
 
-"Homebrew Games" = "Jeux homebrew";
 
 "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②." = "Si un bouton rouge est présent sur le couvercle des piles, appuyez dessus.\nSinon, maintenez enfoncés les boutons ①+②.";
 
@@ -295,7 +290,6 @@
 
 "No game played yet!" = "Aucun jeu lancé !";
 
-"No Internet Connection" = "Aucune connexion Internet";
 
 "No permission to open:" = "Aucune autorisation pour ouvrir :";
 
@@ -535,7 +529,6 @@
 
 "Toolbar: Screenshots" = "Captures";
 
-"Toolbar: Homebrew" = "Homebrew";
 
 "Grid Size" = "Taille de la grille";
 

@@ -27,7 +27,6 @@
 
 "All Games" = "Todos os jogos";
 
-"All Homebrew" = "Todos os Homebrews";
 
 "Already in library:" = "Already in library:";  // TODO
 
@@ -75,7 +74,6 @@
 
 "Cheat Description" = "Descrição da Trapaça";
 
-"Check out some excellent homebrew games." = "Veja alguns jogos homebrew excelentes";
 
 "Choose a valid file." = "Escolha um arquivo válido.";
 
@@ -209,9 +207,7 @@
 
 "Everything" = "Tudo";
 
-"Featured Games" = "Jogos em Destaque";
 
-"Fetching Games…" = "Buscando Jogos…";
 
 "Filter by:" = "Filtrar por:";
 
@@ -229,7 +225,6 @@
 
 "Hide \"%@\"" = "Esconder \"%@\"";
 
-"Homebrew Games" = "Jogos Homebrew";
 
 "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②." = "Se houver um botão vermelho atrás da capa da tampa da bateria, aperte-o.\nSenão, seguro os botões ①+②.";
 
@@ -295,7 +290,6 @@
 
 "No game played yet!" = "Nenhum jogo ainda foi jogado!";
 
-"No Internet Connection" = "Sem Conexão com a Internet";
 
 "No permission to open:" = "No permission to open:";  // TODO
 
@@ -535,7 +529,6 @@
 
 "Toolbar: Screenshots" = "Screenshots"; // TODO
 
-"Toolbar: Homebrew" = "Homebrew";
 
 "Grid Size" = "Grid Size";   // TODO shown when the corresponding item does not fit in the main window's toolbar
 

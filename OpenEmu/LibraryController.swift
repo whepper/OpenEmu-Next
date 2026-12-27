@@ -31,7 +31,7 @@ final class LibraryController: NSTabViewController, NSMenuItemValidation {
     }
     
     enum Category: Int, CaseIterable {
-        case games, saveStates, screenshots, homebrew
+        case games, saveStates, screenshots
     }
     
     enum ViewMode: Int {
@@ -89,9 +89,8 @@ final class LibraryController: NSTabViewController, NSMenuItemValidation {
         // HACK: force NIB to load, so GameScannerViewController is initialized
         _ = tabViewItems[0].view
         
-        if let category = Category(rawValue: UserDefaults.standard.integer(forKey: DefaultKeys.lastCategory.rawValue)) {
-            selectedCatagory = category
-        }
+        let storedCategory = Category(rawValue: UserDefaults.standard.integer(forKey: DefaultKeys.lastCategory.rawValue)) ?? .games
+        selectedCatagory = storedCategory
         
         newSaveStatesViewObserver = Self.$useNewSaveStatesViewController.observe { [weak self] _, newValue in
             guard
@@ -207,13 +206,6 @@ final class LibraryController: NSTabViewController, NSMenuItemValidation {
                 item.viewController = ctrl
                 addTabViewItem(item)
             }
-        }
-        do {
-            let ctrl = HomebrewViewController()
-            ctrl.database = database
-            let item = NSTabViewItem(identifier: "org.openemu.category.homebrew")
-            item.viewController = ctrl
-            addTabViewItem(item)
         }
     }
     

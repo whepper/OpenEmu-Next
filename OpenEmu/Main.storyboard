@@ -572,14 +572,6 @@ CA
                                                 <action selector="switchCategoryFromMenu:" target="-1" id="AYz-Na-vbL"/>
                                             </connections>
                                         </menuItem>
-                                        <menuItem title="Toolbar: Homebrew" tag="103" enabled="NO" keyEquivalent="6" id="yyQ-AF-6uo">
-                                            <userDefinedRuntimeAttributes>
-                                                <userDefinedRuntimeAttribute type="boolean" keyPath="localizeTitle" value="YES"/>
-                                            </userDefinedRuntimeAttributes>
-                                            <connections>
-                                                <action selector="switchCategoryFromMenu:" target="-1" id="p65-fo-Zel"/>
-                                            </connections>
-                                        </menuItem>
                                         <menuItem isSeparatorItem="YES" tag="1" id="eG3-hO-28O"/>
                                         <menuItem title="Decrease Grid Size" tag="199" hidden="YES" keyEquivalent="-" allowsKeyEquivalentWhenHidden="YES" id="flF-hP-opV">
                                             <userDefinedRuntimeAttributes>

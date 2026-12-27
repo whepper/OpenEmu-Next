@@ -27,7 +27,6 @@
 
 "All Games" = "All Games";
 
-"All Homebrew" = "All Homebrew";
 
 "Already in library:" = "Already in library:";
 
@@ -75,7 +74,6 @@
 
 "Cheat Description" = "Cheat Description";
 
-"Check out some excellent homebrew games." = "Check out some excellent homebrew games.";
 
 "Choose a valid file." = "Choose a valid file.";
 
@@ -209,9 +207,7 @@
 
 "Everything" = "Everything"; // Search field menu, search everything item title
 
-"Featured Games" = "Featured Games";
 
-"Fetching Games…" = "Fetching Games…";
 
 "Filter by:" = "Filter by:"; // Search field menu, first item, instructional
 
@@ -229,9 +225,7 @@
 
 "Hide \"%@\"" = "Hide “%@”";
 
-"Homebrew Games" = "Homebrew Games";
 
-"Homebrew games are not available in this version of OpenEmu Next." = "Homebrew games are not available in this version of OpenEmu Next.";
 
 "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②." = "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②.";
 
@@ -297,7 +291,6 @@
 
 "No game played yet!" = "No game played yet!";
 
-"No Internet Connection" = "No Internet Connection";
 
 "No permission to open:" = "No permission to open:";
 
@@ -537,7 +530,6 @@
 
 "Toolbar: Screenshots" = "Screenshots";
 
-"Toolbar: Homebrew" = "Homebrew";
 
 "Grid Size" = "Grid Size";   // shown when the corresponding item does not fit in the main window's toolbar
 

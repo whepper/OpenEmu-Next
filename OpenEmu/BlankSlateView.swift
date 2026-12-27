@@ -28,11 +28,6 @@ import OpenEmuKit
 @objc(OEBlankSlateView)
 class BlankSlateView: NSView {
     
-    enum Mode {
-        case homebrewLoading
-        case homebrewError(Error?)
-    }
-    
     private enum Layout {
         static let containerSize = NSSize(width: 427, height: 418)
         
@@ -59,21 +54,6 @@ class BlankSlateView: NSView {
     private let containerView = NSView()
     private let dragIndicationLayer = CALayer()
     private lazy var lastDragOperation: NSDragOperation = []
-    
-    private lazy var isLoading = false {
-        didSet {
-            if isLoading {
-                boxImageView.removeFromSuperview()
-                containerView.addSubview(spinnerView)
-                NSLayoutConstraint.activate([
-                    spinnerView.topAnchor.constraint(equalTo: containerView.topAnchor, constant: Layout.boxImageToTop),
-                    spinnerView.centerXAnchor.constraint(equalTo: containerView.centerXAnchor),
-                ])
-            } else {
-                spinnerView.removeFromSuperview()
-            }
-        }
-    }
     
     private var boxImage: NSImage? {
         get {
@@ -138,13 +118,6 @@ class BlankSlateView: NSView {
     }
     
     // MARK: - Views
-    
-    private lazy var spinnerView: BlankSlateSpinnerView = {
-        let spinnerView = BlankSlateSpinnerView()
-        spinnerView.translatesAutoresizingMaskIntoConstraints = false
-        
-        return spinnerView
-    }()
     
     private lazy var boxBorderImageView: NSImageView = {
         let boxBorderImageView = NSImageView()
@@ -301,23 +274,6 @@ class BlankSlateView: NSView {
             
             headline = NSLocalizedString("Screenshots", comment: "")
             informationalText = NSLocalizedString("Create your personal collection of screenshots. To take a screenshot, you can use the keyboard shortcut ⌘ + T while playing a game.", comment: "")
-        }
-        else if let representedObject = representedObject as? Mode {
-            
-            switch representedObject {
-            case .homebrewLoading:
-                isLoading = true
-                boxText = NSLocalizedString("Fetching Games…", comment: "Homebrew Blank Slate View Updating Info")
-                
-                headline = NSLocalizedString("Homebrew Games", comment: "")
-                informationalText = NSLocalizedString("Check out some excellent homebrew games.", comment: "")
-            case let .homebrewError(error):
-                boxImage = NSImage(named: "blank_slate_warning")
-                boxText = NSLocalizedString("No Internet Connection", comment: "Homebrew Blank Slate View Error Info")
-                
-                headline = NSLocalizedString("Homebrew Games", comment: "")
-                informationalText = error?.localizedDescription ?? ""
-            }
         }
         else {
             assertionFailure("Unknown represented object: \(String(describing: representedObject))")

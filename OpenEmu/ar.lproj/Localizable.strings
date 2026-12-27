@@ -74,7 +74,6 @@
 
 "All Games" = "جميع الألعاب";
 
-"All Homebrew" = "جميع الـ Homebrew";
 
 "Already in library:" = "موجودة بالفعل في المكتبة:";
 
@@ -122,7 +121,6 @@
 
 "Cheat Description" = "وصف الغش";
 
-"Check out some excellent homebrew games." = "تحقق من بعض ألعاب homebrew الممتازة.";
 
 "Choose a valid file." = "اختر ملفًا صالحًا.";
 
@@ -256,9 +254,7 @@
 
 "Everything" = "كل شيء"; // Search field menu, search everything item title
 
-"Featured Games" = "ألعاب مميزة";
 
-"Fetching Games…" = "جار جلب الألعاب…";
 
 "Filter by:" = "الترشيح بـ:"; // Search field menu, first item, instructional
 
@@ -276,7 +272,6 @@
 
 "Hide \"%@\"" = "اخفي “%@”";
 
-"Homebrew Games" = "ألعاب Homebrew";
 
 "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②." = "إذا كان هناك زر أحمر على غطاء البطارية الخلفي ، فاضغط عليه. \n وإذا لم يكن كذلك ، اضغط مطولاً على الأزرار ① + ②.";//UNTESTED
 
@@ -342,7 +337,6 @@
 
 "No game played yet!" = "لم يتم لعب لعبة حتى الآن!";
 
-"No Internet Connection" = "غير متصل بالإنترنت";
 
 "No permission to open:" = "لا يوجد إذن للفتح:";
 
@@ -580,7 +574,6 @@
 
 "Toolbar: Screenshots" = "لقطات الشاشة";
 
-"Toolbar: Homebrew" = "Homebrew";
 
 "Grid Size" = "حجم الشبكة";   // shown when the corresponding item does not fit in the main window's toolbar
 

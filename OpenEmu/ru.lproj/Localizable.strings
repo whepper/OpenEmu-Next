@@ -27,7 +27,6 @@
 
 "All Games" = "Все игры";
 
-"All Homebrew" = "Все Homebrew";
 
 "Already in library:" = "Уже в библиотеке:";
 
@@ -75,7 +74,6 @@
 
 "Cheat Description" = "Описание чит-кода";
 
-"Check out some excellent homebrew games." = "Проверьте некоторые отличные homebrew-игры.";
 
 "Choose a valid file." = "Выберите правильный файл.";
 
@@ -209,9 +207,7 @@
 
 "Everything" = "Все"; // Search field menu, search everything item title
 
-"Featured Games" = "Рекомендуемые игры";
 
-"Fetching Games…" = "Выборка игр…";
 
 "Filter by:" = "Фильтровать по:"; // Search field menu, first item, instructional
 
@@ -229,7 +225,6 @@
 
 "Hide \"%@\"" = "Скрыть \"%@\"";
 
-"Homebrew Games" = "Homebrew-игры";
 
 "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②." = "Если есть красная кнопка на задней крышке аккумулятора, нажмите ее.\nЕсли ее нет, зажмите кнопки ①+②.";
 
@@ -295,7 +290,6 @@
 
 "No game played yet!" = "Вы пока не играли ни в одну игру!";
 
-"No Internet Connection" = "Нет соединения с интернетом";
 
 "No permission to open:" = "Нет доступа для открытия:";
 
@@ -535,7 +529,6 @@
 
 "Toolbar: Screenshots" = "Снимки экрана";
 
-"Toolbar: Homebrew" = "Homebrew";
 
 "Grid Size" = "Размер сетки";   // shown when the corresponding item does not fit in the main window's toolbar
 

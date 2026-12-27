@@ -27,7 +27,6 @@
 
 "All Games" = "全てのゲーム";
 
-"All Homebrew" = "全てのHomebrew";
 
 "Already in library:" = "Already in library:";  // TODO
 
@@ -75,7 +74,6 @@
 
 "Cheat Description" = "チートの説明";
 
-"Check out some excellent homebrew games." = "Homebrewゲームをチェックする";
 
 "Choose a valid file." = "有効なファイルを選択してください。";
 
@@ -209,9 +207,7 @@
 
 "Everything" = "全て"; // Search field menu, search everything item title
 
-"Featured Games" = "フィーチャー";
 
-"Fetching Games…" = "ゲームを取得中…";
 
 "Filter by:" = "フィルター作者:"; // Search field menu, first item, instructional
 
@@ -229,7 +225,6 @@
 
 "Hide \"%@\"" = "\"%@\"を隠す";
 
-"Homebrew Games" = "Homebrewゲーム";
 
 "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②." = "背面のバッテリーカバーに赤いボタンがある場合は押してください。\nそうでない場合は①+②ボタンを押し続けてください。";
 
@@ -295,7 +290,6 @@
 
 "No game played yet!" = "まだ何のゲームもプレイされていません！";
 
-"No Internet Connection" = "インターネットに接続されていません";
 
 "No permission to open:" = "No permission to open:";  // TODO
 
@@ -535,7 +529,6 @@
 
 "Toolbar: Screenshots" = "スクリーンショット";
 
-"Toolbar: Homebrew" = "Homebrew";
 
 "Grid Size" = "グリッドサイズ";   // TODO shown when the corresponding item does not fit in the main window's toolbar
 

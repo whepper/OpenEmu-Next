@@ -27,7 +27,6 @@
 
 "All Games" = "所有遊戲";
 
-"All Homebrew" = "所有自製作品";
 
 "Already in library:" = "已在遊戲庫中:";
 
@@ -75,7 +74,6 @@
 
 "Cheat Description" = "金手指描述";
 
-"Check out some excellent homebrew games." = "試試一些優秀的自製遊戲。";
 
 "Choose a valid file." = "選擇一個有效的檔案。";
 
@@ -209,9 +207,7 @@
 
 "Everything" = "所有"; // Search field menu, search everything item title
 
-"Featured Games" = "特色遊戲";
 
-"Fetching Games…" = "正在獲取遊戲…";
 
 "Filter by:" = "篩選條件:"; // Search field menu, first item, instructional
 
@@ -229,7 +225,6 @@
 
 "Hide \"%@\"" = "隱藏“%@”";
 
-"Homebrew Games" = "自製遊戲";
 
 "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②." = "如果後電池蓋有個紅色按鈕，按這個按鈕。\n如果沒有，按下按鈕 ①+②.";
 
@@ -295,7 +290,6 @@
 
 "No game played yet!" = "還沒玩過遊戲！";
 
-"No Internet Connection" = "無互聯網連接";
 
 "No permission to open:" = "沒有開啟權限：";
 
@@ -535,7 +529,6 @@
 
 "Toolbar: Screenshots" = "螢幕快照";
 
-"Toolbar: Homebrew" = "Homebrew";
 
 "Grid Size" = "圖像大小";   // shown when the corresponding item does not fit in the main window's toolbar
 

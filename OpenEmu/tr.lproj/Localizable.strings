@@ -27,7 +27,6 @@
 
 "All Games" = "Tüm Oyunlar";
 
-"All Homebrew" = "Tüm Homebrew";
 
 "Already in library:" = "Zaten Kütüphanede:";
 
@@ -75,7 +74,6 @@
 
 "Cheat Description" = "Hile Açıklaması ";
 
-"Check out some excellent homebrew games." = "Mükemmel homebrew oyunlarına göz at.";
 
 "Choose a valid file." = "Onaylı dosya seç.";
 
@@ -209,9 +207,7 @@
 
 "Everything" = "Her şey"; // Search field menu, search everything item title
 
-"Featured Games" = "Öne Çıkan Oyunlar";
 
-"Fetching Games…" = "Oyunlar çekiliyor…";
 
 "Filter by:" = "Göre filtrele:"; // Search field menu, first item, instructional
 
@@ -229,7 +225,6 @@
 
 "Hide \"%@\"" = "Sakla “%@”";
 
-"Homebrew Games" = "Homebrew Oyunları";
 
 "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②." = "Arka batarya kapağınızda kırmızı bir buton varsa ona basın.\nEğer yoksa, ①+② butonlarını basılı tutun.";
 
@@ -295,7 +290,6 @@
 
 "No game played yet!" = "Henüz oyun oynanmadı!";
 
-"No Internet Connection" = "İnternet bağlantısı yok";
 
 "No permission to open:" = "Açmak için izin yok:";
 
@@ -535,7 +529,6 @@
 
 "Toolbar: Screenshots" = "Ekran Görüntüleri";
 
-"Toolbar: Homebrew" = "Homebrew";
 
 "Grid Size" = "Izgara Boyutu";   // shown when the corresponding item does not fit in the main window's toolbar
 

@@ -27,7 +27,6 @@
 
 "All Games" = "Alle spellen";
 
-"All Homebrew" = "Alle homebrew";
 
 "Already in library:" = "Already in library:";  // TODO
 
@@ -75,7 +74,6 @@
 
 "Cheat Description" = "Beschrijving van cheat";
 
-"Check out some excellent homebrew games." = "Check out some excellent homebrew games.";
 
 "Choose a valid file." = "Kies een geldig bestand.";
 
@@ -209,9 +207,7 @@
 
 "Everything" = "Alles"; // Search field menu, search everything item title
 
-"Featured Games" = "Noemenswaardige spellen";
 
-"Fetching Games…" = "Spellen ophalen…";
 
 "Filter by:" = "Filter op:"; // Search field menu, first item, instructional
 
@@ -229,7 +225,6 @@
 
 "Hide \"%@\"" = "Verberg \"%@\"";
 
-"Homebrew Games" = "Homebrewspellen";
 
 "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②." = "Als er een rode knop op de achterste batterijcover is, druk hem dan in.\nZoniet, hou dan de knoppen ①+② ingedrukt.";
 
@@ -295,7 +290,6 @@
 
 "No game played yet!" = "Nog geen spel gespeeld!";
 
-"No Internet Connection" = "Geen internetverbinding";
 
 "No permission to open:" = "No permission to open:";  // TODO
 
@@ -535,7 +529,6 @@
 
 "Toolbar: Screenshots" = "Schermafbeeldingen";
 
-"Toolbar: Homebrew" = "Homebrew";
 
 "Grid Size" = "Rastergrootte";   // shown when the corresponding item does not fit in the main window's toolbar
 

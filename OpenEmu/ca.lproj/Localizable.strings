@@ -27,7 +27,6 @@
 
 "All Games" = "Tots els jocs";
 
-"All Homebrew" = "Tots els «homebrew»";
 
 "Already in library:" = "Ja és a la biblioteca:";
 
@@ -75,7 +74,6 @@
 
 "Cheat Description" = "Descripció del truc";
 
-"Check out some excellent homebrew games." = "Proveu alguns jocs homebrew excel·lents.";
 
 "Choose a valid file." = "Seleccioneu un fitxer vàlid.";
 
@@ -209,9 +207,7 @@
 
 "Everything" = "Tots"; // Search field menu, search everything item title
 
-"Featured Games" = "Jocs destacats";
 
-"Fetching Games…" = "S'estan obtenint els jocs…";
 
 "Filter by:" = "Filtra per:"; // Search field menu, first item, instructional
 
@@ -229,7 +225,6 @@
 
 "Hide \"%@\"" = "Amaga \"%@\"";
 
-"Homebrew Games" = "Jocs «homebrew»";
 
 "If there is a red button on the back battery cover, press it.\nIf not, hold down buttons ①+②." = "Si hi ha un botó vermell al darrere de la tapa de la bateria, premeu-lo.\nSi no, manteniu premuts els botons ①+②.";
 
@@ -295,7 +290,6 @@
 
 "No game played yet!" = "Encara no heu jugat a cap joc";
 
-"No Internet Connection" = "No hi ha connexió a Internet";
 
 "No permission to open:" = "No hi ha permisos per obrir:";
 
@@ -535,7 +529,6 @@
 
 "Toolbar: Screenshots" = "Captures";
 
-"Toolbar: Homebrew" = "Homebrew";
 
 "Grid Size" = "Mida de la graella";   // shown when the corresponding item does not fit in the main window's toolbar
 

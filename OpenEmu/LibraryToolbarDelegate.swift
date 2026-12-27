@@ -173,8 +173,7 @@ final class LibraryToolbarDelegate: NSObject, NSToolbarDelegate {
         
         let titles = [NSLocalizedString("Toolbar: Library", value: "Library", comment: "toolbar, category label"),
                       NSLocalizedString("Toolbar: Save States", value: "Save States", comment: "toolbar, category label"),
-                      NSLocalizedString("Toolbar: Screenshots", value: "Screenshots", comment: "toolbar, category label"),
-                      NSLocalizedString("Toolbar: Homebrew", value: "Homebrew", comment: "toolbar, category label")]
+                      NSLocalizedString("Toolbar: Screenshots", value: "Screenshots", comment: "toolbar, category label")]
         
         let segmControl = NSSegmentedControl(labels: titles, trackingMode: .selectOne, target: toolbarOwner, action: #selector(LibraryController.switchCategory(_:)))
         
@@ -204,13 +203,8 @@ final class LibraryToolbarDelegate: NSObject, NSToolbarDelegate {
         screenshots.tag = 102
         screenshots.action = #selector(LibraryController.switchCategoryFromMenu(_:))
         
-        let homebrew = NSMenuItem()
-        homebrew.title = NSLocalizedString("Toolbar: Homebrew", value: "Homebrew", comment: "")
-        homebrew.tag = 103
-        homebrew.action = #selector(LibraryController.switchCategoryFromMenu(_:))
-        
         let menu = NSMenu()
-        menu.items = [library, savesStates, screenshots, homebrew]
+        menu.items = [library, savesStates, screenshots]
         
         let categoryMenu = NSMenuItem()
         categoryMenu.title = NSLocalizedString("Category", comment:"")
