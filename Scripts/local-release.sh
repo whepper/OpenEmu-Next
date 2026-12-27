@@ -233,14 +233,13 @@ if $PUBLISH; then
         exit 1
     fi
 
-    existing_assets="$(gh release view cores --repo "${REPOSITORY}" --json assets --jq '.assets[].name')"
+    # Replace same-named core zips with the current build artifacts so the
+    # feed metadata and archive contents stay consistent. Differently named
+    # older-version zips remain untouched on the release.
     for zip in "${zips[@]}"; do
         asset_name="$(basename "${zip}")"
-        if grep -Fxq "${asset_name}" <<< "${existing_assets}"; then
-            echo "Preserving existing core archive ${asset_name}"
-        else
-            gh release upload cores "${zip}" --repo "${REPOSITORY}"
-        fi
+        echo "Uploading current core archive ${asset_name}"
+        gh release upload cores "${zip}" --repo "${REPOSITORY}" --clobber
     done
 
     # Publish appcasts first, then the manifest, and clobber XMLs so readers
