@@ -1,6 +1,6 @@
 [submodule "OpenEmu-SDK"]
 	path = OpenEmu-SDK
-	url = ../../OpenEmu/OpenEmu-SDK.git
+	url = https://github.com/whepper/OpenEmu-Next-SDK.git
 [submodule "CrabEmu"]
 	path = CrabEmu
 	url = ../../OpenEmu/CrabEmu-Core.git
