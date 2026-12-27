@@ -47,3 +47,11 @@ Apple Silicon Mac (arm64)
 macOS 12.0
 
 Building requires a current Xcode release on an Apple Silicon Mac.
+
+Releasing
+---------
+
+Releases are built and published by the `Release` GitHub Actions workflow.
+See [RELEASING.md](RELEASING.md) for Sparkle signing key setup, the
+`SPARKLE_PRIVATE_KEY` secret, versioning, and the `update-feed` appcast
+release flow.

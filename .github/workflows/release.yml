@@ -1,0 +1,250 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version without leading v (for example 2.5.0-alpha.1)'
+        required: true
+        type: string
+      prerelease:
+        description: 'Mark the release as a prerelease'
+        required: false
+        default: false
+        type: boolean
+      build:
+        description: 'Numeric CFBundleVersion (defaults to git commit count)'
+        required: false
+        default: ''
+        type: string
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and publish release
+    runs-on: macos-15
+    env:
+      UPDATE_FEED_TAG: update-feed
+      DEVELOPMENT_TEAM: ''
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: false
+
+      - name: Allow HTTPS access for nested SSH submodules
+        run: git config --global url."https://github.com/".insteadOf "git@github.com:"
+
+      - name: Initialize recursive submodules
+        run: git submodule update --init --recursive
+
+      - name: Set Xcode version
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Resolve release metadata
+        id: meta
+        env:
+          DISPATCH_VERSION: ${{ inputs.version }}
+          DISPATCH_BUILD: ${{ inputs.build }}
+          DISPATCH_PRERELEASE: ${{ inputs.prerelease }}
+        run: |
+          set -euo pipefail
+          if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            VERSION="${GITHUB_REF_NAME}"
+          else
+            VERSION="${DISPATCH_VERSION:-}"
+          fi
+          VERSION="${VERSION#v}"
+          if [[ -z "${VERSION}" ]]; then
+            echo "Release version is required (tag v* or workflow_dispatch version input)." >&2
+            exit 1
+          fi
+          if ! [[ "${VERSION}" =~ ^[0-9A-Za-z._-]+$ ]]; then
+            echo "Invalid release version: ${VERSION}" >&2
+            exit 1
+          fi
+
+          BUILD="${DISPATCH_BUILD:-}"
+          if [[ -z "${BUILD}" ]]; then
+            BUILD="$(git rev-list --count HEAD)"
+          fi
+          if ! [[ "${BUILD}" =~ ^[0-9]+$ ]]; then
+            echo "CFBundleVersion must be numeric, got: ${BUILD}" >&2
+            exit 1
+          fi
+
+          PRERELEASE=false
+          VERSION_LOWER="$(printf '%s' "${VERSION}" | tr '[:upper:]' '[:lower:]')"
+          if [[ "${VERSION_LOWER}" =~ (alpha|beta|rc) ]]; then
+            PRERELEASE=true
+          fi
+          if [[ "${DISPATCH_PRERELEASE:-false}" == "true" ]]; then
+            PRERELEASE=true
+          fi
+
+          TAG="v${VERSION}"
+          {
+            echo "version=${VERSION}"
+            echo "tag=${TAG}"
+            echo "build=${BUILD}"
+            echo "prerelease=${PRERELEASE}"
+          } >> "${GITHUB_OUTPUT}"
+          echo "Release ${TAG}: version=${VERSION} build=${BUILD} prerelease=${PRERELEASE}"
+
+      - name: Apply release version to Info.plist
+        run: |
+          set -euo pipefail
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString ${{ steps.meta.outputs.version }}" OpenEmu/OpenEmu-Info.plist
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${{ steps.meta.outputs.build }}" OpenEmu/OpenEmu-Info.plist
+
+      - name: Build OpenEmu Release
+        working-directory: ${{ github.workspace }}
+        run: >-
+          xcodebuild -workspace "OpenEmu.xcworkspace" -scheme "OpenEmu"
+          -configuration Release -sdk macosx
+          -destination 'platform=macOS,arch=arm64'
+          -derivedDataPath DerivedData
+          ARCHS=arm64 EXCLUDED_ARCHS='x86_64'
+          MACOSX_DEPLOYMENT_TARGET=12.0
+          CODE_SIGN_IDENTITY=-
+          CODE_SIGNING_REQUIRED=YES
+
+      - name: Locate Sparkle tools
+        run: |
+          set -euo pipefail
+          GENERATE_APPCAST="$(find "${GITHUB_WORKSPACE}/DerivedData/SourcePackages/artifacts" -type f -name generate_appcast -print -quit)"
+          if [[ -z "${GENERATE_APPCAST}" || ! -x "${GENERATE_APPCAST}" ]]; then
+            echo "Could not locate Sparkle tools under DerivedData/SourcePackages/artifacts" >&2
+            exit 1
+          fi
+          SPARKLE_BIN="$(dirname "${GENERATE_APPCAST}")"
+          echo "SPARKLE_BIN=${SPARKLE_BIN}" >> "${GITHUB_ENV}"
+          echo "Using Sparkle tools from ${SPARKLE_BIN}"
+
+      - name: Archive app for Sparkle
+        id: archive
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          set -euo pipefail
+          DIST_DIR="${GITHUB_WORKSPACE}/dist"
+          mkdir -p "${DIST_DIR}"
+          APP_DIR="${GITHUB_WORKSPACE}/DerivedData/Build/Products/Release"
+          ZIP_NAME="OpenEmu-${VERSION}.zip"
+          ditto -c -k --sequesterRsrc --keepParent "${APP_DIR}/OpenEmu.app" "${DIST_DIR}/${ZIP_NAME}"
+          {
+            echo "zip_name=${ZIP_NAME}"
+            echo "zip_path=${DIST_DIR}/${ZIP_NAME}"
+            echo "appcast_publish_url=https://github.com/${GITHUB_REPOSITORY}/releases/download/${UPDATE_FEED_TAG}/appcast.xml"
+          } >> "${GITHUB_OUTPUT}"
+
+      - name: Ensure update-feed release exists and fetch previous appcast
+        id: feed
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+          ZIP_NAME: ${{ steps.archive.outputs.zip_name }}
+        run: |
+          set -euo pipefail
+          FEED_DIR="${RUNNER_TEMP}/appcast-work"
+          mkdir -p "${FEED_DIR}"
+          echo "feed_dir=${FEED_DIR}" >> "${GITHUB_OUTPUT}"
+
+          if ! gh release view "${UPDATE_FEED_TAG}" --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            gh release create "${UPDATE_FEED_TAG}" \
+              --repo "${GITHUB_REPOSITORY}" \
+              --title "OpenEmu Next Update Feed" \
+              --notes "Rolling Sparkle appcast feed for OpenEmu Next. Maintained by the release workflow; do not delete." \
+              --prerelease
+          fi
+
+          if gh release download "${UPDATE_FEED_TAG}" --repo "${GITHUB_REPOSITORY}" \
+            --pattern appcast.xml --dir "${FEED_DIR}" --clobber; then
+            echo "Downloaded existing appcast.xml; prior release history will be preserved."
+          else
+            rm -f "${FEED_DIR}/appcast.xml"
+            echo "No existing appcast.xml in update-feed release; generating a fresh feed."
+          fi
+          test -f "${GITHUB_WORKSPACE}/dist/${ZIP_NAME}"
+
+      - name: Create version release and upload app archive
+        env:
+          TAG: ${{ steps.meta.outputs.tag }}
+          VERSION: ${{ steps.meta.outputs.version }}
+          PRERELEASE: ${{ steps.meta.outputs.prerelease }}
+          ZIP_NAME: ${{ steps.archive.outputs.zip_name }}
+        run: |
+          set -euo pipefail
+          ARGS=(
+            "${TAG}" "${GITHUB_WORKSPACE}/dist/${ZIP_NAME}"
+            --repo "${GITHUB_REPOSITORY}"
+            --title "OpenEmu Next ${VERSION}"
+            --generate-notes
+          )
+          if [[ "${PRERELEASE}" == "true" ]]; then
+            ARGS+=(--prerelease)
+          fi
+          gh release create "${ARGS[@]}"
+
+      - name: Generate signed appcast
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+          TAG: ${{ steps.meta.outputs.tag }}
+          ZIP_NAME: ${{ steps.archive.outputs.zip_name }}
+          FEED_DIR: ${{ steps.feed.outputs.feed_dir }}
+          SPARKLE_PRIVATE_KEY: ${{ secrets.SPARKLE_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${SPARKLE_PRIVATE_KEY:-}" ]]; then
+            echo "SPARKLE_PRIVATE_KEY GitHub Actions secret is not configured." >&2
+            exit 1
+          fi
+          ARCHIVES_DIR="${FEED_DIR}/archives"
+          mkdir -p "${ARCHIVES_DIR}"
+          cp "${GITHUB_WORKSPACE}/dist/${ZIP_NAME}" "${ARCHIVES_DIR}/${ZIP_NAME}"
+          if [[ -f "${FEED_DIR}/appcast.xml" ]]; then
+            cp "${FEED_DIR}/appcast.xml" "${ARCHIVES_DIR}/appcast.xml"
+          fi
+
+          printf '%s' "${SPARKLE_PRIVATE_KEY}" | "${SPARKLE_BIN}/generate_appcast" "${ARCHIVES_DIR}" \
+            --download-url-prefix "https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/" \
+            --link "https://github.com/${GITHUB_REPOSITORY}" \
+            --ed-key-file - \
+            -o "${ARCHIVES_DIR}/appcast.xml"
+
+          if ! grep -q "${ZIP_NAME}" "${ARCHIVES_DIR}/appcast.xml"; then
+            echo "Generated appcast does not reference ${ZIP_NAME}" >&2
+            exit 1
+          fi
+          echo "Generated appcast at ${ARCHIVES_DIR}/appcast.xml"
+          cp "${ARCHIVES_DIR}/appcast.xml" "${FEED_DIR}/appcast.xml"
+          cp "${ARCHIVES_DIR}/appcast.xml" "${GITHUB_WORKSPACE}/dist/appcast.xml"
+
+      - name: Publish appcast to update-feed release
+        env:
+          FEED_DIR: ${{ steps.feed.outputs.feed_dir }}
+        run: |
+          set -euo pipefail
+          gh release upload "${UPDATE_FEED_TAG}" "${FEED_DIR}/appcast.xml" \
+            --repo "${GITHUB_REPOSITORY}" --clobber
+
+      - name: Upload release artifacts
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: OpenEmu-${{ steps.meta.outputs.version }}
+          path: |
+            dist/OpenEmu-${{ steps.meta.outputs.version }}.zip
+            dist/appcast.xml
