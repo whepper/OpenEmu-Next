@@ -31,7 +31,7 @@ permissions:
 jobs:
   release:
     name: Build and publish release
-    runs-on: macos-15
+    runs-on: xcode-27
     env:
       UPDATE_FEED_TAG: update-feed
       CORES_FEED_TAG: cores
