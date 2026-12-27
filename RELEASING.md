@@ -179,6 +179,43 @@ The `Release` workflow:
 
 Make sure the `SPARKLE_PRIVATE_KEY` repository secret exists before publishing.
 
+## Local release fallback
+
+If GitHub Actions is unavailable, the same release artifacts can be produced
+locally on an Apple Silicon Mac with Xcode, Python 3, `gh`, and the Sparkle
+private key in the local Keychain under account `openemu-next`:
+
+```bash
+# Build locally only (no uploads); version comes from the exact tag at HEAD.
+Scripts/local-release.sh
+
+# Build and publish the version release, signed appcast and core feed.
+Scripts/local-release.sh --publish
+```
+
+The script mirrors the workflow:
+
+1. Resolves `VERSION` from the exact tag at `HEAD` (or `--version`) with the
+   leading `v` stripped, and `BUILD` from `git rev-list --count HEAD` (or a
+   numeric `--build`).
+2. Temporarily writes `CFBundleShortVersionString` and `CFBundleVersion` into
+   `OpenEmu/OpenEmu-Info.plist` with `PlistBuddy`, restoring the file from a
+   temporary backup via an exit trap even if the build fails.
+3. Builds the Release arm64 app and cores with the `OpenEmu + Cores` scheme
+   (`ARCHS=arm64 EXCLUDED_ARCHS='x86_64' MACOSX_DEPLOYMENT_TARGET=27.0
+   CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES`) into `DerivedData`.
+4. Zips `OpenEmu.app` as `dist/OpenEmu-<version>.zip` and generates the core
+   feed (`oecores.xml`, per-core appcasts and arm64 zips) in `dist/cores` using
+   `Scripts/generate_core_feed.py` with 18 expected cores.
+5. Downloads the existing `appcast.xml` from the `update-feed` release when
+   available and runs `generate_appcast` with `--account openemu-next` (the
+   local Keychain key, not `SPARKLE_PRIVATE_KEY` over stdin), writing
+   `dist/appcast.xml`.
+6. With `--publish`, creates the version release and uploads the app zip,
+   updates `update-feed` with the signed `appcast.xml`, then uploads new core
+   zips (preserving existing assets), per-core appcasts and finally
+   `oecores.xml` to the rolling `cores` release.
+
 ### Core version bumps
 
 The core zips are built from the submodule checkouts used by the workflow, and
