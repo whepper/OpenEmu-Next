@@ -42,6 +42,8 @@ Currently, OpenEmu can load the following game engines as plugins:
 Minimum Requirements
 --------------------
 
-macOS Mojave 10.14.4
+Apple Silicon Mac (arm64)
 
-Building the default branch requires Xcode 14.3 and macOS Ventura.
+macOS 12.0
+
+Building requires a current Xcode release on an Apple Silicon Mac.
