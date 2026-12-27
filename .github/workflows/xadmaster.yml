@@ -9,7 +9,7 @@ permissions:
 jobs:
   build:
     name: Build XADMaster and UniversalDetector frameworks
-    runs-on: macos-15
+    runs-on: xcode-27
 
     steps:
       - name: Checkout
