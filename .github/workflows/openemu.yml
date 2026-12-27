@@ -18,7 +18,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          submodules: recursive
+          fetch-depth: 0
+          submodules: false
+      - name: Allow HTTPS access for nested SSH submodules
+        run: git config --global url."https://github.com/".insteadOf "git@github.com:"
+      - name: Initialize recursive submodules
+        run: git submodule update --init --recursive
       - name: Set Xcode version
         uses: maxim-lobanov/setup-xcode@v1
         with:
@@ -47,3 +52,25 @@ jobs:
         with:
           name: OpenEmu-experimental.zip
           path: ${{github.workspace}}/DerivedData/Build/Products/Release/OpenEmu-experimental.zip
+
+  test:
+    name: Run OpenEmuTests
+    runs-on: xcode-27
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: false
+      - name: Allow HTTPS access for nested SSH submodules
+        run: git config --global url."https://github.com/".insteadOf "git@github.com:"
+      - name: Initialize recursive submodules
+        run: git submodule update --init --recursive
+      - name: Set Xcode version
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - name: Run OpenEmuTests
+        working-directory: ${{github.workspace}}
+        run: xcodebuild test -workspace "OpenEmu.xcworkspace" -scheme "OpenEmu" -configuration Debug -sdk macosx -destination 'platform=macOS,arch=arm64' -derivedDataPath DerivedData ARCHS=arm64 EXCLUDED_ARCHS='x86_64' MACOSX_DEPLOYMENT_TARGET=27.0 CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES
