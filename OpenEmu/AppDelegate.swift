@@ -437,6 +437,12 @@ class AppDelegate: NSObject {
         _ = OEBindingsController.self
         let dm = OEDeviceManager.shared
         if #available(macOS 10.15, *) {
+            // Never show the permission prompt/alert while hosting unit tests:
+            // the modal alert blocks the app's main thread and prevents XCTest
+            // from starting, causing the test runner to time out.
+            if isRunningUnitTests {
+                return
+            }
             switch dm.accessType {
             case .unknown:
                 dm.requestAccess()
@@ -450,6 +456,14 @@ class AppDelegate: NSObject {
                 break
             }
         }
+    }
+    
+    fileprivate var isRunningUnitTests: Bool {
+        let environment = ProcessInfo.processInfo.environment
+        return environment["XCTestConfigurationFilePath"] != nil
+            || environment["XCTestBundlePath"] != nil
+            || environment["XCTestSessionIdentifier"] != nil
+            || NSClassFromString("XCTestCase") != nil
     }
     
     fileprivate func showInputMonitoringPermissionsAlert() {
