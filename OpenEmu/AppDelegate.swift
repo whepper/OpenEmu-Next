@@ -152,10 +152,8 @@ class AppDelegate: NSObject {
             OEGameCoreManagerModePreferenceKey: NSStringFromClass(OEXPCGameCoreManager.self),
         ])
         
-        // Don't let an old setting override automatically checking for app updates.
-        if let automaticChecksEnabled = UserDefaults.standard.object(forKey: "SUEnableAutomaticChecks") as? Bool, automaticChecksEnabled == false {
-            UserDefaults.standard.removeObject(forKey: "SUEnableAutomaticChecks")
-        }
+        // Sparkle 2 manages the automatic update check preference using
+        // SUEnableAutomaticChecks from Info.plist as the initial default.
 
         // Trigger Objective-C +initialize methods in these classes.
         _ = OEControllerDescription.self

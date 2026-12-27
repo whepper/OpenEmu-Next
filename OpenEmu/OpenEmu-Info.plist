@@ -150,6 +150,12 @@
 	<string>~/Library/Application Support/OpenEmu/Cores/</string>
 	<key>OELongBuildVersion</key>
 	<string></string>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUFeedURL</key>
+	<string>https://github.com/whepper/OpenEmu-Next/releases/download/update-feed/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>HSH+ZF5VEgExPW18KNwfIepQ7Fhu2gZMjTjgIh5N5yU=</string>
 	<key>UTExportedTypeDeclarations</key>
 	<array>
 		<dict>
