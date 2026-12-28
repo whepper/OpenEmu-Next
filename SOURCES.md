@@ -8,7 +8,11 @@ The source trees below were exported from the exact submodule commits pinned by
 `origin/master` at `3d542d6a0095cf46aec0261f09b806a2da1a263b`, using each pinned tree recursively
 (including the nested commits recorded in those pinned trees). Git submodule
 links, `.git` link files, and `.gitmodules` files were removed; file modes and
-symlinks were preserved. No upstream Git histories were imported.
+symlinks were preserved. No upstream Git histories were imported. The source
+repository column names the upstream project; for trees upgraded locally before
+consolidation, the imported commit hash came from a temporary fork that has
+since been removed and may not exist in the upstream repository. The vendored
+files in this repository are authoritative.
 
 Total vendored source trees: 43 (30 top-level folders and 13 nested trees).
 
@@ -17,31 +21,31 @@ Total vendored source trees: 43 (30 top-level folders and 13 nested trees).
 | Folder | Imported commit | Source repository |
 | --- | --- | --- |
 | `4DO` | `0756b4de1a5a3480ed837f595022c5fd966ce49c` | https://github.com/OpenEmu/4DO-Core.git |
-| `Atari800` | `a3d2ca4c98cc5274c0672907fa2dc861536cac0d` | https://github.com/whepper/OpenEmu-Next-Atari800-Core.git |
+| `Atari800` | `a3d2ca4c98cc5274c0672907fa2dc861536cac0d` | https://github.com/OpenEmu/Atari800-Core.git |
 | `Bliss` | `efdd9f803b15a914d9e1ab82e124aaf2337a1dd0` | https://github.com/OpenEmu/Bliss-Core.git |
 | `blueMSX` | `a52d859eb4d732c95bd4d87de38e597203f21a4a` | https://github.com/OpenEmu/blueMSX-Core.git |
 | `BSNES` | `c21062858b35a7a3434e956885faf4351fda9a51` | https://github.com/OpenEmu/BSNES-Core.git |
 | `CrabEmu` | `3fe5b1a41de6c54a68eeabbcdbabcc51c5a5a2a1` | https://github.com/OpenEmu/CrabEmu-Core.git |
 | `DeSmuME` | `42d926603872451f1a1fb8aef16a2e65acdba76f` | https://github.com/OpenEmu/DeSmuME-Core.git |
-| `FCEU` | `83c473309be025997cc1ffbed9a93f7b5fb2f931` | https://github.com/whepper/OpenEmu-Next-FCEU-Core.git |
+| `FCEU` | `83c473309be025997cc1ffbed9a93f7b5fb2f931` | https://github.com/OpenEmu/FCEU-Core.git |
 | `Gambatte` | `ef91ce464c450838d245311c1e45a80d0c5ca93f` | https://github.com/OpenEmu/Gambatte-Core.git |
 | `GenesisPlus` | `1d652d0593453a8d477214ba6a53a12d2c15e9e3` | https://github.com/OpenEmu/GenesisPlus-Core.git |
-| `JollyCV` | `6152bc61eb26559201c0927f96a5c84410d91dc6` | https://github.com/whepper/OpenEmu-Next-JollyCV-Core.git |
+| `JollyCV` | `6152bc61eb26559201c0927f96a5c84410d91dc6` | https://github.com/OpenEmu/JollyCV-Core.git |
 | `Mednafen` | `a02bb7b1ad8a79ca0abf3a888ef51c0e3c45a4bd` | https://github.com/OpenEmu/Mednafen-Core.git |
-| `mGBA` | `3d5a7b453e2808f0aa6cf6c6955e1f3ca1ec801b` | https://github.com/whepper/OpenEmu-Next-mGBA-Core.git |
-| `Mupen64Plus` | `8de7bb98fa28eb911343d091e845902bdf9e4ca6` | https://github.com/whepper/OpenEmu-Next-Mupen64Plus-Core.git |
-| `Nestopia` | `35c565406286e7804b99be94429dd19d6e6198cc` | https://github.com/whepper/OpenEmu-Next-Nestopia-Core.git |
+| `mGBA` | `3d5a7b453e2808f0aa6cf6c6955e1f3ca1ec801b` | https://github.com/OpenEmu/mGBA-Core.git |
+| `Mupen64Plus` | `8de7bb98fa28eb911343d091e845902bdf9e4ca6` | https://github.com/OpenEmu/Mupen64Plus-Core.git |
+| `Nestopia` | `35c565406286e7804b99be94429dd19d6e6198cc` | https://github.com/OpenEmu/Nestopia-Core.git |
 | `O2EM` | `e92cf384b9ca393f4fb2cc5d5eac14e62edcfa97` | https://github.com/OpenEmu/O2EM-Core.git |
-| `OpenEmu-SDK` | `c849d831f302323fd94a50103c6ed64c5cf0500d` | https://github.com/whepper/OpenEmu-Next-SDK.git |
-| `OpenEmu-Shaders` | `f006a1531193b0f35a4aec0cec07c80c985d638e` | https://github.com/whepper/OpenEmu-Next-Shaders.git |
+| `OpenEmu-SDK` | `c849d831f302323fd94a50103c6ed64c5cf0500d` | https://github.com/OpenEmu/OpenEmu-SDK.git |
+| `OpenEmu-Shaders` | `f006a1531193b0f35a4aec0cec07c80c985d638e` | https://github.com/OpenEmu/OpenEmu-Shaders.git |
 | `OpenEmuKit` | `b04276ca8b459e232d6434675a54b23a2e0b056b` | https://github.com/OpenEmu/OpenEmuKit.git |
-| `picodrive` | `712a9dd03559a31b215029e639968dbfc735235d` | https://github.com/whepper/OpenEmu-Next-picodrive.git |
+| `picodrive` | `712a9dd03559a31b215029e639968dbfc735235d` | https://github.com/OpenEmu/picodrive.git |
 | `PokeMini` | `36d31b40324c02a1a00aa683c3364dcabc9ec886` | https://github.com/OpenEmu/PokeMini-Core |
 | `Potator-Core` | `c0d920164409fcc3cadc59bc2ed4688ccb55a1c4` | https://github.com/OpenEmu/Potator-Core.git |
 | `ProSystem` | `9a3eeff43986098c7edf443e55066f4623916b0d` | https://github.com/OpenEmu/ProSystem-Core.git |
 | `Reicast` | `42f41c89207bc1228e4bb4022691b343bc33cc26` | https://github.com/OpenEmu/Reicast-Core.git |
-| `SNES9x` | `f00c0a2ae1b607fb9a2fdceee4a575da9a40f53e` | https://github.com/whepper/OpenEmu-Next-SNES9x-Core.git |
-| `Stella` | `e85b3fbc709930395371e39742a4cd7aaf452b62` | https://github.com/whepper/OpenEmu-Next-Stella-Core.git |
+| `SNES9x` | `f00c0a2ae1b607fb9a2fdceee4a575da9a40f53e` | https://github.com/OpenEmu/SNES9x-Core.git |
+| `Stella` | `e85b3fbc709930395371e39742a4cd7aaf452b62` | https://github.com/OpenEmu/Stella-Core.git |
 | `VecXGL` | `bdeb8b132245c5f1210187fc212d702cca0033da` | https://github.com/OpenEmu/VecXGL-Core.git |
 | `Vendor/UniversalDetector` | `4eb832d999628edcd3d134e46bd35357c8c99a85` | https://github.com/MacPaw/universal-detector |
 | `Vendor/XADMaster` | `2e41cd0e1f656393faf00c644ec5e296d2c432fd` | https://github.com/MacPaw/XADMaster |
