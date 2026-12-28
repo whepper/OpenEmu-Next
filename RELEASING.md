@@ -212,7 +212,10 @@ The script mirrors the workflow:
    temporary backup via an exit trap even if the build fails.
 3. Builds the Release arm64 app and cores with the `OpenEmu + Cores` scheme
    (`ARCHS=arm64 EXCLUDED_ARCHS='x86_64' MACOSX_DEPLOYMENT_TARGET=27.0
-   CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES`) into `DerivedData`.
+   CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES
+   USER_LIBRARY_DIR=<temp dir>`) into `DerivedData`; the temporary user library
+   prevents core install build phases from touching the real OpenEmu support
+   directory.
 4. Zips `OpenEmu.app` as `dist/OpenEmu-<version>.zip` and generates the core
    feed (`oecores.xml`, per-core appcasts and arm64 zips) in `dist/cores` using
    `Scripts/generate_core_feed.py` with 18 expected cores.

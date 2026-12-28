@@ -113,6 +113,8 @@ fi
 
 INFO_PLIST="OpenEmu/OpenEmu-Info.plist"
 TMP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/openemu-local-release.XXXXXX")"
+USER_LIBRARY_DIR="${TMP_DIR}/user-library"
+mkdir -p "$USER_LIBRARY_DIR"
 INFO_PLIST_BACKUP="${TMP_DIR}/OpenEmu-Info.plist"
 cp "$INFO_PLIST" "$INFO_PLIST_BACKUP"
 
@@ -134,7 +136,8 @@ xcodebuild -workspace "OpenEmu.xcworkspace" -scheme "OpenEmu + Cores" \
     -derivedDataPath DerivedData \
     ARCHS=arm64 EXCLUDED_ARCHS='x86_64' \
     MACOSX_DEPLOYMENT_TARGET=27.0 \
-    CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES
+    CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=YES \
+    USER_LIBRARY_DIR="${USER_LIBRARY_DIR}"
 
 APP_DIR="${repo_root}/DerivedData/Build/Products/Release"
 DIST_DIR="${repo_root}/dist"
