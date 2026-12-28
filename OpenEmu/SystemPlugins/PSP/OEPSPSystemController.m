@@ -183,7 +183,7 @@ CISO_H ciso;
 
     if(!serial)
     {
-        NSLog(@"UMD Game ISO is incomplete, no DISC_ID. Follow the guide https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Split-rar-files");
+        NSLog(@"UMD Game ISO is incomplete, no DISC_ID. Follow the guide https://github.com/whepper/OpenEmu-Next/wiki/User-guide:-Split-rar-files");
         return nil;
     }
 

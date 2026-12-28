@@ -108,7 +108,6 @@ final class PrefDebugController: NSViewController {
         
         Group(label: "Shaders"),
         Button(label: "Clear shader cache", action: #selector(clearShaderCache(_:))),
-        Button(label: "Download additional shaders", action: #selector(downloadShaders(_:))),
         Button(label: "Reveal user shader folder", action: #selector(openUserShaderFolder(_:))),
         
         Separator(),
@@ -435,51 +434,6 @@ final class PrefDebugController: NSViewController {
         if let url = OEShaderStore.shared.shadersCachePath {
             try? FileManager.default.removeItem(at: url)
         }
-    }
-    
-    func downloadShaders(_ sender: Any?) {
-        let downloadURL = URL(string: "https://github.com/OpenEmu/slang-shaders/releases/download/")!
-        let releasesURL = URL(string: "https://api.github.com/repos/OpenEmu/slang-shaders/releases?page=1&per_page=1")!
-        
-        var request = URLRequest(url: releasesURL, cachePolicy: .reloadIgnoringCacheData, timeoutInterval: 30)
-        request.setValue("OpenEmu", forHTTPHeaderField: "User-Agent")
-        
-        let task = URLSession.shared.dataTask(with: request) { result, response, error in
-            
-            if let result = result,
-               let releases = try? JSONSerialization.jsonObject(with: result, options: .allowFragments) as? [AnyHashable],
-               let release = releases.first as? [AnyHashable : Any],
-               let tagName = release["tag_name"] as? String {
-                let url = downloadURL.appendingPathComponent("\(tagName)/Shaders-\(tagName).zip")
-                
-                DispatchQueue.main.async {
-                    let request = URLRequest(url: url)
-                    let downloadSession = URLSession(configuration: .default)
-                    let downloadTask = downloadSession.downloadTask(with: request) { location, response, error in
-                        
-                        if let location = location {
-                            
-                            let tmpDir = FileManager.default.temporaryDirectory
-                                .appendingPathComponent("org.openemu.OpenEmu", isDirectory: true)
-                                .appendingPathComponent(UUID().uuidString, isDirectory: true)
-                            
-                            ArchiveHelper.decompressFileInArchive(at: location, toDirectory: tmpDir)
-                            
-                            let urls = try? FileManager.default.contentsOfDirectory(at: tmpDir, includingPropertiesForKeys: nil)
-                            for url in urls ?? [] {
-                                ImportOperation.importShaderPlugin(at: url)
-                            }
-                            
-                            try? FileManager.default.removeItem(at: tmpDir)
-                        }
-                    }
-                    
-                    downloadTask.resume()
-                }
-            }
-        }
-        
-        task.resume()
     }
     
     func openUserShaderFolder(_ sender: Any?) {
