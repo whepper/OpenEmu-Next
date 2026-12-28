@@ -36,7 +36,7 @@
 	url = ../../OpenEmu/Stella-Core.git
 [submodule "Atari800"]
 	path = Atari800
-	url = ../../OpenEmu/Atari800-Core.git
+	url = https://github.com/whepper/OpenEmu-Next-Atari800-Core.git
 [submodule "blueMSX"]
 	path = blueMSX
 	url = ../../OpenEmu/blueMSX-Core.git
@@ -63,7 +63,7 @@
 	url = ../../OpenEmu/Reicast-Core.git
 [submodule "mGBA"]
 	path = mGBA
-	url = ../../OpenEmu/mGBA-Core.git
+	url = https://github.com/whepper/OpenEmu-Next-mGBA-Core.git
 [submodule "OpenEmu-Shaders"]
 	path = OpenEmu-Shaders
 	url = https://github.com/whepper/OpenEmu-Next-Shaders.git
