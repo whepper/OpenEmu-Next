@@ -6,7 +6,7 @@
 	url = ../../OpenEmu/CrabEmu-Core.git
 [submodule "FCEU"]
 	path = FCEU
-	url = ../../OpenEmu/FCEU-Core.git
+	url = https://github.com/whepper/OpenEmu-Next-FCEU-Core.git
 [submodule "Gambatte"]
 	path = Gambatte
 	url = ../../OpenEmu/Gambatte-Core.git
@@ -24,7 +24,7 @@
 	url = https://github.com/whepper/OpenEmu-Next-Nestopia-Core.git
 [submodule "SNES9x"]
 	path = SNES9x
-	url = ../../OpenEmu/SNES9x-Core.git
+	url = https://github.com/whepper/OpenEmu-Next-SNES9x-Core.git
 [submodule "VecXGL"]
 	path = VecXGL
 	url = ../../OpenEmu/VecXGL-Core.git
