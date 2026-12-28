@@ -53,7 +53,7 @@
 
             if([alert runModal] == NSAlertFirstButtonReturn)
             {
-                [[NSWorkspace sharedWorkspace] openURL:[NSURL URLWithString:@"https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-CD-based-games"]];
+                [[NSWorkspace sharedWorkspace] openURL:[NSURL URLWithString:@"https://github.com/whepper/OpenEmu-Next/blob/master/README.md"]];
             }
         });
 

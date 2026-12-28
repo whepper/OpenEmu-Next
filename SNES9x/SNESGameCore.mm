@@ -164,7 +164,7 @@ static __weak SNESGameCore *_current;
             {
                 NSError *outErr = [NSError errorWithDomain:OEGameCoreErrorDomain code:OEGameCoreCouldNotLoadROMError userInfo:@{
                     NSLocalizedDescriptionKey : @"Required BS-X BIOS file missing.",
-                    NSLocalizedRecoverySuggestionErrorKey : @"To run this Satellaview game you need: \"BS-X.bin\"\n\nObtain this file, drag and drop onto the game library window and try again.\n\nFor more information visit: https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-BIOS-files"
+                    NSLocalizedRecoverySuggestionErrorKey : @"To run this Satellaview game you need: \"BS-X.bin\"\n\nObtain this file, drag and drop onto the game library window and try again.\n\nFor more information visit: https://github.com/whepper/OpenEmu-Next/blob/master/README.md"
                     }];
 
                 if (error) {
