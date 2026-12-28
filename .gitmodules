@@ -33,7 +33,7 @@
 	url = ../../OpenEmu/ProSystem-Core.git
 [submodule "Stella"]
 	path = Stella
-	url = ../../OpenEmu/Stella-Core.git
+	url = https://github.com/whepper/OpenEmu-Next-Stella-Core.git
 [submodule "Atari800"]
 	path = Atari800
 	url = https://github.com/whepper/OpenEmu-Next-Atari800-Core.git
@@ -81,10 +81,10 @@
 	url = https://github.com/MacPaw/universal-detector
 [submodule "JollyCV"]
 	path = JollyCV
-	url = ../../OpenEmu/JollyCV-Core.git
+	url = https://github.com/whepper/OpenEmu-Next-JollyCV-Core.git
 [submodule "DeSmuME"]
 	path = DeSmuME
 	url = ../../OpenEmu/DeSmuME-Core.git
 [submodule "picodrive"]
 	path = picodrive
-	url = ../../OpenEmu/picodrive.git
+	url = https://github.com/whepper/OpenEmu-Next-picodrive.git
