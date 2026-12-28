@@ -13,11 +13,11 @@ compatibility-preserving update of the OpenEmu codebase:
 
 - **Apple Silicon only:** builds are arm64-only and require macOS 27.0 or later,
   built with a current Xcode release on an Apple Silicon Mac.
-- **Updated components:** OpenEmu frameworks, the shader library, and core
-  submodules are updated from the existing OpenEmu repositories, with
-  compatibility and build fixes for current Xcode/macOS. This includes a Metal 4
-  shader compilation fix on macOS 26/27, updated Mednafen, mGBA, and other
-  existing submodules, and arm64 compatibility fixes.
+- **Updated components:** OpenEmu frameworks, the shader library, and emulator
+  cores are updated from the existing OpenEmu repositories, with compatibility
+  and build fixes for current Xcode/macOS. This includes a Metal 4 shader
+  compilation fix on macOS 26/27, updated Mednafen, mGBA, and other vendored
+  sources, and arm64 compatibility fixes.
 - **Visible branding:** the app presents itself as **OpenEmu Next** while
   intentionally preserving the OpenEmu bundle ID, paths, helper names, and
   plugin compatibility.
@@ -33,8 +33,8 @@ compatibility-preserving update of the OpenEmu codebase:
 
 ## Included Cores
 
-OpenEmu Next currently builds 18 arm64 game-engine cores from its configured
-submodules:
+OpenEmu Next currently builds 18 arm64 game-engine cores from the vendored
+sources in this repository:
 
 - Atari 5200 / Atari 8-bit — [Atari800](https://github.com/atari800/atari800)
 - Atari 2600 — [Stella](https://github.com/stella-emu/stella)
@@ -71,26 +71,18 @@ DeSmuME) are not built by OpenEmu Next.
 
 ## Building from Source
 
-Clone the repository and initialize all submodules (including nested
-submodules) with the helper script:
+All emulator cores, shader sources, and Swift packages are vendored directly in
+this repository. A plain clone requires no submodules, helper script, or package
+downloads:
 
 ```bash
 git clone https://github.com/whepper/OpenEmu-Next.git
 cd OpenEmu-Next
-./Scripts/init-submodules.sh
 ```
 
-Some nested submodules (notably picodrive's `platform/libpicofe` and
-`cpu/cyclone`) use `git@github.com:` SSH URLs. The helper rewrites those URLs
-to HTTPS for the command only, without requiring SSH keys or changing your
-global Git configuration. To initialize manually instead:
-
-```bash
-GIT_CONFIG_COUNT=1 \
-GIT_CONFIG_KEY_0='url.https://github.com/.insteadOf' \
-GIT_CONFIG_VALUE_0='git@github.com:' \
-git submodule update --init --recursive
-```
+Open `OpenEmu.xcworkspace` in Xcode, or build with the `OpenEmu + Cores` scheme.
+See [SOURCES.md](SOURCES.md) for the upstream origin and pinned commit of every
+vendored source folder and package.
 
 ## Downloads and Feedback
 

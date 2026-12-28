@@ -1,0 +1,648 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		82CAFD070FEDD57400CCDC7E /* Distribution */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 82CAFD170FEDD58500CCDC7E /* Build configuration list for PBXAggregateTarget "Distribution" */;
+			buildPhases = (
+				82CAFD250FEDD5CD00CCDC7E /* CopyFiles */,
+				82CAFD060FEDD57400CCDC7E /* ShellScript */,
+			);
+			dependencies = (
+				82CAFD0B0FEDD57B00CCDC7E /* PBXTargetDependency */,
+			);
+			name = Distribution;
+			productName = Distribution;
+		};
+		82D815AB0F1D882B00EF8CF5 /* Build & Install JollyCV */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 82D815B90F1D883D00EF8CF5 /* Build configuration list for PBXAggregateTarget "Build & Install JollyCV" */;
+			buildPhases = (
+				82D815AA0F1D882B00EF8CF5 /* ShellScript */,
+			);
+			dependencies = (
+				82D815AF0F1D883500EF8CF5 /* PBXTargetDependency */,
+			);
+			name = "Build & Install JollyCV";
+			productName = "Build & Install";
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		8D5B49B0048680CD000E48DA /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C167DFE841241C02AAC07 /* InfoPlist.strings */; };
+		8D5B49B4048680CD000E48DA /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */; };
+		94AE2EFA17B0C1330018DFBB /* OpenEmuBase.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 94AE2EF917B0C1330018DFBB /* OpenEmuBase.framework */; };
+		87374E2B29629C5E000D8B3B /* JollyCVGameCore.m in Sources */ = {isa = PBXBuildFile; fileRef = 87374E2A29629C5E000D8B3B /* JollyCVGameCore.m */; };
+		A1B2C3D40000000000000003 /* jollycv.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000002 /* jollycv.c */; };
+		A1B2C3D40000000000000006 /* jcv_coleco.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000005 /* jcv_coleco.c */; };
+		A1B2C3D40000000000000009 /* jcv_crvision.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000008 /* jcv_crvision.c */; };
+		A1B2C3D4000000000000000C /* jcv_myvision.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4000000000000000B /* jcv_myvision.c */; };
+		A1B2C3D4000000000000000F /* jcv_db.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4000000000000000E /* jcv_db.c */; };
+		A1B2C3D40000000000000013 /* jcv_mixer.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000012 /* jcv_mixer.c */; };
+		A1B2C3D40000000000000016 /* jcv_serial.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000015 /* jcv_serial.c */; };
+		A1B2C3D40000000000000019 /* jcv_z80.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000018 /* jcv_z80.c */; };
+		A1B2C3D4000000000000001C /* jcv_m6502.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4000000000000001B /* jcv_m6502.c */; };
+		A1B2C3D4000000000000001F /* ay38910.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4000000000000001E /* ay38910.c */; };
+		A1B2C3D40000000000000022 /* sn76489.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000021 /* sn76489.c */; };
+		A1B2C3D40000000000000025 /* tms9918.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000024 /* tms9918.c */; };
+		A1B2C3D40000000000000028 /* eep24cxx.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000027 /* eep24cxx.c */; };
+		A1B2C3D4000000000000002B /* z80.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4000000000000002A /* z80.c */; };
+		A1B2C3D4000000000000002F /* m6502.c in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4000000000000002E /* m6502.c */; };
+		87374E522962A5A3000D8B3B /* resample.c in Sources */ = {isa = PBXBuildFile; fileRef = 87374E4F2962A5A3000D8B3B /* resample.c */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		82CAFD0A0FEDD57B00CCDC7E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 089C1669FE841209C02AAC07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8D5B49AC048680CD000E48DA;
+			remoteInfo = JollyCV;
+		};
+		82D815AE0F1D883500EF8CF5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 089C1669FE841209C02AAC07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8D5B49AC048680CD000E48DA;
+			remoteInfo = JollyCV;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		82CAFD250FEDD5CD00CCDC7E /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		089C1672FE841209C02AAC07 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		089C167EFE841241C02AAC07 /* en */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		089C167FFE841241C02AAC07 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		8701D2A71D19D30E00E8A7D8 /* OEColecoVisionSystemResponderClient.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = OEColecoVisionSystemResponderClient.h; path = ../OpenEmu/SystemPlugins/ColecoVision/OEColecoVisionSystemResponderClient.h; sourceTree = "<group>"; };
+		87374E2929629C5E000D8B3B /* JollyCVGameCore.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JollyCVGameCore.h; sourceTree = "<group>"; };
+		87374E2A29629C5E000D8B3B /* JollyCVGameCore.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JollyCVGameCore.m; sourceTree = "<group>"; };
+		87374E4D2962A5A3000D8B3B /* speex_resampler.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = speex_resampler.h; sourceTree = "<group>"; };
+		87374E4E2962A5A3000D8B3B /* fixed_generic.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = fixed_generic.h; sourceTree = "<group>"; };
+		87374E4F2962A5A3000D8B3B /* resample.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = resample.c; sourceTree = "<group>"; };
+		87374E502962A5A3000D8B3B /* COPYING */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = COPYING; sourceTree = "<group>"; };
+		87374E512962A5A3000D8B3B /* arch.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = arch.h; sourceTree = "<group>"; };
+		8D5B49B6048680CD000E48DA /* JollyCV.oecoreplugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JollyCV.oecoreplugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D5B49B7048680CD000E48DA /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		94AE2EF917B0C1330018DFBB /* OpenEmuBase.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = OpenEmuBase.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2F7E65807B2D6F200F64583 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+		A1B2C3D40000000000000001 /* jollycv.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jollycv.h; sourceTree = "<group>"; };
+		A1B2C3D40000000000000002 /* jollycv.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = jollycv.c; sourceTree = "<group>"; };
+		A1B2C3D40000000000000004 /* jcv_coleco.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jcv_coleco.h; sourceTree = "<group>"; };
+		A1B2C3D40000000000000005 /* jcv_coleco.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = jcv_coleco.c; sourceTree = "<group>"; };
+		A1B2C3D40000000000000007 /* jcv_crvision.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jcv_crvision.h; sourceTree = "<group>"; };
+		A1B2C3D40000000000000008 /* jcv_crvision.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = jcv_crvision.c; sourceTree = "<group>"; };
+		A1B2C3D4000000000000000A /* jcv_myvision.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jcv_myvision.h; sourceTree = "<group>"; };
+		A1B2C3D4000000000000000B /* jcv_myvision.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = jcv_myvision.c; sourceTree = "<group>"; };
+		A1B2C3D4000000000000000D /* jcv_db.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jcv_db.h; sourceTree = "<group>"; };
+		A1B2C3D4000000000000000E /* jcv_db.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = jcv_db.c; sourceTree = "<group>"; };
+		A1B2C3D40000000000000010 /* jcv_sizes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jcv_sizes.h; sourceTree = "<group>"; };
+		A1B2C3D40000000000000011 /* jcv_mixer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jcv_mixer.h; sourceTree = "<group>"; };
+		A1B2C3D40000000000000012 /* jcv_mixer.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = jcv_mixer.c; sourceTree = "<group>"; };
+		A1B2C3D40000000000000014 /* jcv_serial.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jcv_serial.h; sourceTree = "<group>"; };
+		A1B2C3D40000000000000015 /* jcv_serial.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = jcv_serial.c; sourceTree = "<group>"; };
+		A1B2C3D40000000000000017 /* jcv_z80.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jcv_z80.h; sourceTree = "<group>"; };
+		A1B2C3D40000000000000018 /* jcv_z80.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = jcv_z80.c; sourceTree = "<group>"; };
+		A1B2C3D4000000000000001A /* jcv_m6502.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jcv_m6502.h; sourceTree = "<group>"; };
+		A1B2C3D4000000000000001B /* jcv_m6502.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = jcv_m6502.c; sourceTree = "<group>"; };
+		A1B2C3D4000000000000001D /* ay38910.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ay38910.h; sourceTree = "<group>"; };
+		A1B2C3D4000000000000001E /* ay38910.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ay38910.c; sourceTree = "<group>"; };
+		A1B2C3D40000000000000020 /* sn76489.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sn76489.h; sourceTree = "<group>"; };
+		A1B2C3D40000000000000021 /* sn76489.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sn76489.c; sourceTree = "<group>"; };
+		A1B2C3D40000000000000023 /* tms9918.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = tms9918.h; sourceTree = "<group>"; };
+		A1B2C3D40000000000000024 /* tms9918.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = tms9918.c; sourceTree = "<group>"; };
+		A1B2C3D40000000000000026 /* eep24cxx.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = eep24cxx.h; sourceTree = "<group>"; };
+		A1B2C3D40000000000000027 /* eep24cxx.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = eep24cxx.c; sourceTree = "<group>"; };
+		A1B2C3D40000000000000029 /* LICENSE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		A1B2C3D4000000000000002A /* z80.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = z80.c; sourceTree = "<group>"; };
+		A1B2C3D4000000000000002C /* z80.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = z80.h; sourceTree = "<group>"; };
+		A1B2C3D4000000000000002D /* LICENSE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		A1B2C3D4000000000000002E /* m6502.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = m6502.c; sourceTree = "<group>"; };
+		A1B2C3D40000000000000030 /* m6502.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = m6502.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8D5B49B3048680CD000E48DA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D5B49B4048680CD000E48DA /* Cocoa.framework in Frameworks */,
+				94AE2EFA17B0C1330018DFBB /* OpenEmuBase.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		089C166AFE841209C02AAC07 /* JollyCV */ = {
+			isa = PBXGroup;
+			children = (
+				94A9E27F157D637B0083A7DC /* Core */,
+				08FB77AFFE84173DC02AAC07 /* Classes */,
+				089C167CFE841241C02AAC07 /* Resources */,
+				089C1671FE841209C02AAC07 /* Frameworks and Libraries */,
+				19C28FB8FE9D52D311CA2CBB /* Products */,
+			);
+			name = JollyCV;
+			sourceTree = "<group>";
+		};
+		089C1671FE841209C02AAC07 /* Frameworks and Libraries */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7ACFEA557BF11CA2CBB /* Linked Frameworks */,
+				1058C7AEFEA557BF11CA2CBB /* Other Frameworks */,
+			);
+			name = "Frameworks and Libraries";
+			sourceTree = "<group>";
+		};
+		089C167CFE841241C02AAC07 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8D5B49B7048680CD000E48DA /* Info.plist */,
+				089C167DFE841241C02AAC07 /* InfoPlist.strings */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		08FB77AFFE84173DC02AAC07 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				8701D2A71D19D30E00E8A7D8 /* OEColecoVisionSystemResponderClient.h */,
+				87374E2929629C5E000D8B3B /* JollyCVGameCore.h */,
+				87374E2A29629C5E000D8B3B /* JollyCVGameCore.m */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		1058C7ACFEA557BF11CA2CBB /* Linked Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				94AE2EF917B0C1330018DFBB /* OpenEmuBase.framework */,
+				1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */,
+			);
+			name = "Linked Frameworks";
+			sourceTree = "<group>";
+		};
+		1058C7AEFEA557BF11CA2CBB /* Other Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				089C167FFE841241C02AAC07 /* AppKit.framework */,
+				D2F7E65807B2D6F200F64583 /* CoreData.framework */,
+				089C1672FE841209C02AAC07 /* Foundation.framework */,
+			);
+			name = "Other Frameworks";
+			sourceTree = "<group>";
+		};
+		19C28FB8FE9D52D311CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8D5B49B6048680CD000E48DA /* JollyCV.oecoreplugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		87374E2C2962A510000D8B3B /* src */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000001 /* jollycv.h */,
+				A1B2C3D40000000000000002 /* jollycv.c */,
+				A1B2C3D40000000000000004 /* jcv_coleco.h */,
+				A1B2C3D40000000000000005 /* jcv_coleco.c */,
+				A1B2C3D40000000000000007 /* jcv_crvision.h */,
+				A1B2C3D40000000000000008 /* jcv_crvision.c */,
+				A1B2C3D4000000000000000A /* jcv_myvision.h */,
+				A1B2C3D4000000000000000B /* jcv_myvision.c */,
+				A1B2C3D4000000000000000D /* jcv_db.h */,
+				A1B2C3D4000000000000000E /* jcv_db.c */,
+				A1B2C3D40000000000000010 /* jcv_sizes.h */,
+				A1B2C3D40000000000000011 /* jcv_mixer.h */,
+				A1B2C3D40000000000000012 /* jcv_mixer.c */,
+				A1B2C3D40000000000000014 /* jcv_serial.h */,
+				A1B2C3D40000000000000015 /* jcv_serial.c */,
+				A1B2C3D40000000000000017 /* jcv_z80.h */,
+				A1B2C3D40000000000000018 /* jcv_z80.c */,
+				A1B2C3D4000000000000001A /* jcv_m6502.h */,
+				A1B2C3D4000000000000001B /* jcv_m6502.c */,
+				A1B2C3D4000000000000001D /* ay38910.h */,
+				A1B2C3D4000000000000001E /* ay38910.c */,
+				A1B2C3D40000000000000020 /* sn76489.h */,
+				A1B2C3D40000000000000021 /* sn76489.c */,
+				A1B2C3D40000000000000023 /* tms9918.h */,
+				A1B2C3D40000000000000024 /* tms9918.c */,
+				A1B2C3D40000000000000026 /* eep24cxx.h */,
+				A1B2C3D40000000000000027 /* eep24cxx.c */,
+				87374E332962A510000D8B3B /* z80 */,
+				A1B2C3D40000000000000031 /* m6502 */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		87374E332962A510000D8B3B /* z80 */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000029 /* LICENSE */,
+				A1B2C3D4000000000000002A /* z80.c */,
+				A1B2C3D4000000000000002C /* z80.h */,
+			);
+			path = z80;
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000031 /* m6502 */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4000000000000002D /* LICENSE */,
+				A1B2C3D4000000000000002E /* m6502.c */,
+				A1B2C3D40000000000000030 /* m6502.h */,
+			);
+			name = m6502;
+			path = m6502;
+			sourceTree = "<group>";
+		};
+		87374E4B2962A5A3000D8B3B /* deps */ = {
+			isa = PBXGroup;
+			children = (
+				87374E4C2962A5A3000D8B3B /* speex */,
+			);
+			path = deps;
+			sourceTree = "<group>";
+		};
+		87374E4C2962A5A3000D8B3B /* speex */ = {
+			isa = PBXGroup;
+			children = (
+				87374E4D2962A5A3000D8B3B /* speex_resampler.h */,
+				87374E4E2962A5A3000D8B3B /* fixed_generic.h */,
+				87374E4F2962A5A3000D8B3B /* resample.c */,
+				87374E502962A5A3000D8B3B /* COPYING */,
+				87374E512962A5A3000D8B3B /* arch.h */,
+			);
+			path = speex;
+			sourceTree = "<group>";
+		};
+		94A9E27F157D637B0083A7DC /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				87374E4B2962A5A3000D8B3B /* deps */,
+				87374E2C2962A510000D8B3B /* src */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8D5B49AC048680CD000E48DA /* JollyCV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DEB913A08733D840010E9CD /* Build configuration list for PBXNativeTarget "JollyCV" */;
+			buildPhases = (
+				8D5B49AF048680CD000E48DA /* Resources */,
+				8D5B49B1048680CD000E48DA /* Sources */,
+				8D5B49B3048680CD000E48DA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JollyCV;
+			productInstallPath = "$(HOME)/Library/Bundles";
+			productName = JollyCV;
+			productReference = 8D5B49B6048680CD000E48DA /* JollyCV.oecoreplugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		089C1669FE841209C02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0700;
+			};
+			buildConfigurationList = 1DEB913E08733D840010E9CD /* Build configuration list for PBXProject "JollyCV" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 089C166AFE841209C02AAC07 /* JollyCV */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8D5B49AC048680CD000E48DA /* JollyCV */,
+				82D815AB0F1D882B00EF8CF5 /* Build & Install JollyCV */,
+				82CAFD070FEDD57400CCDC7E /* Distribution */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8D5B49AF048680CD000E48DA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D5B49B0048680CD000E48DA /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		82CAFD060FEDD57400CCDC7E /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/usr/bin/openemu_rb_automation.rb\n";
+		};
+		82D815AA0F1D882B00EF8CF5 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "mkdir -p \"$USER_LIBRARY_DIR/Application Support/OpenEmu/Cores\"\nrm -rf \"$USER_LIBRARY_DIR/Application Support/OpenEmu/Cores/$PROJECT_NAME.oecoreplugin\"{,.dSYM}\ncp -rf \"$BUILT_PRODUCTS_DIR/$PROJECT_NAME.oecoreplugin\"{,.dSYM} \"$USER_LIBRARY_DIR/Application Support/OpenEmu/Cores/\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8D5B49B1048680CD000E48DA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87374E2B29629C5E000D8B3B /* JollyCVGameCore.m in Sources */,
+				A1B2C3D40000000000000003 /* jollycv.c in Sources */,
+				A1B2C3D40000000000000006 /* jcv_coleco.c in Sources */,
+				A1B2C3D40000000000000009 /* jcv_crvision.c in Sources */,
+				A1B2C3D4000000000000000C /* jcv_myvision.c in Sources */,
+				A1B2C3D4000000000000000F /* jcv_db.c in Sources */,
+				A1B2C3D40000000000000013 /* jcv_mixer.c in Sources */,
+				A1B2C3D40000000000000016 /* jcv_serial.c in Sources */,
+				A1B2C3D40000000000000019 /* jcv_z80.c in Sources */,
+				A1B2C3D4000000000000001C /* jcv_m6502.c in Sources */,
+				A1B2C3D4000000000000001F /* ay38910.c in Sources */,
+				A1B2C3D40000000000000022 /* sn76489.c in Sources */,
+				A1B2C3D40000000000000025 /* tms9918.c in Sources */,
+				A1B2C3D40000000000000028 /* eep24cxx.c in Sources */,
+				A1B2C3D4000000000000002B /* z80.c in Sources */,
+				A1B2C3D4000000000000002F /* m6502.c in Sources */,
+				87374E522962A5A3000D8B3B /* resample.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		82CAFD0B0FEDD57B00CCDC7E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8D5B49AC048680CD000E48DA /* JollyCV */;
+			targetProxy = 82CAFD0A0FEDD57B00CCDC7E /* PBXContainerItemProxy */;
+		};
+		82D815AF0F1D883500EF8CF5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8D5B49AC048680CD000E48DA /* JollyCV */;
+			targetProxy = 82D815AE0F1D883500EF8CF5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		089C167DFE841241C02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				089C167EFE841241C02AAC07 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1DEB913B08733D840010E9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				EXPORTED_SYMBOLS_FILE = "";
+				FRAMEWORK_SEARCH_PATHS = "";
+				HEADER_SEARCH_PATHS = (
+					"\"$(SRCROOT)/src\"",
+					"\"$(SRCROOT)/src/z80\"",
+					"\"$(SRCROOT)/src/m6502\"",
+					"\"$(SRCROOT)/deps\"",
+					"\"$(SRCROOT)/../OpenEmu/SystemPlugins/ColecoVision\"",
+				);
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.openemu.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = JollyCV;
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = oecoreplugin;
+			};
+			name = Debug;
+		};
+		1DEB913C08733D840010E9CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				EXPORTED_SYMBOLS_FILE = "";
+				FRAMEWORK_SEARCH_PATHS = "";
+				HEADER_SEARCH_PATHS = (
+					"\"$(SRCROOT)/src\"",
+					"\"$(SRCROOT)/src/z80\"",
+					"\"$(SRCROOT)/src/m6502\"",
+					"\"$(SRCROOT)/deps\"",
+					"\"$(SRCROOT)/../OpenEmu/SystemPlugins/ColecoVision\"",
+				);
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.openemu.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = JollyCV;
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = oecoreplugin;
+			};
+			name = Release;
+		};
+		1DEB913F08733D840010E9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_EXPERIMENTAL = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INCREASE_PRECOMPILED_HEADER_SHARING = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = "";
+				LLVM_LTO = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1DEB914008733D840010E9CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_EXPERIMENTAL = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INCREASE_PRECOMPILED_HEADER_SHARING = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = "";
+				LLVM_LTO = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		82CAFD080FEDD57400CCDC7E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				PRODUCT_NAME = Distribution;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		82CAFD090FEDD57400CCDC7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				PRODUCT_NAME = Distribution;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		82D815AC0F1D882C00EF8CF5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				PRODUCT_NAME = "Build & Install";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		82D815AD0F1D882C00EF8CF5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				PRODUCT_NAME = "Build & Install";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DEB913A08733D840010E9CD /* Build configuration list for PBXNativeTarget "JollyCV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB913B08733D840010E9CD /* Debug */,
+				1DEB913C08733D840010E9CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DEB913E08733D840010E9CD /* Build configuration list for PBXProject "JollyCV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB913F08733D840010E9CD /* Debug */,
+				1DEB914008733D840010E9CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		82CAFD170FEDD58500CCDC7E /* Build configuration list for PBXAggregateTarget "Distribution" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82CAFD080FEDD57400CCDC7E /* Debug */,
+				82CAFD090FEDD57400CCDC7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		82D815B90F1D883D00EF8CF5 /* Build configuration list for PBXAggregateTarget "Build & Install JollyCV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82D815AC0F1D882C00EF8CF5 /* Debug */,
+				82D815AD0F1D882C00EF8CF5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 089C1669FE841209C02AAC07 /* Project object */;
+}

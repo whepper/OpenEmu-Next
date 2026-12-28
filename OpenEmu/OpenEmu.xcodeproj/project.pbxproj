@@ -5360,10 +5360,10 @@
 			);
 			mainGroup = 2A37F4AAFDCFA73011CA2CEA /* OpenEmu */;
 			packageReferences = (
-				8F44DEB326DFD07200893A18 /* XCRemoteSwiftPackageReference "Sparkle" */,
-				8F2543F82714C273003FC137 /* XCRemoteSwiftPackageReference "Finite" */,
-				058B557B27AF240A00EE0E47 /* XCRemoteSwiftPackageReference "swift-collections" */,
-				8F7C2953288A2D7C00A16C09 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+				8F44DEB326DFD07200893A18 /* XCLocalSwiftPackageReference "Sparkle" */,
+				8F2543F82714C273003FC137 /* XCLocalSwiftPackageReference "Finite" */,
+				058B557B27AF240A00EE0E47 /* XCLocalSwiftPackageReference "swift-collections" */,
+				8F7C2953288A2D7C00A16C09 /* XCLocalSwiftPackageReference "ZIPFoundation" */,
 			);
 			projectDirPath = "";
 			projectRoot = "";
@@ -9292,60 +9292,44 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		058B557B27AF240A00EE0E47 /* XCRemoteSwiftPackageReference "swift-collections" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/apple/swift-collections.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 1.0.0;
-			};
+/* Begin XCLocalSwiftPackageReference section */
+		058B557B27AF240A00EE0E47 /* XCLocalSwiftPackageReference "swift-collections" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../Vendor/Packages/swift-collections";
 		};
-		8F2543F82714C273003FC137 /* XCRemoteSwiftPackageReference "Finite" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/vknabel/Finite.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 4.0.0;
-			};
+		8F2543F82714C273003FC137 /* XCLocalSwiftPackageReference "Finite" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../Vendor/Packages/Finite";
 		};
-		8F44DEB326DFD07200893A18 /* XCRemoteSwiftPackageReference "Sparkle" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/sparkle-project/Sparkle";
-			requirement = {
-				kind = upToNextMinorVersion;
-				minimumVersion = 2.5.0;
-			};
+		8F44DEB326DFD07200893A18 /* XCLocalSwiftPackageReference "Sparkle" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../Vendor/Packages/Sparkle";
 		};
-		8F7C2953288A2D7C00A16C09 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/weichsel/ZIPFoundation";
-			requirement = {
-				kind = upToNextMinorVersion;
-				minimumVersion = 0.9.0;
-			};
+		8F7C2953288A2D7C00A16C09 /* XCLocalSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../Vendor/Packages/ZIPFoundation";
 		};
-/* End XCRemoteSwiftPackageReference section */
+/* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		058B557C27AF240A00EE0E47 /* OrderedCollections */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 058B557B27AF240A00EE0E47 /* XCRemoteSwiftPackageReference "swift-collections" */;
+			package = 058B557B27AF240A00EE0E47 /* XCLocalSwiftPackageReference "swift-collections" */;
 			productName = OrderedCollections;
 		};
 		8F2543F92714C274003FC137 /* Finite */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 8F2543F82714C273003FC137 /* XCRemoteSwiftPackageReference "Finite" */;
+			package = 8F2543F82714C273003FC137 /* XCLocalSwiftPackageReference "Finite" */;
 			productName = Finite;
 		};
 		8F44DEB426DFD07200893A18 /* Sparkle */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 8F44DEB326DFD07200893A18 /* XCRemoteSwiftPackageReference "Sparkle" */;
+			package = 8F44DEB326DFD07200893A18 /* XCLocalSwiftPackageReference "Sparkle" */;
 			productName = Sparkle;
 		};
 		8F7C2956288A2DC600A16C09 /* ZIPFoundation */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 8F7C2953288A2D7C00A16C09 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			package = 8F7C2953288A2D7C00A16C09 /* XCLocalSwiftPackageReference "ZIPFoundation" */;
 			productName = ZIPFoundation;
 		};
 /* End XCSwiftPackageProductDependency section */

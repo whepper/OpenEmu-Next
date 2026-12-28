@@ -1,0 +1,884 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		82287C39101E9DB40072172D /* PicodriveGameCore.m in Sources */ = {isa = PBXBuildFile; fileRef = 82287C34101E9DB40072172D /* PicodriveGameCore.m */; };
+		97ED70AC72C0737C7703FE2E /* famec.c in Sources */ = {isa = PBXBuildFile; fileRef = C193276A19AC25B0CA1897AB /* famec.c */; };
+		C06BDC262AB7D900757C4B6F /* cz80.c in Sources */ = {isa = PBXBuildFile; fileRef = E7AF39AAF076C485211A7791 /* cz80.c */; };
+		1039E2A5D3211816F14EDBF8 /* cmn.c in Sources */ = {isa = PBXBuildFile; fileRef = ACFE7E7A183013DE14319E78 /* cmn.c */; };
+		2F294D229288FABEB7C244E5 /* sh2.c in Sources */ = {isa = PBXBuildFile; fileRef = A40D4B5F1D55597232DF5E5F /* sh2.c */; };
+		63B3AB343FE3C458081FBDF2 /* compiler.c in Sources */ = {isa = PBXBuildFile; fileRef = 5C1055ABB13A1113FBA6B6BA /* compiler.c */; };
+		A2ED992D1E14B80FF33254EF /* sh2pico.c in Sources */ = {isa = PBXBuildFile; fileRef = E2A98BA429BC64F553927D6F /* sh2pico.c */; };
+		A86A4C52289F8F59969E173D /* pico.c in Sources */ = {isa = PBXBuildFile; fileRef = A6E5ABB5187661B1A5331F2E /* pico.c */; };
+		EB6CABAE63C9E2CEEAF83740 /* cart.c in Sources */ = {isa = PBXBuildFile; fileRef = 89C510EB5F3137F986006E2A /* cart.c */; };
+		8E07A4C6970703CB68ECBD73 /* memory.c in Sources */ = {isa = PBXBuildFile; fileRef = 2AB35B47CA511CB821BBD97D /* memory.c */; };
+		BC71CBA94F7B7AC04354D9A5 /* state.c in Sources */ = {isa = PBXBuildFile; fileRef = 04F65131CE21A2875B0DC07F /* state.c */; };
+		85D998CF356F82DB9B539D39 /* sek.c in Sources */ = {isa = PBXBuildFile; fileRef = BAC85607D8B8E8741E3C8D56 /* sek.c */; };
+		8CD41BCB95EBBF3FAA8DE720 /* z80if.c in Sources */ = {isa = PBXBuildFile; fileRef = BA847693881381DC1D79DCDC /* z80if.c */; };
+		32B60ADF3B3392B5CCAB55A0 /* videoport.c in Sources */ = {isa = PBXBuildFile; fileRef = AC8CF90DC77E86B624807AE0 /* videoport.c */; };
+		C486227FAC580C6D22562A52 /* draw2.c in Sources */ = {isa = PBXBuildFile; fileRef = 66C227F86FDEBA2CF813E932 /* draw2.c */; };
+		E0189A0BD50358DDAF6886E2 /* draw.c in Sources */ = {isa = PBXBuildFile; fileRef = 8824CDF52384B4496C5D49B5 /* draw.c */; };
+		9F05EE87F5A28CCB58926DD5 /* mode4.c in Sources */ = {isa = PBXBuildFile; fileRef = 24D5B5F5A55EC0399746E4CD /* mode4.c */; };
+		85FC1B28EEA123D342E4B048 /* misc.c in Sources */ = {isa = PBXBuildFile; fileRef = C0E58B447EBBDEA0BA64343F /* misc.c */; };
+		B18FED77EC034AEF8CC590E5 /* eeprom.c in Sources */ = {isa = PBXBuildFile; fileRef = 31466E54DEB0999D3536127F /* eeprom.c */; };
+		B61D35D0B7E97445D70E35A5 /* patch.c in Sources */ = {isa = PBXBuildFile; fileRef = A88F98722C7E65D32133F0B9 /* patch.c */; };
+		33280186956F670B23096700 /* debug.c in Sources */ = {isa = PBXBuildFile; fileRef = 00234A286C8A9772BE04237E /* debug.c */; };
+		74470396CF12339ED518CDC0 /* media.c in Sources */ = {isa = PBXBuildFile; fileRef = 3CAC87CB59376187A9BCDEB7 /* media.c */; };
+		06DA06310D9DC99697A67B1C /* sms.c in Sources */ = {isa = PBXBuildFile; fileRef = 859B690C7ADCE22983C3B005 /* sms.c */; };
+		F9E878DA7B73E54BCC53DC95 /* mcd.c in Sources */ = {isa = PBXBuildFile; fileRef = 147BB6D3FC8627C2C62CF88D /* mcd.c */; };
+		BD2ED0D82D35F9C3A63F08C9 /* memory.c in Sources */ = {isa = PBXBuildFile; fileRef = 6216B5F920B37195329F4ABA /* memory.c */; };
+		7F8954502651906E26C48C24 /* sek.c in Sources */ = {isa = PBXBuildFile; fileRef = 22365055A7F84C0F2CCC80C4 /* sek.c */; };
+		3550796AEC96CDBA04DEA562 /* cdc.c in Sources */ = {isa = PBXBuildFile; fileRef = FD91959CDB7BE2DCD7CFAFB1 /* cdc.c */; };
+		4B55AAF527163412CFD251D6 /* cdd.c in Sources */ = {isa = PBXBuildFile; fileRef = BDA888C5085102090F69983D /* cdd.c */; };
+		ED344F31FC292498C873E51B /* cd_image.c in Sources */ = {isa = PBXBuildFile; fileRef = E790C965563538BE9999EAC5 /* cd_image.c */; };
+		DC0D8FFF565A5B6B54C33631 /* cd_parse.c in Sources */ = {isa = PBXBuildFile; fileRef = 3F41EA4D3212C41DF5F60870 /* cd_parse.c */; };
+		AC401A2E99CBA7796DF1AF52 /* gfx.c in Sources */ = {isa = PBXBuildFile; fileRef = F260A84857C07E56D9C46A94 /* gfx.c */; };
+		AFB6828097821138B22CB121 /* gfx_dma.c in Sources */ = {isa = PBXBuildFile; fileRef = 230D5358C9B47B978034A560 /* gfx_dma.c */; };
+		0A276A06910DDD8B12A8CB71 /* misc.c in Sources */ = {isa = PBXBuildFile; fileRef = E97A9A604256C7682E2C2C0A /* misc.c */; };
+		96EDECA6877D7DAE8623EF79 /* pcm.c in Sources */ = {isa = PBXBuildFile; fileRef = A1C28EF3533D12BA0D5F5722 /* pcm.c */; };
+		6247625D94A5DCD8F628CA19 /* megasd.c in Sources */ = {isa = PBXBuildFile; fileRef = 8AC6CCEE773022DE53EA423A /* megasd.c */; };
+		1BCFC5FB6E4677BC1CD64100 /* 32x.c in Sources */ = {isa = PBXBuildFile; fileRef = 3E9731BA97EF6D9D2056AC9B /* 32x.c */; };
+		B89FDF186092FCCCEA09A986 /* memory.c in Sources */ = {isa = PBXBuildFile; fileRef = D9A573419B505213BEFF404C /* memory.c */; };
+		504529092E4889A12A0A2B00 /* draw.c in Sources */ = {isa = PBXBuildFile; fileRef = 24595BB56D0E4B30F4566CEA /* draw.c */; };
+		AD93CCA6253D7C096F7B3D62 /* sh2soc.c in Sources */ = {isa = PBXBuildFile; fileRef = 274BEC70691E7983F8BEB8AF /* sh2soc.c */; };
+		16A433DDAA193E5AB78B5656 /* pwm.c in Sources */ = {isa = PBXBuildFile; fileRef = 1FA2D3EDBDF591C12A29EF0F /* pwm.c */; };
+		538B5088D224AA5F71B388B7 /* pico.c in Sources */ = {isa = PBXBuildFile; fileRef = E30676BE565C3B7D4F986871 /* pico.c */; };
+		4F70DACE2EFD64FE6162A4C2 /* memory.c in Sources */ = {isa = PBXBuildFile; fileRef = 153959E9F499FE342A9681E1 /* memory.c */; };
+		9E1FCAD84C2C8627B911ADF7 /* xpcm.c in Sources */ = {isa = PBXBuildFile; fileRef = 39A60DEA9765A9FEB953C17C /* xpcm.c */; };
+		1D9E67A72E63630A2EE2E3D4 /* carthw.c in Sources */ = {isa = PBXBuildFile; fileRef = 418452804D6027B2A7E06B03 /* carthw.c */; };
+		90F8B11CDEF2A35EDFA3883F /* eeprom_spi.c in Sources */ = {isa = PBXBuildFile; fileRef = A26FB3E190055151CFD59CA7 /* eeprom_spi.c */; };
+		8D9BF5168EA5D357C2BEE7E7 /* svp.c in Sources */ = {isa = PBXBuildFile; fileRef = FE8FBCB20D7D56A76A64E205 /* svp.c */; };
+		3EEFCC291D607F1655AFAE8F /* memory.c in Sources */ = {isa = PBXBuildFile; fileRef = 59D5F5E42B40C23AA228920F /* memory.c */; };
+		4C75A63C04EE807DEAF288C5 /* ssp16.c in Sources */ = {isa = PBXBuildFile; fileRef = 7ECF9ED3FFC70DBFD57B80BB /* ssp16.c */; };
+		6A0A0A47D6D7EFFBF8F3D0E3 /* sound.c in Sources */ = {isa = PBXBuildFile; fileRef = CC52AA26738F448856F16056 /* sound.c */; };
+		73DDFD3E2E14405B32C37AF9 /* resampler.c in Sources */ = {isa = PBXBuildFile; fileRef = 3C8333D010E3ED351AF0F105 /* resampler.c */; };
+		B1D58981082546ED1F68DEBC /* sn76496.c in Sources */ = {isa = PBXBuildFile; fileRef = FD872FD1630FF0CFEB46B68F /* sn76496.c */; };
+		241DE80BE0456E3177525C26 /* ym2612.c in Sources */ = {isa = PBXBuildFile; fileRef = 9BB769717DF2B46E128693AE /* ym2612.c */; };
+		4835EF0DD5AC3E448F975C7A /* ym2413.c in Sources */ = {isa = PBXBuildFile; fileRef = DC75287A0AC840CECA0D0726 /* ym2413.c */; };
+		53F1381B91AFE062ECCE36DB /* mix.c in Sources */ = {isa = PBXBuildFile; fileRef = 97ADD6EAB379DAAD5FB3A98D /* mix.c */; };
+		9C563C8E96534255158F0249 /* mp3.c in Sources */ = {isa = PBXBuildFile; fileRef = 3E92D2EABFA351667745BFFD /* mp3.c */; };
+		3863829277AAA6A8A1FC999A /* mp3_sync.c in Sources */ = {isa = PBXBuildFile; fileRef = 9CD168F1626A179EE44DFC74 /* mp3_sync.c */; };
+		54B1212179817D0FF3D3EF72 /* mp3_drmp3.c in Sources */ = {isa = PBXBuildFile; fileRef = 96AC9D895B6FE68F3FB3D576 /* mp3_drmp3.c */; };
+		B592A7182E41528BC045D78D /* unzip.c in Sources */ = {isa = PBXBuildFile; fileRef = 60945EFB8B8B18AF9DC2F4E2 /* unzip.c */; };
+		CEA9DFECDCE07C2ECA1A01F7 /* gzio.c in Sources */ = {isa = PBXBuildFile; fileRef = D42BAF02A8E1818C7719FDF5 /* gzio.c */; };
+		F528740948E371400926A446 /* inffast.c in Sources */ = {isa = PBXBuildFile; fileRef = CA0381F30E14B9754EB0867B /* inffast.c */; };
+		D19D2025420DAF7090D20296 /* inflate.c in Sources */ = {isa = PBXBuildFile; fileRef = 086CADF2D543F198291EEEC4 /* inflate.c */; };
+		AF6F72F5E350AEE9940C55D7 /* inftrees.c in Sources */ = {isa = PBXBuildFile; fileRef = A62D4E2491D625DE778737E1 /* inftrees.c */; };
+		01BA4A556901EF093D549BA8 /* trees.c in Sources */ = {isa = PBXBuildFile; fileRef = 150E55E05F87FF6E72CEFA36 /* trees.c */; };
+		ECD95B1E4D17BE292D1B2BC9 /* deflate.c in Sources */ = {isa = PBXBuildFile; fileRef = 35A2972914C7B027EB20C401 /* deflate.c */; };
+		238730AA1264FE904A8C0AD9 /* crc32.c in Sources */ = {isa = PBXBuildFile; fileRef = 9DC2CC3EB1D67F5EE5BA692F /* crc32.c */; };
+		B518F465762843032C485F5A /* adler32.c in Sources */ = {isa = PBXBuildFile; fileRef = FE748F712C8EBAEC4CA83F32 /* adler32.c */; };
+		D55D07C7B034F3EEEE425736 /* zutil.c in Sources */ = {isa = PBXBuildFile; fileRef = 1878AA68F45F617E9C480489 /* zutil.c */; };
+		84DF738AD9C947C447B2EB30 /* compress.c in Sources */ = {isa = PBXBuildFile; fileRef = D5BB47DBD27397AA3A50B571 /* compress.c */; };
+		AC8DE0BD70230A056FC5A963 /* uncompr.c in Sources */ = {isa = PBXBuildFile; fileRef = 53594FE4FAB79275E4A5E97D /* uncompr.c */; };
+		8D5B49B0048680CD000E48DA /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C167DFE841241C02AAC07 /* InfoPlist.strings */; };
+		8D5B49B4048680CD000E48DA /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */; };
+		82287C09101E9C2C0072172D /* libz.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 82287C08101E9C2C0072172D /* libz.dylib */; };
+		C6D120F2171130E700E868A8 /* OpenEmuBase.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C6D120F1171130E700E868A8 /* OpenEmuBase.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		822C1942101EA4B60034119F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 089C1669FE841209C02AAC07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8D5B49AC048680CD000E48DA;
+			remoteInfo = GenesisPlus;
+		};
+		8230C7D410AFCB0F00412F24 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 089C1669FE841209C02AAC07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8D5B49AC048680CD000E48DA;
+			remoteInfo = GenesisPlus;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8230C7F410AFCBB500412F24 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		089C1672FE841209C02AAC07 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		089C167EFE841241C02AAC07 /* en */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		089C167FFE841241C02AAC07 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		82287C08101E9C2C0072172D /* libz.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libz.dylib; path = usr/lib/libz.dylib; sourceTree = SDKROOT; };
+		82287C33101E9DB40072172D /* PicodriveGameCore.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PicodriveGameCore.h; sourceTree = "<group>"; };
+		82287C34101E9DB40072172D /* PicodriveGameCore.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PicodriveGameCore.m; sourceTree = "<group>"; };
+		825C7E44101FAB7F0072187B /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		8D5B49B6048680CD000E48DA /* Picodrive.oecoreplugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Picodrive.oecoreplugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D5B49B7048680CD000E48DA /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		946B948A1782996900A212AC /* OESega32XSystemResponderClient.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = OESega32XSystemResponderClient.h; path = "../OpenEmu/SystemPlugins/Sega 32X/OESega32XSystemResponderClient.h"; sourceTree = "<group>"; };
+		C6D120F1171130E700E868A8 /* OpenEmuBase.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = OpenEmuBase.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2F7E65807B2D6F200F64583 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+		C193276A19AC25B0CA1897AB /* famec.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cpu/fame/famec.c; sourceTree = "<group>"; };
+		E7AF39AAF076C485211A7791 /* cz80.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cpu/cz80/cz80.c; sourceTree = "<group>"; };
+		ACFE7E7A183013DE14319E78 /* cmn.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cpu/drc/cmn.c; sourceTree = "<group>"; };
+		A40D4B5F1D55597232DF5E5F /* sh2.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cpu/sh2/sh2.c; sourceTree = "<group>"; };
+		5C1055ABB13A1113FBA6B6BA /* compiler.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cpu/sh2/compiler.c; sourceTree = "<group>"; };
+		E2A98BA429BC64F553927D6F /* sh2pico.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cpu/sh2/mame/sh2pico.c; sourceTree = "<group>"; };
+		A6E5ABB5187661B1A5331F2E /* pico.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/pico.c; sourceTree = "<group>"; };
+		89C510EB5F3137F986006E2A /* cart.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cart.c; sourceTree = "<group>"; };
+		2AB35B47CA511CB821BBD97D /* memory.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/memory.c; sourceTree = "<group>"; };
+		04F65131CE21A2875B0DC07F /* state.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/state.c; sourceTree = "<group>"; };
+		BAC85607D8B8E8741E3C8D56 /* sek.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/sek.c; sourceTree = "<group>"; };
+		BA847693881381DC1D79DCDC /* z80if.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/z80if.c; sourceTree = "<group>"; };
+		AC8CF90DC77E86B624807AE0 /* videoport.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/videoport.c; sourceTree = "<group>"; };
+		66C227F86FDEBA2CF813E932 /* draw2.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/draw2.c; sourceTree = "<group>"; };
+		8824CDF52384B4496C5D49B5 /* draw.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/draw.c; sourceTree = "<group>"; };
+		24D5B5F5A55EC0399746E4CD /* mode4.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/mode4.c; sourceTree = "<group>"; };
+		C0E58B447EBBDEA0BA64343F /* misc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/misc.c; sourceTree = "<group>"; };
+		31466E54DEB0999D3536127F /* eeprom.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/eeprom.c; sourceTree = "<group>"; };
+		A88F98722C7E65D32133F0B9 /* patch.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/patch.c; sourceTree = "<group>"; };
+		00234A286C8A9772BE04237E /* debug.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/debug.c; sourceTree = "<group>"; };
+		3CAC87CB59376187A9BCDEB7 /* media.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/media.c; sourceTree = "<group>"; };
+		859B690C7ADCE22983C3B005 /* sms.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/sms.c; sourceTree = "<group>"; };
+		147BB6D3FC8627C2C62CF88D /* mcd.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/mcd.c; sourceTree = "<group>"; };
+		6216B5F920B37195329F4ABA /* memory.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/memory.c; sourceTree = "<group>"; };
+		22365055A7F84C0F2CCC80C4 /* sek.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/sek.c; sourceTree = "<group>"; };
+		FD91959CDB7BE2DCD7CFAFB1 /* cdc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/cdc.c; sourceTree = "<group>"; };
+		BDA888C5085102090F69983D /* cdd.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/cdd.c; sourceTree = "<group>"; };
+		E790C965563538BE9999EAC5 /* cd_image.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/cd_image.c; sourceTree = "<group>"; };
+		3F41EA4D3212C41DF5F60870 /* cd_parse.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/cd_parse.c; sourceTree = "<group>"; };
+		F260A84857C07E56D9C46A94 /* gfx.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/gfx.c; sourceTree = "<group>"; };
+		230D5358C9B47B978034A560 /* gfx_dma.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/gfx_dma.c; sourceTree = "<group>"; };
+		E97A9A604256C7682E2C2C0A /* misc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/misc.c; sourceTree = "<group>"; };
+		A1C28EF3533D12BA0D5F5722 /* pcm.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/pcm.c; sourceTree = "<group>"; };
+		8AC6CCEE773022DE53EA423A /* megasd.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/cd/megasd.c; sourceTree = "<group>"; };
+		3E9731BA97EF6D9D2056AC9B /* 32x.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/32x/32x.c; sourceTree = "<group>"; };
+		D9A573419B505213BEFF404C /* memory.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/32x/memory.c; sourceTree = "<group>"; };
+		24595BB56D0E4B30F4566CEA /* draw.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/32x/draw.c; sourceTree = "<group>"; };
+		274BEC70691E7983F8BEB8AF /* sh2soc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/32x/sh2soc.c; sourceTree = "<group>"; };
+		1FA2D3EDBDF591C12A29EF0F /* pwm.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/32x/pwm.c; sourceTree = "<group>"; };
+		E30676BE565C3B7D4F986871 /* pico.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/pico/pico.c; sourceTree = "<group>"; };
+		153959E9F499FE342A9681E1 /* memory.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/pico/memory.c; sourceTree = "<group>"; };
+		39A60DEA9765A9FEB953C17C /* xpcm.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/pico/xpcm.c; sourceTree = "<group>"; };
+		418452804D6027B2A7E06B03 /* carthw.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/carthw/carthw.c; sourceTree = "<group>"; };
+		A26FB3E190055151CFD59CA7 /* eeprom_spi.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/carthw/eeprom_spi.c; sourceTree = "<group>"; };
+		FE8FBCB20D7D56A76A64E205 /* svp.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/carthw/svp/svp.c; sourceTree = "<group>"; };
+		59D5F5E42B40C23AA228920F /* memory.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/carthw/svp/memory.c; sourceTree = "<group>"; };
+		7ECF9ED3FFC70DBFD57B80BB /* ssp16.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/carthw/svp/ssp16.c; sourceTree = "<group>"; };
+		CC52AA26738F448856F16056 /* sound.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/sound/sound.c; sourceTree = "<group>"; };
+		3C8333D010E3ED351AF0F105 /* resampler.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/sound/resampler.c; sourceTree = "<group>"; };
+		FD872FD1630FF0CFEB46B68F /* sn76496.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/sound/sn76496.c; sourceTree = "<group>"; };
+		9BB769717DF2B46E128693AE /* ym2612.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/sound/ym2612.c; sourceTree = "<group>"; };
+		DC75287A0AC840CECA0D0726 /* ym2413.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/sound/ym2413.c; sourceTree = "<group>"; };
+		97ADD6EAB379DAAD5FB3A98D /* mix.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pico/sound/mix.c; sourceTree = "<group>"; };
+		3E92D2EABFA351667745BFFD /* mp3.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = platform/common/mp3.c; sourceTree = "<group>"; };
+		9CD168F1626A179EE44DFC74 /* mp3_sync.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = platform/common/mp3_sync.c; sourceTree = "<group>"; };
+		96AC9D895B6FE68F3FB3D576 /* mp3_drmp3.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = platform/common/mp3_drmp3.c; sourceTree = "<group>"; };
+		60945EFB8B8B18AF9DC2F4E2 /* unzip.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = unzip/unzip.c; sourceTree = "<group>"; };
+		D42BAF02A8E1818C7719FDF5 /* gzio.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/gzio.c; sourceTree = "<group>"; };
+		CA0381F30E14B9754EB0867B /* inffast.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/inffast.c; sourceTree = "<group>"; };
+		086CADF2D543F198291EEEC4 /* inflate.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/inflate.c; sourceTree = "<group>"; };
+		A62D4E2491D625DE778737E1 /* inftrees.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/inftrees.c; sourceTree = "<group>"; };
+		150E55E05F87FF6E72CEFA36 /* trees.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/trees.c; sourceTree = "<group>"; };
+		35A2972914C7B027EB20C401 /* deflate.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/deflate.c; sourceTree = "<group>"; };
+		9DC2CC3EB1D67F5EE5BA692F /* crc32.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/crc32.c; sourceTree = "<group>"; };
+		FE748F712C8EBAEC4CA83F32 /* adler32.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/adler32.c; sourceTree = "<group>"; };
+		1878AA68F45F617E9C480489 /* zutil.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/zutil.c; sourceTree = "<group>"; };
+		D5BB47DBD27397AA3A50B571 /* compress.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/compress.c; sourceTree = "<group>"; };
+		53594FE4FAB79275E4A5E97D /* uncompr.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zlib/uncompr.c; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8D5B49B3048680CD000E48DA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D5B49B4048680CD000E48DA /* Cocoa.framework in Frameworks */,
+				82287C09101E9C2C0072172D /* libz.dylib in Frameworks */,
+				C6D120F2171130E700E868A8 /* OpenEmuBase.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		089C166AFE841209C02AAC07 /* GenesisPlus */ = {
+			isa = PBXGroup;
+			children = (
+				22B097DD98A3EE126E53A768 /* OpenEmu Wrapper */,
+				E93C91AEBFF36927745798BC /* cpu */,
+				3EA30D0511B55093420AAFD7 /* pico */,
+				9F22367DEDF897D7657E91C4 /* platform */,
+				700DE9A4A30AA509E73834D2 /* unzip */,
+				E97DCA0451064CA335917BF3 /* zlib */,
+				63E38494F9F62538FCCDDC8F /* Frameworks and Libraries */,
+				34D407AA8C1F4679A6FE54EF /* Products */,
+			);
+			name = GenesisPlus;
+			sourceTree = "<group>";
+			usesTabs = 0;
+		};
+		22B097DD98A3EE126E53A768 /* OpenEmu Wrapper */ = {
+			isa = PBXGroup;
+			children = (
+				82287C33101E9DB40072172D /* PicodriveGameCore.h */,
+				82287C34101E9DB40072172D /* PicodriveGameCore.m */,
+				946B948A1782996900A212AC /* OESega32XSystemResponderClient.h */,
+				8D5B49B7048680CD000E48DA /* Info.plist */,
+				089C167DFE841241C02AAC07 /* InfoPlist.strings */,
+			);
+			name = "OpenEmu Wrapper";
+			sourceTree = "<group>";
+		};
+		E93C91AEBFF36927745798BC /* cpu */ = {
+			isa = PBXGroup;
+			children = (
+				C9B24380CC702E78DD0F9EA0 /* cpu/cz80 */,
+				33AF3B720FCA659C8A9A4863 /* cpu/drc */,
+				A0A45CEA94DADFD0C4B400C0 /* cpu/fame */,
+				A6EEC55AF02DFBFA9A381CFA /* cpu/sh2 */,
+			);
+			name = cpu;
+			sourceTree = "<group>";
+		};
+		C9B24380CC702E78DD0F9EA0 /* cpu/cz80 */ = {
+			isa = PBXGroup;
+			children = (
+				E7AF39AAF076C485211A7791 /* cz80.c */,
+			);
+			name = cz80;
+			sourceTree = "<group>";
+		};
+		33AF3B720FCA659C8A9A4863 /* cpu/drc */ = {
+			isa = PBXGroup;
+			children = (
+				ACFE7E7A183013DE14319E78 /* cmn.c */,
+			);
+			name = drc;
+			sourceTree = "<group>";
+		};
+		A0A45CEA94DADFD0C4B400C0 /* cpu/fame */ = {
+			isa = PBXGroup;
+			children = (
+				C193276A19AC25B0CA1897AB /* famec.c */,
+			);
+			name = fame;
+			sourceTree = "<group>";
+		};
+		A6EEC55AF02DFBFA9A381CFA /* cpu/sh2 */ = {
+			isa = PBXGroup;
+			children = (
+				F3CF54CD557B5DC39D29D6B9 /* cpu/sh2/mame */,
+				5C1055ABB13A1113FBA6B6BA /* compiler.c */,
+				A40D4B5F1D55597232DF5E5F /* sh2.c */,
+			);
+			name = sh2;
+			sourceTree = "<group>";
+		};
+		F3CF54CD557B5DC39D29D6B9 /* cpu/sh2/mame */ = {
+			isa = PBXGroup;
+			children = (
+				E2A98BA429BC64F553927D6F /* sh2pico.c */,
+			);
+			name = mame;
+			sourceTree = "<group>";
+		};
+		3EA30D0511B55093420AAFD7 /* pico */ = {
+			isa = PBXGroup;
+			children = (
+				96DECDFBF29DC3826C144887 /* pico/32x */,
+				8A0527ED6586627E6A0E77DB /* pico/carthw */,
+				D05ABCAE5F5668F49DB5FF0F /* pico/cd */,
+				1EFBAC739993AE01082FBD5A /* pico/pico */,
+				918C0DF3468305DAC7884195 /* pico/sound */,
+				89C510EB5F3137F986006E2A /* cart.c */,
+				00234A286C8A9772BE04237E /* debug.c */,
+				8824CDF52384B4496C5D49B5 /* draw.c */,
+				66C227F86FDEBA2CF813E932 /* draw2.c */,
+				31466E54DEB0999D3536127F /* eeprom.c */,
+				3CAC87CB59376187A9BCDEB7 /* media.c */,
+				2AB35B47CA511CB821BBD97D /* memory.c */,
+				C0E58B447EBBDEA0BA64343F /* misc.c */,
+				24D5B5F5A55EC0399746E4CD /* mode4.c */,
+				A88F98722C7E65D32133F0B9 /* patch.c */,
+				A6E5ABB5187661B1A5331F2E /* pico.c */,
+				BAC85607D8B8E8741E3C8D56 /* sek.c */,
+				859B690C7ADCE22983C3B005 /* sms.c */,
+				04F65131CE21A2875B0DC07F /* state.c */,
+				AC8CF90DC77E86B624807AE0 /* videoport.c */,
+				BA847693881381DC1D79DCDC /* z80if.c */,
+			);
+			name = pico;
+			sourceTree = "<group>";
+		};
+		96DECDFBF29DC3826C144887 /* pico/32x */ = {
+			isa = PBXGroup;
+			children = (
+				3E9731BA97EF6D9D2056AC9B /* 32x.c */,
+				24595BB56D0E4B30F4566CEA /* draw.c */,
+				D9A573419B505213BEFF404C /* memory.c */,
+				1FA2D3EDBDF591C12A29EF0F /* pwm.c */,
+				274BEC70691E7983F8BEB8AF /* sh2soc.c */,
+			);
+			name = 32x;
+			sourceTree = "<group>";
+		};
+		8A0527ED6586627E6A0E77DB /* pico/carthw */ = {
+			isa = PBXGroup;
+			children = (
+				60350ABD23E8DEB5EEA3E048 /* pico/carthw/svp */,
+				418452804D6027B2A7E06B03 /* carthw.c */,
+				A26FB3E190055151CFD59CA7 /* eeprom_spi.c */,
+			);
+			name = carthw;
+			sourceTree = "<group>";
+		};
+		60350ABD23E8DEB5EEA3E048 /* pico/carthw/svp */ = {
+			isa = PBXGroup;
+			children = (
+				59D5F5E42B40C23AA228920F /* memory.c */,
+				7ECF9ED3FFC70DBFD57B80BB /* ssp16.c */,
+				FE8FBCB20D7D56A76A64E205 /* svp.c */,
+			);
+			name = svp;
+			sourceTree = "<group>";
+		};
+		D05ABCAE5F5668F49DB5FF0F /* pico/cd */ = {
+			isa = PBXGroup;
+			children = (
+				E790C965563538BE9999EAC5 /* cd_image.c */,
+				3F41EA4D3212C41DF5F60870 /* cd_parse.c */,
+				FD91959CDB7BE2DCD7CFAFB1 /* cdc.c */,
+				BDA888C5085102090F69983D /* cdd.c */,
+				F260A84857C07E56D9C46A94 /* gfx.c */,
+				230D5358C9B47B978034A560 /* gfx_dma.c */,
+				147BB6D3FC8627C2C62CF88D /* mcd.c */,
+				8AC6CCEE773022DE53EA423A /* megasd.c */,
+				6216B5F920B37195329F4ABA /* memory.c */,
+				E97A9A604256C7682E2C2C0A /* misc.c */,
+				A1C28EF3533D12BA0D5F5722 /* pcm.c */,
+				22365055A7F84C0F2CCC80C4 /* sek.c */,
+			);
+			name = cd;
+			sourceTree = "<group>";
+		};
+		1EFBAC739993AE01082FBD5A /* pico/pico */ = {
+			isa = PBXGroup;
+			children = (
+				153959E9F499FE342A9681E1 /* memory.c */,
+				E30676BE565C3B7D4F986871 /* pico.c */,
+				39A60DEA9765A9FEB953C17C /* xpcm.c */,
+			);
+			name = pico;
+			sourceTree = "<group>";
+		};
+		918C0DF3468305DAC7884195 /* pico/sound */ = {
+			isa = PBXGroup;
+			children = (
+				97ADD6EAB379DAAD5FB3A98D /* mix.c */,
+				3C8333D010E3ED351AF0F105 /* resampler.c */,
+				FD872FD1630FF0CFEB46B68F /* sn76496.c */,
+				CC52AA26738F448856F16056 /* sound.c */,
+				DC75287A0AC840CECA0D0726 /* ym2413.c */,
+				9BB769717DF2B46E128693AE /* ym2612.c */,
+			);
+			name = sound;
+			sourceTree = "<group>";
+		};
+		9F22367DEDF897D7657E91C4 /* platform */ = {
+			isa = PBXGroup;
+			children = (
+				07F36EE9ACA548AE07C7390B /* platform/common */,
+			);
+			name = platform;
+			sourceTree = "<group>";
+		};
+		07F36EE9ACA548AE07C7390B /* platform/common */ = {
+			isa = PBXGroup;
+			children = (
+				3E92D2EABFA351667745BFFD /* mp3.c */,
+				96AC9D895B6FE68F3FB3D576 /* mp3_drmp3.c */,
+				9CD168F1626A179EE44DFC74 /* mp3_sync.c */,
+			);
+			name = common;
+			sourceTree = "<group>";
+		};
+		700DE9A4A30AA509E73834D2 /* unzip */ = {
+			isa = PBXGroup;
+			children = (
+				60945EFB8B8B18AF9DC2F4E2 /* unzip.c */,
+			);
+			name = unzip;
+			sourceTree = "<group>";
+		};
+		E97DCA0451064CA335917BF3 /* zlib */ = {
+			isa = PBXGroup;
+			children = (
+				FE748F712C8EBAEC4CA83F32 /* adler32.c */,
+				D5BB47DBD27397AA3A50B571 /* compress.c */,
+				9DC2CC3EB1D67F5EE5BA692F /* crc32.c */,
+				35A2972914C7B027EB20C401 /* deflate.c */,
+				D42BAF02A8E1818C7719FDF5 /* gzio.c */,
+				CA0381F30E14B9754EB0867B /* inffast.c */,
+				086CADF2D543F198291EEEC4 /* inflate.c */,
+				A62D4E2491D625DE778737E1 /* inftrees.c */,
+				150E55E05F87FF6E72CEFA36 /* trees.c */,
+				53594FE4FAB79275E4A5E97D /* uncompr.c */,
+				1878AA68F45F617E9C480489 /* zutil.c */,
+			);
+			name = zlib;
+			sourceTree = "<group>";
+		};
+		63E38494F9F62538FCCDDC8F /* Frameworks and Libraries */ = {
+			isa = PBXGroup;
+			children = (
+				C6D120F1171130E700E868A8 /* OpenEmuBase.framework */,
+				82287C08101E9C2C0072172D /* libz.dylib */,
+				1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */,
+			);
+			name = "Frameworks and Libraries";
+			sourceTree = "<group>";
+		};
+		34D407AA8C1F4679A6FE54EF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8D5B49B6048680CD000E48DA /* Picodrive.oecoreplugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8D5B49AC048680CD000E48DA /* Picodrive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DEB913A08733D840010E9CD /* Build configuration list for PBXNativeTarget "Picodrive" */;
+			buildPhases = (
+				8D5B49AF048680CD000E48DA /* Resources */,
+				8D5B49B1048680CD000E48DA /* Sources */,
+				8D5B49B3048680CD000E48DA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Picodrive;
+			productInstallPath = "$(HOME)/Library/Bundles";
+			productName = GenesisPlus;
+			productReference = 8D5B49B6048680CD000E48DA /* Picodrive.oecoreplugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+		822C193F101EA4AF0034119F /* Build & Install Picodrive */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 822C1944101EA4D40034119F /* Build configuration list for PBXAggregateTarget "Build & Install Picodrive" */;
+			buildPhases = (
+				822C193E101EA4AF0034119F /* ShellScript */,
+			);
+			dependencies = (
+				822C1943101EA4B60034119F /* PBXTargetDependency */,
+			);
+			name = "Build & Install Picodrive";
+			productName = "Build & Install";
+		};
+		8230C7D110AFCB0600412F24 /* Distribution */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 8230C7DD10AFCB2E00412F24 /* Build configuration list for PBXAggregateTarget "Distribution" */;
+			buildPhases = (
+				8230C7F410AFCBB500412F24 /* CopyFiles */,
+				8230C7D010AFCB0600412F24 /* ShellScript */,
+			);
+			dependencies = (
+				8230C7D510AFCB0F00412F24 /* PBXTargetDependency */,
+			);
+			name = Distribution;
+			productName = Distribution;
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		089C1669FE841209C02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0700;
+			};
+			buildConfigurationList = 1DEB913E08733D840010E9CD /* Build configuration list for PBXProject "Picodrive" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 089C166AFE841209C02AAC07 /* GenesisPlus */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8D5B49AC048680CD000E48DA /* Picodrive */,
+				822C193F101EA4AF0034119F /* Build & Install Picodrive */,
+				8230C7D110AFCB0600412F24 /* Distribution */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8D5B49AF048680CD000E48DA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D5B49B0048680CD000E48DA /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		822C193E101EA4AF0034119F /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "mkdir -p \"$USER_LIBRARY_DIR/Application Support/OpenEmu/Cores\"\nrm -rf \"$USER_LIBRARY_DIR/Application Support/OpenEmu/Cores/$PROJECT_NAME.oecoreplugin\"{,.dSYM}\ncp -rf \"$BUILT_PRODUCTS_DIR/$PROJECT_NAME.oecoreplugin\"{,.dSYM} \"$USER_LIBRARY_DIR/Application Support/OpenEmu/Cores/\"\n";
+		};
+		8230C7D010AFCB0600412F24 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = /usr/bin/openemu_rb_automation.rb;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8D5B49B1048680CD000E48DA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82287C39101E9DB40072172D /* PicodriveGameCore.m in Sources */,
+				97ED70AC72C0737C7703FE2E /* famec.c in Sources */,
+				C06BDC262AB7D900757C4B6F /* cz80.c in Sources */,
+				1039E2A5D3211816F14EDBF8 /* cmn.c in Sources */,
+				2F294D229288FABEB7C244E5 /* sh2.c in Sources */,
+				63B3AB343FE3C458081FBDF2 /* compiler.c in Sources */,
+				A2ED992D1E14B80FF33254EF /* sh2pico.c in Sources */,
+				A86A4C52289F8F59969E173D /* pico.c in Sources */,
+				EB6CABAE63C9E2CEEAF83740 /* cart.c in Sources */,
+				8E07A4C6970703CB68ECBD73 /* memory.c in Sources */,
+				BC71CBA94F7B7AC04354D9A5 /* state.c in Sources */,
+				85D998CF356F82DB9B539D39 /* sek.c in Sources */,
+				8CD41BCB95EBBF3FAA8DE720 /* z80if.c in Sources */,
+				32B60ADF3B3392B5CCAB55A0 /* videoport.c in Sources */,
+				C486227FAC580C6D22562A52 /* draw2.c in Sources */,
+				E0189A0BD50358DDAF6886E2 /* draw.c in Sources */,
+				9F05EE87F5A28CCB58926DD5 /* mode4.c in Sources */,
+				85FC1B28EEA123D342E4B048 /* misc.c in Sources */,
+				B18FED77EC034AEF8CC590E5 /* eeprom.c in Sources */,
+				B61D35D0B7E97445D70E35A5 /* patch.c in Sources */,
+				33280186956F670B23096700 /* debug.c in Sources */,
+				74470396CF12339ED518CDC0 /* media.c in Sources */,
+				06DA06310D9DC99697A67B1C /* sms.c in Sources */,
+				F9E878DA7B73E54BCC53DC95 /* mcd.c in Sources */,
+				BD2ED0D82D35F9C3A63F08C9 /* memory.c in Sources */,
+				7F8954502651906E26C48C24 /* sek.c in Sources */,
+				3550796AEC96CDBA04DEA562 /* cdc.c in Sources */,
+				4B55AAF527163412CFD251D6 /* cdd.c in Sources */,
+				ED344F31FC292498C873E51B /* cd_image.c in Sources */,
+				DC0D8FFF565A5B6B54C33631 /* cd_parse.c in Sources */,
+				AC401A2E99CBA7796DF1AF52 /* gfx.c in Sources */,
+				AFB6828097821138B22CB121 /* gfx_dma.c in Sources */,
+				0A276A06910DDD8B12A8CB71 /* misc.c in Sources */,
+				96EDECA6877D7DAE8623EF79 /* pcm.c in Sources */,
+				6247625D94A5DCD8F628CA19 /* megasd.c in Sources */,
+				1BCFC5FB6E4677BC1CD64100 /* 32x.c in Sources */,
+				B89FDF186092FCCCEA09A986 /* memory.c in Sources */,
+				504529092E4889A12A0A2B00 /* draw.c in Sources */,
+				AD93CCA6253D7C096F7B3D62 /* sh2soc.c in Sources */,
+				16A433DDAA193E5AB78B5656 /* pwm.c in Sources */,
+				538B5088D224AA5F71B388B7 /* pico.c in Sources */,
+				4F70DACE2EFD64FE6162A4C2 /* memory.c in Sources */,
+				9E1FCAD84C2C8627B911ADF7 /* xpcm.c in Sources */,
+				1D9E67A72E63630A2EE2E3D4 /* carthw.c in Sources */,
+				90F8B11CDEF2A35EDFA3883F /* eeprom_spi.c in Sources */,
+				8D9BF5168EA5D357C2BEE7E7 /* svp.c in Sources */,
+				3EEFCC291D607F1655AFAE8F /* memory.c in Sources */,
+				4C75A63C04EE807DEAF288C5 /* ssp16.c in Sources */,
+				6A0A0A47D6D7EFFBF8F3D0E3 /* sound.c in Sources */,
+				73DDFD3E2E14405B32C37AF9 /* resampler.c in Sources */,
+				B1D58981082546ED1F68DEBC /* sn76496.c in Sources */,
+				241DE80BE0456E3177525C26 /* ym2612.c in Sources */,
+				4835EF0DD5AC3E448F975C7A /* ym2413.c in Sources */,
+				53F1381B91AFE062ECCE36DB /* mix.c in Sources */,
+				9C563C8E96534255158F0249 /* mp3.c in Sources */,
+				3863829277AAA6A8A1FC999A /* mp3_sync.c in Sources */,
+				54B1212179817D0FF3D3EF72 /* mp3_drmp3.c in Sources */,
+				B592A7182E41528BC045D78D /* unzip.c in Sources */,
+				CEA9DFECDCE07C2ECA1A01F7 /* gzio.c in Sources */,
+				F528740948E371400926A446 /* inffast.c in Sources */,
+				D19D2025420DAF7090D20296 /* inflate.c in Sources */,
+				AF6F72F5E350AEE9940C55D7 /* inftrees.c in Sources */,
+				01BA4A556901EF093D549BA8 /* trees.c in Sources */,
+				ECD95B1E4D17BE292D1B2BC9 /* deflate.c in Sources */,
+				238730AA1264FE904A8C0AD9 /* crc32.c in Sources */,
+				B518F465762843032C485F5A /* adler32.c in Sources */,
+				D55D07C7B034F3EEEE425736 /* zutil.c in Sources */,
+				84DF738AD9C947C447B2EB30 /* compress.c in Sources */,
+				AC8DE0BD70230A056FC5A963 /* uncompr.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		822C1943101EA4B60034119F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8D5B49AC048680CD000E48DA /* Picodrive */;
+			targetProxy = 822C1942101EA4B60034119F /* PBXContainerItemProxy */;
+		};
+		8230C7D510AFCB0F00412F24 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8D5B49AC048680CD000E48DA /* Picodrive */;
+			targetProxy = 8230C7D410AFCB0F00412F24 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		089C167DFE841241C02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				089C167EFE841241C02AAC07 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1DEB913B08733D840010E9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)",
+					"$(SRCROOT)/pico",
+					"$(SRCROOT)/platform/linux",
+					"$(SRCROOT)/zlib",
+					"$(SRCROOT)/../OpenEmu",
+					"$(SRCROOT)/../OpenEmu/SystemPlugins/Sega 32X",
+				);
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				OTHER_CFLAGS = (
+					"-fPIC",
+					"-DNDEBUG",
+					"-DEMU_F68K",
+					"-D_USE_CZ80",
+					"-DDRC_SH2",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.openemu.${PRODUCT_NAME:identifier}";
+				PRODUCT_NAME = Picodrive;
+				SKIP_INSTALL = YES;
+				USER_HEADER_SEARCH_PATHS = "\"$(PROJECT_DIR)\"";
+				WRAPPER_EXTENSION = oecoreplugin;
+			};
+			name = Debug;
+		};
+		1DEB913C08733D840010E9CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)",
+					"$(SRCROOT)/pico",
+					"$(SRCROOT)/platform/linux",
+					"$(SRCROOT)/zlib",
+					"$(SRCROOT)/../OpenEmu",
+					"$(SRCROOT)/../OpenEmu/SystemPlugins/Sega 32X",
+				);
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				OTHER_CFLAGS = (
+					"-fPIC",
+					"-DNDEBUG",
+					"-DEMU_F68K",
+					"-D_USE_CZ80",
+					"-DDRC_SH2",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.openemu.${PRODUCT_NAME:identifier}";
+				PRODUCT_NAME = Picodrive;
+				SKIP_INSTALL = YES;
+				USER_HEADER_SEARCH_PATHS = "\"$(PROJECT_DIR)\"";
+				WRAPPER_EXTENSION = oecoreplugin;
+			};
+			name = Release;
+		};
+		1DEB913F08733D840010E9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_INCREASE_PRECOMPILED_HEADER_SHARING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				ARCHS = arm64;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = "";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1DEB914008733D840010E9CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_INCREASE_PRECOMPILED_HEADER_SHARING = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				ARCHS = arm64;
+				OTHER_CFLAGS = "";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		822C1940101EA4B00034119F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				PRODUCT_NAME = "Build & Install";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		822C1941101EA4B00034119F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				PRODUCT_NAME = "Build & Install";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		8230C7D210AFCB0600412F24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				PRODUCT_NAME = Distribution;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		8230C7D310AFCB0600412F24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INSTALL_PATH = "\"$(USER_LIBRARY_DIR)/Application Support/OpenEmu/Cores\"";
+				PRODUCT_NAME = Distribution;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DEB913A08733D840010E9CD /* Build configuration list for PBXNativeTarget "Picodrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB913B08733D840010E9CD /* Debug */,
+				1DEB913C08733D840010E9CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DEB913E08733D840010E9CD /* Build configuration list for PBXProject "Picodrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB913F08733D840010E9CD /* Debug */,
+				1DEB914008733D840010E9CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		822C1944101EA4D40034119F /* Build configuration list for PBXAggregateTarget "Build & Install Picodrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				822C1940101EA4B00034119F /* Debug */,
+				822C1941101EA4B00034119F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8230C7DD10AFCB2E00412F24 /* Build configuration list for PBXAggregateTarget "Distribution" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8230C7D210AFCB0600412F24 /* Debug */,
+				8230C7D310AFCB0600412F24 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 089C1669FE841209C02AAC07 /* Project object */;
+}

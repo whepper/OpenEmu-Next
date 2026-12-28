@@ -1,0 +1,953 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6502B1514E2DF46D98203EE5 /* AudioQueue.cxx in Sources */ = {isa = PBXBuildFile; fileRef = CDC991CBD65AFE3DAFD7BF34 /* AudioQueue.cxx */; };
+		66F5595BE7D4AC2348784F4D /* AudioSettings.cxx in Sources */ = {isa = PBXBuildFile; fileRef = EB671095CE7C27DE3D4D9EBA /* AudioSettings.cxx */; };
+		DB5616D40406843DE4B802C1 /* Base.cxx in Sources */ = {isa = PBXBuildFile; fileRef = FB3D67A286967E65E49EAC4B /* Base.cxx */; };
+		4FD72E10F85DF22E9580EF4E /* Bezel.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 3DAA09A09C7703B832803F33 /* Bezel.cxx */; };
+		9ACAC2758BD562D717F9E02C /* DevSettingsHandler.cxx in Sources */ = {isa = PBXBuildFile; fileRef = FA7B8DF39655D1D597D9CA6E /* DevSettingsHandler.cxx */; };
+		42A616B47DD0D22F7FEBFBD6 /* FpsMeter.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 2B04B567E5223C70059586C5 /* FpsMeter.cxx */; };
+		89933AD33A8067C0E4C3C676 /* JoyMap.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 7E6D43CDCBC2532A6DC3BDA5 /* JoyMap.cxx */; };
+		68AFF48CB08C5D72F275C4E3 /* KeyMap.cxx in Sources */ = {isa = PBXBuildFile; fileRef = A8FEDDE2B7E9EC2C1349268A /* KeyMap.cxx */; };
+		B4DD5D8997666EE536497BFD /* Logger.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 8FC6D4C9454BBE3565EC912E /* Logger.cxx */; };
+		186DD41D67F955394D8D83EC /* MouseControl.cxx in Sources */ = {isa = PBXBuildFile; fileRef = CA34432A0417C5BC86670236 /* MouseControl.cxx */; };
+		11A298ED41D6A39E4FB1EA07 /* PaletteHandler.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 1CE2BEEED2C481BE29AA5696 /* PaletteHandler.cxx */; };
+		9B09EEFD31F3985138A23532 /* PhosphorHandler.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 787199CBFCE32FE931FBA650 /* PhosphorHandler.cxx */; };
+		FA299241216CB98C337E8B24 /* PhysicalJoystick.cxx in Sources */ = {isa = PBXBuildFile; fileRef = C092D07184B99B8FB0C6DDB2 /* PhysicalJoystick.cxx */; };
+		4472CDCDFAD575CE8E4BCC5F /* PJoystickHandler.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 40F0629F93B80CEEEAA47271 /* PJoystickHandler.cxx */; };
+		FFB020037EC7D538E34878BC /* PKeyboardHandler.cxx in Sources */ = {isa = PBXBuildFile; fileRef = A8F288050E29BA31E93CDE03 /* PKeyboardHandler.cxx */; };
+		C698A3BCBCF41D67BF330263 /* RewindManager.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 6F5C1F23C4E67A79EA3FF82B /* RewindManager.cxx */; };
+		1281D1508A20C23537F4A32A /* StaggeredLogger.cxx in Sources */ = {isa = PBXBuildFile; fileRef = ED59D380BC6916E0714227A9 /* StaggeredLogger.cxx */; };
+		14EB22CBDD9B82E589ED8A04 /* StateManager.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 96384A8ED95C74DF68C35609 /* StateManager.cxx */; };
+		6A3A11375DF9A788110CDF00 /* TimerManager.cxx in Sources */ = {isa = PBXBuildFile; fileRef = ADFC5ADBA58AD85B9F854041 /* TimerManager.cxx */; };
+		6F72FACF23240535A1337664 /* VideoModeHandler.cxx in Sources */ = {isa = PBXBuildFile; fileRef = BE890CA65AFC669063D7DB22 /* VideoModeHandler.cxx */; };
+		527C5A5EE58D15BDAC498743 /* AtariNTSC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 35D4CEF8262B8F847D5981A3 /* AtariNTSC.cxx */; };
+		F625C9EB1967EF032422C553 /* NTSCFilter.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 428677B22FB768304E4974F3 /* NTSCFilter.cxx */; };
+		72FADDAC10DC387082684DF9 /* CompositeKeyValueRepository.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC15E3DEB7E685DF821009A /* CompositeKeyValueRepository.cxx */; };
+		F89BA3D494056F568FB3B129 /* CompositeKVRJsonAdapter.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 11C56803D5C8901614670890 /* CompositeKVRJsonAdapter.cxx */; };
+		390CCEB7030152D1EE613C1C /* KeyValueRepositoryConfigfile.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 3C59448AABB3954B732451D4 /* KeyValueRepositoryConfigfile.cxx */; };
+		64CEB674A7BAE43E8C6019F0 /* KeyValueRepositoryJsonFile.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 31055497913AD4734F27129A /* KeyValueRepositoryJsonFile.cxx */; };
+		51EC51038A026D20376B7A19 /* KeyValueRepositoryPropertyFile.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 1440E2F6174F18BB426F516F /* KeyValueRepositoryPropertyFile.cxx */; };
+		4536606806B4BDB6DCE74E02 /* AtariVox.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4BDF97A3DF1FCDDD5CBAE637 /* AtariVox.cxx */; };
+		E04AF884E773520077737D0F /* Bankswitch.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 118CE5699B8F60452C4A47CC /* Bankswitch.cxx */; };
+		E6316AF1E54D14F38B5BDAC3 /* Booster.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 22B4FC7A2B86DCBBB4ABF32C /* Booster.cxx */; };
+		EA2C87AB31BA02E411E0EF87 /* Cart.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 3515DE26BB24ABCF9EEB201E /* Cart.cxx */; };
+		71424A1F5A9832A089D0E994 /* CartCreator.cxx in Sources */ = {isa = PBXBuildFile; fileRef = ACDC417F034471800E4852F1 /* CartCreator.cxx */; };
+		70D0A2E467F50D34C0AAF13E /* CartDetector.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 0D13FF80DE6F0CB977A14DB0 /* CartDetector.cxx */; };
+		1B4DEC9D8B04834588676918 /* CartEnhanced.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 9DB65CD4D47BC9FC61018C8C /* CartEnhanced.cxx */; };
+		82225BDE43AF56E075B8B0DD /* Cart03E0.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 167BF1A1982598CD0345D83F /* Cart03E0.cxx */; };
+		9DCE527079CEAD5D79B8838F /* Cart0840.cxx in Sources */ = {isa = PBXBuildFile; fileRef = C06A31190BDC15D8DE24AE43 /* Cart0840.cxx */; };
+		F4DC452BE15085419CC6904F /* Cart0FA0.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 7094749472D547413B8EBD8C /* Cart0FA0.cxx */; };
+		DB3BB976D296826F9BAB9D11 /* Cart2K.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 65CE07088E42F6409A1DBE18 /* Cart2K.cxx */; };
+		8EC5295437F91D0CB6ED3C59 /* Cart3E.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 64F265F8E76356F5E8706575 /* Cart3E.cxx */; };
+		A3C1A3C430FA44203BF62038 /* Cart3EPlus.cxx in Sources */ = {isa = PBXBuildFile; fileRef = B52DDD7523034F0C4610501B /* Cart3EPlus.cxx */; };
+		92BAB8BB03AC813BB3267D10 /* Cart3EX.cxx in Sources */ = {isa = PBXBuildFile; fileRef = B18F0407AA920BE629A8EEA4 /* Cart3EX.cxx */; };
+		5F5A95F6657B66E48F89FEDC /* Cart3F.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 6EA795EABB343EF72FECE6A9 /* Cart3F.cxx */; };
+		9AD06C72D2BF3599AEF08C62 /* Cart4A50.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 20A10DACD324AF52264F7CD5 /* Cart4A50.cxx */; };
+		DC5926E344184BA751D91AF5 /* Cart4K.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 7594D38BBD011A65ECA9BF42 /* Cart4K.cxx */; };
+		1F2A8BB099E875AB224B7CCC /* Cart4KSC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 42925D764AF6B01A8B7C95FB /* Cart4KSC.cxx */; };
+		26A078566D758A2CE35F3B5E /* CartAR.cxx in Sources */ = {isa = PBXBuildFile; fileRef = E6C23B0C78993C8C13B00794 /* CartAR.cxx */; };
+		F87D6639C4C6C8D1E83BC1C2 /* CartARM.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 9EBA5F9B30B0EFAE0845305D /* CartARM.cxx */; };
+		62F3EAA29FEA5F472FD3E618 /* CartBF.cxx in Sources */ = {isa = PBXBuildFile; fileRef = C6FBF0311A850F312CE04049 /* CartBF.cxx */; };
+		4FED270921A5D5EF75395529 /* CartBFSC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = C5E68060C193F629E8484B42 /* CartBFSC.cxx */; };
+		DA5262A0B8BD7CBD70CD71A7 /* CartBUS.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 7A3A173CBA59291C1A605EBB /* CartBUS.cxx */; };
+		47BF42604CC149FD88DB4C87 /* CartCDF.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 350B649C5E13D935D3EE6047 /* CartCDF.cxx */; };
+		09F46385AF6A926FA508CAE8 /* CartCM.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 53CB1121BDFEF6D54DAD676C /* CartCM.cxx */; };
+		6BB036706D76FEE66A596118 /* CartCTY.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4499342CD95401D2FE274BAA /* CartCTY.cxx */; };
+		92498A26EC26D1F20A395CE4 /* CartCV.cxx in Sources */ = {isa = PBXBuildFile; fileRef = F076A26F4B8ECECC673238EA /* CartCV.cxx */; };
+		5F92447A713B6A9C22B6DF8E /* CartDF.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 2E9DE49669E4E82E3968D4F4 /* CartDF.cxx */; };
+		FAFFF6C416B1F77A1B8C41CE /* CartDFSC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = B02D375A75C50EC5B9481E0C /* CartDFSC.cxx */; };
+		1887C279701CDA6C2F6450D2 /* CartDPC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 262F4B2E0BFB92CE7208F543 /* CartDPC.cxx */; };
+		F92130854CD17BDC73EAA4AE /* CartDPCPlus.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 69CC117C2D2599078DE82955 /* CartDPCPlus.cxx */; };
+		6E4E1474535EDFCE12B65A3E /* CartE0.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 3AF672C9347AD6196B73CD8F /* CartE0.cxx */; };
+		4E2AFE1053A40D52B124EF52 /* CartE7.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 0FCD66F634824A90E3E0B4E6 /* CartE7.cxx */; };
+		32DBCA0707AAA550DD7F5555 /* CartEF.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 868F6C9C78B58FB7F69DC441 /* CartEF.cxx */; };
+		28BE32D9293CA14ACB13B342 /* CartEFSC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = E62B0C3DFC22B5609D7CF7AB /* CartEFSC.cxx */; };
+		9AC0BBD4A88745D3B6AB418B /* CartELF.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 950F8E5873C43BAF6547326D /* CartELF.cxx */; };
+		F6BE3E3C3168A26D5E8AB501 /* CartF0.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 7EBA605B7BC732DCF03C2658 /* CartF0.cxx */; };
+		57014D013B60F24A10D7F54A /* CartF4.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 3E52BDB38EC753B016CD09FC /* CartF4.cxx */; };
+		68390C1D36672F588E27901E /* CartF4SC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 276404B619A860854FB8F0D9 /* CartF4SC.cxx */; };
+		D1758F2EB438D0B7E9B26680 /* CartF6.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 153B47450840598DA34029BB /* CartF6.cxx */; };
+		B9E9DE98D94AD810894E9E24 /* CartF6SC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 907C9A0DD66D4168E267CE3E /* CartF6SC.cxx */; };
+		1DFA716E47AA1A8652979478 /* CartF8.cxx in Sources */ = {isa = PBXBuildFile; fileRef = A9CBFD581D0398E1CEFC0FD7 /* CartF8.cxx */; };
+		8932127B35CFE04C8E57A0FE /* CartF8SC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 6A7C1A605128AEA721CA9847 /* CartF8SC.cxx */; };
+		E0FF56677FF4B4FFAECF05C9 /* CartFA2.cxx in Sources */ = {isa = PBXBuildFile; fileRef = F796E0AFE9E0C750FB5253C7 /* CartFA2.cxx */; };
+		AC8BFB58BB2EDDA5523FBC63 /* CartFA.cxx in Sources */ = {isa = PBXBuildFile; fileRef = DA8E13520291B775BAA519E6 /* CartFA.cxx */; };
+		ECA6DA033F4F9F46DE5D84C1 /* CartFC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 9197837A79237C2C5EFDC2FA /* CartFC.cxx */; };
+		356500334C5046D7A5EA84BD /* CartFE.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 61638BA67EBD0D17BE5A7C36 /* CartFE.cxx */; };
+		3820BC34ABEA353D2CF0BF62 /* CartGL.cxx in Sources */ = {isa = PBXBuildFile; fileRef = D773D99BC00DB621F0ABB374 /* CartGL.cxx */; };
+		FFA36B71D8E1DEDF8CBF4234 /* CartJANE.cxx in Sources */ = {isa = PBXBuildFile; fileRef = DC324F459927CD11B3BAE147 /* CartJANE.cxx */; };
+		924FC03822F9DBEC17BA0D75 /* CartMDM.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4830829E799340C6A8C80D72 /* CartMDM.cxx */; };
+		2D1F1BD7AE7786D61C92C23D /* CartMVC.cxx in Sources */ = {isa = PBXBuildFile; fileRef = ED8884DFDF95F724B72F64B2 /* CartMVC.cxx */; };
+		610A25CD2E3891A247A11BC6 /* CartSB.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 6A72F0B1004459A8564DB103 /* CartSB.cxx */; };
+		51CD1853ACDF7A32F4C1FFFD /* CartTVBoy.cxx in Sources */ = {isa = PBXBuildFile; fileRef = BC118F767E73897613AD1D6C /* CartTVBoy.cxx */; };
+		46B77BE8E33665C6770005D3 /* CartUA.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 276176EC4771DE610E3F7562 /* CartUA.cxx */; };
+		3EB71546F3FCBDD1F8D4B75C /* CartWD.cxx in Sources */ = {isa = PBXBuildFile; fileRef = EA784648F5A015E31D5143E5 /* CartWD.cxx */; };
+		3C7140A2C0A0D6561C29644D /* CartWF8.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 5023DEF69D7359D138AD44B9 /* CartWF8.cxx */; };
+		F02DE84B0B92E5D90512FD80 /* CartX07.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 7617914362AF14C6D866FFE1 /* CartX07.cxx */; };
+		ADCA885C91FEC314CC0CD3CF /* CompuMate.cxx in Sources */ = {isa = PBXBuildFile; fileRef = CAE81C7DA538485824C44546 /* CompuMate.cxx */; };
+		8E5E38FC223FEE42836A9249 /* Console.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 2EA2183F971B51AB6F0DAD7B /* Console.cxx */; };
+		7EEE6F2311562673F9BE11D8 /* Control.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 21625552C94A93242F4F02CC /* Control.cxx */; };
+		44D36A38B6A13CBB4B5D173B /* ControllerDetector.cxx in Sources */ = {isa = PBXBuildFile; fileRef = F84F7017A42DFF2561E6E51F /* ControllerDetector.cxx */; };
+		551CC64EDCF05C72A0CAFF39 /* CortexM0.cxx in Sources */ = {isa = PBXBuildFile; fileRef = FFBC233B223B7B8BC2C51534 /* CortexM0.cxx */; };
+		D5F6856AE76B42F2C3044645 /* DispatchResult.cxx in Sources */ = {isa = PBXBuildFile; fileRef = B36D3BF7DFDF50C1923CA6DD /* DispatchResult.cxx */; };
+		865D14F0F84B95C7F6295856 /* Driving.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 3B51618278493EBD5AF2F1FA /* Driving.cxx */; };
+		6858C0798DDB9B2F2E36E875 /* EmulationTiming.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 8067A8AE8A92A66D5B36B02F /* EmulationTiming.cxx */; };
+		FD7789AFBC14E5A2DE1B5C3C /* EmulationWorker.cxx in Sources */ = {isa = PBXBuildFile; fileRef = B5CB15DF73F4CFACE50AC72B /* EmulationWorker.cxx */; };
+		2EAE56EE0DA95013D7DE8C10 /* EventHandler.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4B93327E0178E3B6753ED947 /* EventHandler.cxx */; };
+		304A828C6A75F9ED79072103 /* FBSurface.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 16B51981DB3ED164ADC5953E /* FBSurface.cxx */; };
+		0A67F3F6FD68A87924A56429 /* FrameBuffer.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 1070460257E9300527FEE7DA /* FrameBuffer.cxx */; };
+		D66CD85D378A3949EF26C013 /* FSNode.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 3C76BD08B5BD3BE949C1D2AA /* FSNode.cxx */; };
+		F2A7F37789569AF2BFD670AA /* Genesis.cxx in Sources */ = {isa = PBXBuildFile; fileRef = DD5AE76398D7239879792830 /* Genesis.cxx */; };
+		66E92A5D801ABEFB1C94EBAB /* GlobalKeyHandler.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 9FD7025AEE0798ED71C8D060 /* GlobalKeyHandler.cxx */; };
+		6E1E7E62460568761F7B3719 /* Joy2BPlus.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 1143AD800D04559DFA321017 /* Joy2BPlus.cxx */; };
+		BAE156A629C2DB20207868C1 /* Joystick.cxx in Sources */ = {isa = PBXBuildFile; fileRef = DDC99DFEE10B00BE717B328B /* Joystick.cxx */; };
+		E52BFB4FB45A67B2281316EF /* Keyboard.cxx in Sources */ = {isa = PBXBuildFile; fileRef = D92294283BA0A43C8B6D43AE /* Keyboard.cxx */; };
+		31A3D739F5C250E2B5B4340A /* KidVid.cxx in Sources */ = {isa = PBXBuildFile; fileRef = D4DE8A07ED1F568ED95093F5 /* KidVid.cxx */; };
+		002C78BF9826D7DFB7487D2D /* Lightgun.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 8D29ACAC3A5AAB8A76E3B95B /* Lightgun.cxx */; };
+		FB01B5012D670243F70FFB9A /* M6502.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 23F4AC87AE035E88EA9D326F /* M6502.cxx */; };
+		8D529E38015FC418C43273F2 /* M6532.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 5ED446253B527389C602EB1B /* M6532.cxx */; };
+		64322B42B7FA75F11ADF2388 /* MD5.cxx in Sources */ = {isa = PBXBuildFile; fileRef = D0CC046C015610081C14E380 /* MD5.cxx */; };
+		EDE98CE61BBB1ADE0B63071E /* MindLink.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 466512658ECCF0476D60B2BD /* MindLink.cxx */; };
+		9061ED3D197E23115DA3EFFE /* MT24LC256.cxx in Sources */ = {isa = PBXBuildFile; fileRef = F3FA3C1BB2600C1BEE671C44 /* MT24LC256.cxx */; };
+		7105D893F075928F13EC0256 /* OSystem.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 31330782539E403895C57BF9 /* OSystem.cxx */; };
+		8BAA673558D2036C8F5C98C9 /* Paddles.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 3FEFC4C35269534B571E0C4A /* Paddles.cxx */; };
+		5B987B1BC049C2C8C54DA6B0 /* PlusROM.cxx in Sources */ = {isa = PBXBuildFile; fileRef = BA1A0E869B7992BE08E77A5E /* PlusROM.cxx */; };
+		5FCFC9DB4794EB7BFE67D286 /* PointingDevice.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 1AF03BA5E3E85F4AEE8C35ED /* PointingDevice.cxx */; };
+		4AA7A0C6994C0B96016443AB /* Props.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 106A2104A9FB5AF843E62732 /* Props.cxx */; };
+		0FF2C1C9F655E86659D4C0C7 /* PropsSet.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 8F0D83170DC633A618376BBB /* PropsSet.cxx */; };
+		889B1CD41C37DF54E2CBE39D /* QuadTari.cxx in Sources */ = {isa = PBXBuildFile; fileRef = C050CD4E83B3CBE28D58EB6E /* QuadTari.cxx */; };
+		CC0E9702824E65023B672FDE /* SaveKey.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 0289DF9D9162DA373D433B81 /* SaveKey.cxx */; };
+		CFBAA63FA90953DD379CF33D /* Serializer.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 00304856821647079873FB91 /* Serializer.cxx */; };
+		D28B29F565F6DB7D530050AB /* Settings.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 570AC50B73A136D13D8A7B33 /* Settings.cxx */; };
+		C48021BAAA243EA1580510E0 /* Switches.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 9D53BF6017A10AEFC7E1ADAF /* Switches.cxx */; };
+		C1626025F0A4D5234651072B /* System.cxx in Sources */ = {isa = PBXBuildFile; fileRef = AD46FCF10B0A62048F834C36 /* System.cxx */; };
+		7A1906BCD9486FC135BD0C3F /* Thumbulator.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 666E3741969370414235406D /* Thumbulator.cxx */; };
+		F4415541DB928931BCB35713 /* BusTransactionQueue.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 06FD8D638DF83CA52295268F /* BusTransactionQueue.cxx */; };
+		AFA6A7B71535C28D337F7BBC /* ElfEnvironment.cxx in Sources */ = {isa = PBXBuildFile; fileRef = AF568101E11A4E12F37A6B9C /* ElfEnvironment.cxx */; };
+		6605D593B01557CF20D35666 /* ElfLinker.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4320C87C6CC6060A6112788E /* ElfLinker.cxx */; };
+		25C89605D6D60D8C970C0DCE /* ElfParser.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 254780B455F5325BC6E3B9FC /* ElfParser.cxx */; };
+		46A76B7009805C5166A42E5B /* ElfUtil.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 1FAA6E3B7B8E1314B4106870 /* ElfUtil.cxx */; };
+		E07C582EDE5CBA6D4A06E223 /* VcsLib.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 6417FA0018BAD179217A4906 /* VcsLib.cxx */; };
+		727B74FFFE7A1C032AA4DCF6 /* AudioChannel.cxx in Sources */ = {isa = PBXBuildFile; fileRef = AA6B4BB10D4CF244A59EA767 /* AudioChannel.cxx */; };
+		5BB3C31511DC9F70247956F4 /* Audio.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 9FB10317F38BF425A109ECB6 /* Audio.cxx */; };
+		5BA07A4AC08E1E6DC32227D0 /* Background.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 8303735E10EA953D6E17A0F6 /* Background.cxx */; };
+		C829D6A7D18AD2F5ADDB85D4 /* Ball.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 5C893ABE16DF6717AE18E742 /* Ball.cxx */; };
+		8C3E31FBF7A3656FD7B3848D /* DrawCounterDecodes.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 19A14DC0EA490C9D16CE29E2 /* DrawCounterDecodes.cxx */; };
+		84C92C68C9CF6B5E428295C5 /* AbstractFrameManager.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 699FE1FE466A46650A6319E7 /* AbstractFrameManager.cxx */; };
+		0E4DE75F0ECE614D60E44370 /* FrameLayoutDetector.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 51DD22B03F1B467B2D9059C7 /* FrameLayoutDetector.cxx */; };
+		9A3997A0DD5436D11E734BE3 /* FrameManager.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 1A9BCC6C985B1DA44C7FA7FC /* FrameManager.cxx */; };
+		246FB71C469670F81248FD68 /* JitterEmulation.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 701463256EECE777E0B1A5E4 /* JitterEmulation.cxx */; };
+		6181AA30B6F9033D21BDF43A /* LatchedInput.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 8B9A25848BB37579505F8A57 /* LatchedInput.cxx */; };
+		E864992E09FCC89F8CFEE16E /* Missile.cxx in Sources */ = {isa = PBXBuildFile; fileRef = CAF225B0F7E7AA6DE2DAA108 /* Missile.cxx */; };
+		182F810C0B3BB8D5DC4A3235 /* AnalogReadout.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 83221190BAABA5B3E359A876 /* AnalogReadout.cxx */; };
+		38FE1CAC3B70B14E1997BBEB /* Player.cxx in Sources */ = {isa = PBXBuildFile; fileRef = C662219120B7F1CD5C83CBEF /* Player.cxx */; };
+		DEE500305B394F80096ACF05 /* Playfield.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 76D219AA9C1AA1C18F2B9193 /* Playfield.cxx */; };
+		C8C723E06C34C7BD58EFA90E /* TIASurface.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 18D00EC7E10DE6142BB70B3D /* TIASurface.cxx */; };
+		14D17822220BA0AF54464152 /* TIA.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 3BA1374622EE2CBE6FFA6A21 /* TIA.cxx */; };
+		80514FC6E373BBEC2670E566 /* FSNodePOSIX.cxx in Sources */ = {isa = PBXBuildFile; fileRef = C2722F7615C4512DB89DE33B /* FSNodePOSIX.cxx */; };
+		0618F8C00598A9DC21F99D15 /* StellaGameCore.mm in Sources */ = {isa = PBXBuildFile; fileRef = F6B56F082B5790A773A4FB99 /* StellaGameCore.mm */; };
+		8239C32CE6C78F9F93A67A1B /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 2587AA8985F0B9D080FB03F3 /* InfoPlist.strings */; };
+		1D446001D0228FEBD8E1712B /* ControlsPreference.xib in Resources */ = {isa = PBXBuildFile; fileRef = E954EFC60E76E6B409DDF629 /* ControlsPreference.xib */; };
+		2D3D01BFBCEB75CB6F5A3B15 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A0F2468961CB8EEAC8A1050E /* Cocoa.framework */; };
+		942DB81B0FC2CF6E72EEFA8A /* OpenEmuBase.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9FFA51C5D88E5E4FC53C62C2 /* OpenEmuBase.framework */; };
+		9F7237C846991983BACE5DA4 /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8B14164416D3A549E955B447 /* OpenGL.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		CDC991CBD65AFE3DAFD7BF34 /* AudioQueue.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = AudioQueue.cxx; path = Core/src/common/AudioQueue.cxx; sourceTree = SOURCE_ROOT; };
+		EB671095CE7C27DE3D4D9EBA /* AudioSettings.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = AudioSettings.cxx; path = Core/src/common/AudioSettings.cxx; sourceTree = SOURCE_ROOT; };
+		FB3D67A286967E65E49EAC4B /* Base.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Base.cxx; path = Core/src/common/Base.cxx; sourceTree = SOURCE_ROOT; };
+		3DAA09A09C7703B832803F33 /* Bezel.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Bezel.cxx; path = Core/src/common/Bezel.cxx; sourceTree = SOURCE_ROOT; };
+		FA7B8DF39655D1D597D9CA6E /* DevSettingsHandler.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = DevSettingsHandler.cxx; path = Core/src/common/DevSettingsHandler.cxx; sourceTree = SOURCE_ROOT; };
+		2B04B567E5223C70059586C5 /* FpsMeter.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = FpsMeter.cxx; path = Core/src/common/FpsMeter.cxx; sourceTree = SOURCE_ROOT; };
+		7E6D43CDCBC2532A6DC3BDA5 /* JoyMap.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = JoyMap.cxx; path = Core/src/common/JoyMap.cxx; sourceTree = SOURCE_ROOT; };
+		A8FEDDE2B7E9EC2C1349268A /* KeyMap.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = KeyMap.cxx; path = Core/src/common/KeyMap.cxx; sourceTree = SOURCE_ROOT; };
+		8FC6D4C9454BBE3565EC912E /* Logger.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Logger.cxx; path = Core/src/common/Logger.cxx; sourceTree = SOURCE_ROOT; };
+		CA34432A0417C5BC86670236 /* MouseControl.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = MouseControl.cxx; path = Core/src/common/MouseControl.cxx; sourceTree = SOURCE_ROOT; };
+		1CE2BEEED2C481BE29AA5696 /* PaletteHandler.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PaletteHandler.cxx; path = Core/src/common/PaletteHandler.cxx; sourceTree = SOURCE_ROOT; };
+		787199CBFCE32FE931FBA650 /* PhosphorHandler.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PhosphorHandler.cxx; path = Core/src/common/PhosphorHandler.cxx; sourceTree = SOURCE_ROOT; };
+		C092D07184B99B8FB0C6DDB2 /* PhysicalJoystick.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PhysicalJoystick.cxx; path = Core/src/common/PhysicalJoystick.cxx; sourceTree = SOURCE_ROOT; };
+		40F0629F93B80CEEEAA47271 /* PJoystickHandler.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PJoystickHandler.cxx; path = Core/src/common/PJoystickHandler.cxx; sourceTree = SOURCE_ROOT; };
+		A8F288050E29BA31E93CDE03 /* PKeyboardHandler.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PKeyboardHandler.cxx; path = Core/src/common/PKeyboardHandler.cxx; sourceTree = SOURCE_ROOT; };
+		6F5C1F23C4E67A79EA3FF82B /* RewindManager.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = RewindManager.cxx; path = Core/src/common/RewindManager.cxx; sourceTree = SOURCE_ROOT; };
+		ED59D380BC6916E0714227A9 /* StaggeredLogger.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = StaggeredLogger.cxx; path = Core/src/common/StaggeredLogger.cxx; sourceTree = SOURCE_ROOT; };
+		96384A8ED95C74DF68C35609 /* StateManager.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = StateManager.cxx; path = Core/src/common/StateManager.cxx; sourceTree = SOURCE_ROOT; };
+		ADFC5ADBA58AD85B9F854041 /* TimerManager.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = TimerManager.cxx; path = Core/src/common/TimerManager.cxx; sourceTree = SOURCE_ROOT; };
+		BE890CA65AFC669063D7DB22 /* VideoModeHandler.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = VideoModeHandler.cxx; path = Core/src/common/VideoModeHandler.cxx; sourceTree = SOURCE_ROOT; };
+		35D4CEF8262B8F847D5981A3 /* AtariNTSC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = AtariNTSC.cxx; path = Core/src/common/tv_filters/AtariNTSC.cxx; sourceTree = SOURCE_ROOT; };
+		428677B22FB768304E4974F3 /* NTSCFilter.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = NTSCFilter.cxx; path = Core/src/common/tv_filters/NTSCFilter.cxx; sourceTree = SOURCE_ROOT; };
+		4DC15E3DEB7E685DF821009A /* CompositeKeyValueRepository.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CompositeKeyValueRepository.cxx; path = Core/src/common/repository/CompositeKeyValueRepository.cxx; sourceTree = SOURCE_ROOT; };
+		11C56803D5C8901614670890 /* CompositeKVRJsonAdapter.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CompositeKVRJsonAdapter.cxx; path = Core/src/common/repository/CompositeKVRJsonAdapter.cxx; sourceTree = SOURCE_ROOT; };
+		3C59448AABB3954B732451D4 /* KeyValueRepositoryConfigfile.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = KeyValueRepositoryConfigfile.cxx; path = Core/src/common/repository/KeyValueRepositoryConfigfile.cxx; sourceTree = SOURCE_ROOT; };
+		31055497913AD4734F27129A /* KeyValueRepositoryJsonFile.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = KeyValueRepositoryJsonFile.cxx; path = Core/src/common/repository/KeyValueRepositoryJsonFile.cxx; sourceTree = SOURCE_ROOT; };
+		1440E2F6174F18BB426F516F /* KeyValueRepositoryPropertyFile.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = KeyValueRepositoryPropertyFile.cxx; path = Core/src/common/repository/KeyValueRepositoryPropertyFile.cxx; sourceTree = SOURCE_ROOT; };
+		4BDF97A3DF1FCDDD5CBAE637 /* AtariVox.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = AtariVox.cxx; path = Core/src/emucore/AtariVox.cxx; sourceTree = SOURCE_ROOT; };
+		118CE5699B8F60452C4A47CC /* Bankswitch.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Bankswitch.cxx; path = Core/src/emucore/Bankswitch.cxx; sourceTree = SOURCE_ROOT; };
+		22B4FC7A2B86DCBBB4ABF32C /* Booster.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Booster.cxx; path = Core/src/emucore/Booster.cxx; sourceTree = SOURCE_ROOT; };
+		3515DE26BB24ABCF9EEB201E /* Cart.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart.cxx; path = Core/src/emucore/Cart.cxx; sourceTree = SOURCE_ROOT; };
+		ACDC417F034471800E4852F1 /* CartCreator.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartCreator.cxx; path = Core/src/emucore/CartCreator.cxx; sourceTree = SOURCE_ROOT; };
+		0D13FF80DE6F0CB977A14DB0 /* CartDetector.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartDetector.cxx; path = Core/src/emucore/CartDetector.cxx; sourceTree = SOURCE_ROOT; };
+		9DB65CD4D47BC9FC61018C8C /* CartEnhanced.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartEnhanced.cxx; path = Core/src/emucore/CartEnhanced.cxx; sourceTree = SOURCE_ROOT; };
+		167BF1A1982598CD0345D83F /* Cart03E0.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart03E0.cxx; path = Core/src/emucore/Cart03E0.cxx; sourceTree = SOURCE_ROOT; };
+		C06A31190BDC15D8DE24AE43 /* Cart0840.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart0840.cxx; path = Core/src/emucore/Cart0840.cxx; sourceTree = SOURCE_ROOT; };
+		7094749472D547413B8EBD8C /* Cart0FA0.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart0FA0.cxx; path = Core/src/emucore/Cart0FA0.cxx; sourceTree = SOURCE_ROOT; };
+		65CE07088E42F6409A1DBE18 /* Cart2K.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart2K.cxx; path = Core/src/emucore/Cart2K.cxx; sourceTree = SOURCE_ROOT; };
+		64F265F8E76356F5E8706575 /* Cart3E.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart3E.cxx; path = Core/src/emucore/Cart3E.cxx; sourceTree = SOURCE_ROOT; };
+		B52DDD7523034F0C4610501B /* Cart3EPlus.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart3EPlus.cxx; path = Core/src/emucore/Cart3EPlus.cxx; sourceTree = SOURCE_ROOT; };
+		B18F0407AA920BE629A8EEA4 /* Cart3EX.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart3EX.cxx; path = Core/src/emucore/Cart3EX.cxx; sourceTree = SOURCE_ROOT; };
+		6EA795EABB343EF72FECE6A9 /* Cart3F.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart3F.cxx; path = Core/src/emucore/Cart3F.cxx; sourceTree = SOURCE_ROOT; };
+		20A10DACD324AF52264F7CD5 /* Cart4A50.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart4A50.cxx; path = Core/src/emucore/Cart4A50.cxx; sourceTree = SOURCE_ROOT; };
+		7594D38BBD011A65ECA9BF42 /* Cart4K.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart4K.cxx; path = Core/src/emucore/Cart4K.cxx; sourceTree = SOURCE_ROOT; };
+		42925D764AF6B01A8B7C95FB /* Cart4KSC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Cart4KSC.cxx; path = Core/src/emucore/Cart4KSC.cxx; sourceTree = SOURCE_ROOT; };
+		E6C23B0C78993C8C13B00794 /* CartAR.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartAR.cxx; path = Core/src/emucore/CartAR.cxx; sourceTree = SOURCE_ROOT; };
+		9EBA5F9B30B0EFAE0845305D /* CartARM.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartARM.cxx; path = Core/src/emucore/CartARM.cxx; sourceTree = SOURCE_ROOT; };
+		C6FBF0311A850F312CE04049 /* CartBF.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartBF.cxx; path = Core/src/emucore/CartBF.cxx; sourceTree = SOURCE_ROOT; };
+		C5E68060C193F629E8484B42 /* CartBFSC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartBFSC.cxx; path = Core/src/emucore/CartBFSC.cxx; sourceTree = SOURCE_ROOT; };
+		7A3A173CBA59291C1A605EBB /* CartBUS.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartBUS.cxx; path = Core/src/emucore/CartBUS.cxx; sourceTree = SOURCE_ROOT; };
+		350B649C5E13D935D3EE6047 /* CartCDF.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartCDF.cxx; path = Core/src/emucore/CartCDF.cxx; sourceTree = SOURCE_ROOT; };
+		53CB1121BDFEF6D54DAD676C /* CartCM.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartCM.cxx; path = Core/src/emucore/CartCM.cxx; sourceTree = SOURCE_ROOT; };
+		4499342CD95401D2FE274BAA /* CartCTY.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartCTY.cxx; path = Core/src/emucore/CartCTY.cxx; sourceTree = SOURCE_ROOT; };
+		F076A26F4B8ECECC673238EA /* CartCV.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartCV.cxx; path = Core/src/emucore/CartCV.cxx; sourceTree = SOURCE_ROOT; };
+		2E9DE49669E4E82E3968D4F4 /* CartDF.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartDF.cxx; path = Core/src/emucore/CartDF.cxx; sourceTree = SOURCE_ROOT; };
+		B02D375A75C50EC5B9481E0C /* CartDFSC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartDFSC.cxx; path = Core/src/emucore/CartDFSC.cxx; sourceTree = SOURCE_ROOT; };
+		262F4B2E0BFB92CE7208F543 /* CartDPC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartDPC.cxx; path = Core/src/emucore/CartDPC.cxx; sourceTree = SOURCE_ROOT; };
+		69CC117C2D2599078DE82955 /* CartDPCPlus.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartDPCPlus.cxx; path = Core/src/emucore/CartDPCPlus.cxx; sourceTree = SOURCE_ROOT; };
+		3AF672C9347AD6196B73CD8F /* CartE0.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartE0.cxx; path = Core/src/emucore/CartE0.cxx; sourceTree = SOURCE_ROOT; };
+		0FCD66F634824A90E3E0B4E6 /* CartE7.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartE7.cxx; path = Core/src/emucore/CartE7.cxx; sourceTree = SOURCE_ROOT; };
+		868F6C9C78B58FB7F69DC441 /* CartEF.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartEF.cxx; path = Core/src/emucore/CartEF.cxx; sourceTree = SOURCE_ROOT; };
+		E62B0C3DFC22B5609D7CF7AB /* CartEFSC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartEFSC.cxx; path = Core/src/emucore/CartEFSC.cxx; sourceTree = SOURCE_ROOT; };
+		950F8E5873C43BAF6547326D /* CartELF.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartELF.cxx; path = Core/src/emucore/CartELF.cxx; sourceTree = SOURCE_ROOT; };
+		7EBA605B7BC732DCF03C2658 /* CartF0.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartF0.cxx; path = Core/src/emucore/CartF0.cxx; sourceTree = SOURCE_ROOT; };
+		3E52BDB38EC753B016CD09FC /* CartF4.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartF4.cxx; path = Core/src/emucore/CartF4.cxx; sourceTree = SOURCE_ROOT; };
+		276404B619A860854FB8F0D9 /* CartF4SC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartF4SC.cxx; path = Core/src/emucore/CartF4SC.cxx; sourceTree = SOURCE_ROOT; };
+		153B47450840598DA34029BB /* CartF6.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartF6.cxx; path = Core/src/emucore/CartF6.cxx; sourceTree = SOURCE_ROOT; };
+		907C9A0DD66D4168E267CE3E /* CartF6SC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartF6SC.cxx; path = Core/src/emucore/CartF6SC.cxx; sourceTree = SOURCE_ROOT; };
+		A9CBFD581D0398E1CEFC0FD7 /* CartF8.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartF8.cxx; path = Core/src/emucore/CartF8.cxx; sourceTree = SOURCE_ROOT; };
+		6A7C1A605128AEA721CA9847 /* CartF8SC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartF8SC.cxx; path = Core/src/emucore/CartF8SC.cxx; sourceTree = SOURCE_ROOT; };
+		F796E0AFE9E0C750FB5253C7 /* CartFA2.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartFA2.cxx; path = Core/src/emucore/CartFA2.cxx; sourceTree = SOURCE_ROOT; };
+		DA8E13520291B775BAA519E6 /* CartFA.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartFA.cxx; path = Core/src/emucore/CartFA.cxx; sourceTree = SOURCE_ROOT; };
+		9197837A79237C2C5EFDC2FA /* CartFC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartFC.cxx; path = Core/src/emucore/CartFC.cxx; sourceTree = SOURCE_ROOT; };
+		61638BA67EBD0D17BE5A7C36 /* CartFE.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartFE.cxx; path = Core/src/emucore/CartFE.cxx; sourceTree = SOURCE_ROOT; };
+		D773D99BC00DB621F0ABB374 /* CartGL.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartGL.cxx; path = Core/src/emucore/CartGL.cxx; sourceTree = SOURCE_ROOT; };
+		DC324F459927CD11B3BAE147 /* CartJANE.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartJANE.cxx; path = Core/src/emucore/CartJANE.cxx; sourceTree = SOURCE_ROOT; };
+		4830829E799340C6A8C80D72 /* CartMDM.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartMDM.cxx; path = Core/src/emucore/CartMDM.cxx; sourceTree = SOURCE_ROOT; };
+		ED8884DFDF95F724B72F64B2 /* CartMVC.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartMVC.cxx; path = Core/src/emucore/CartMVC.cxx; sourceTree = SOURCE_ROOT; };
+		6A72F0B1004459A8564DB103 /* CartSB.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartSB.cxx; path = Core/src/emucore/CartSB.cxx; sourceTree = SOURCE_ROOT; };
+		BC118F767E73897613AD1D6C /* CartTVBoy.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartTVBoy.cxx; path = Core/src/emucore/CartTVBoy.cxx; sourceTree = SOURCE_ROOT; };
+		276176EC4771DE610E3F7562 /* CartUA.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartUA.cxx; path = Core/src/emucore/CartUA.cxx; sourceTree = SOURCE_ROOT; };
+		EA784648F5A015E31D5143E5 /* CartWD.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartWD.cxx; path = Core/src/emucore/CartWD.cxx; sourceTree = SOURCE_ROOT; };
+		5023DEF69D7359D138AD44B9 /* CartWF8.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartWF8.cxx; path = Core/src/emucore/CartWF8.cxx; sourceTree = SOURCE_ROOT; };
+		7617914362AF14C6D866FFE1 /* CartX07.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CartX07.cxx; path = Core/src/emucore/CartX07.cxx; sourceTree = SOURCE_ROOT; };
+		CAE81C7DA538485824C44546 /* CompuMate.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CompuMate.cxx; path = Core/src/emucore/CompuMate.cxx; sourceTree = SOURCE_ROOT; };
+		2EA2183F971B51AB6F0DAD7B /* Console.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Console.cxx; path = Core/src/emucore/Console.cxx; sourceTree = SOURCE_ROOT; };
+		21625552C94A93242F4F02CC /* Control.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Control.cxx; path = Core/src/emucore/Control.cxx; sourceTree = SOURCE_ROOT; };
+		F84F7017A42DFF2561E6E51F /* ControllerDetector.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = ControllerDetector.cxx; path = Core/src/emucore/ControllerDetector.cxx; sourceTree = SOURCE_ROOT; };
+		FFBC233B223B7B8BC2C51534 /* CortexM0.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CortexM0.cxx; path = Core/src/emucore/CortexM0.cxx; sourceTree = SOURCE_ROOT; };
+		B36D3BF7DFDF50C1923CA6DD /* DispatchResult.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = DispatchResult.cxx; path = Core/src/emucore/DispatchResult.cxx; sourceTree = SOURCE_ROOT; };
+		3B51618278493EBD5AF2F1FA /* Driving.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Driving.cxx; path = Core/src/emucore/Driving.cxx; sourceTree = SOURCE_ROOT; };
+		8067A8AE8A92A66D5B36B02F /* EmulationTiming.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = EmulationTiming.cxx; path = Core/src/emucore/EmulationTiming.cxx; sourceTree = SOURCE_ROOT; };
+		B5CB15DF73F4CFACE50AC72B /* EmulationWorker.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = EmulationWorker.cxx; path = Core/src/emucore/EmulationWorker.cxx; sourceTree = SOURCE_ROOT; };
+		4B93327E0178E3B6753ED947 /* EventHandler.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = EventHandler.cxx; path = Core/src/emucore/EventHandler.cxx; sourceTree = SOURCE_ROOT; };
+		16B51981DB3ED164ADC5953E /* FBSurface.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = FBSurface.cxx; path = Core/src/emucore/FBSurface.cxx; sourceTree = SOURCE_ROOT; };
+		1070460257E9300527FEE7DA /* FrameBuffer.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = FrameBuffer.cxx; path = Core/src/emucore/FrameBuffer.cxx; sourceTree = SOURCE_ROOT; };
+		3C76BD08B5BD3BE949C1D2AA /* FSNode.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = FSNode.cxx; path = Core/src/emucore/FSNode.cxx; sourceTree = SOURCE_ROOT; };
+		DD5AE76398D7239879792830 /* Genesis.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Genesis.cxx; path = Core/src/emucore/Genesis.cxx; sourceTree = SOURCE_ROOT; };
+		9FD7025AEE0798ED71C8D060 /* GlobalKeyHandler.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = GlobalKeyHandler.cxx; path = Core/src/emucore/GlobalKeyHandler.cxx; sourceTree = SOURCE_ROOT; };
+		1143AD800D04559DFA321017 /* Joy2BPlus.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Joy2BPlus.cxx; path = Core/src/emucore/Joy2BPlus.cxx; sourceTree = SOURCE_ROOT; };
+		DDC99DFEE10B00BE717B328B /* Joystick.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Joystick.cxx; path = Core/src/emucore/Joystick.cxx; sourceTree = SOURCE_ROOT; };
+		D92294283BA0A43C8B6D43AE /* Keyboard.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Keyboard.cxx; path = Core/src/emucore/Keyboard.cxx; sourceTree = SOURCE_ROOT; };
+		D4DE8A07ED1F568ED95093F5 /* KidVid.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = KidVid.cxx; path = Core/src/emucore/KidVid.cxx; sourceTree = SOURCE_ROOT; };
+		8D29ACAC3A5AAB8A76E3B95B /* Lightgun.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Lightgun.cxx; path = Core/src/emucore/Lightgun.cxx; sourceTree = SOURCE_ROOT; };
+		23F4AC87AE035E88EA9D326F /* M6502.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = M6502.cxx; path = Core/src/emucore/M6502.cxx; sourceTree = SOURCE_ROOT; };
+		5ED446253B527389C602EB1B /* M6532.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = M6532.cxx; path = Core/src/emucore/M6532.cxx; sourceTree = SOURCE_ROOT; };
+		D0CC046C015610081C14E380 /* MD5.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = MD5.cxx; path = Core/src/emucore/MD5.cxx; sourceTree = SOURCE_ROOT; };
+		466512658ECCF0476D60B2BD /* MindLink.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = MindLink.cxx; path = Core/src/emucore/MindLink.cxx; sourceTree = SOURCE_ROOT; };
+		F3FA3C1BB2600C1BEE671C44 /* MT24LC256.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = MT24LC256.cxx; path = Core/src/emucore/MT24LC256.cxx; sourceTree = SOURCE_ROOT; };
+		31330782539E403895C57BF9 /* OSystem.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = OSystem.cxx; path = Core/src/emucore/OSystem.cxx; sourceTree = SOURCE_ROOT; };
+		3FEFC4C35269534B571E0C4A /* Paddles.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Paddles.cxx; path = Core/src/emucore/Paddles.cxx; sourceTree = SOURCE_ROOT; };
+		BA1A0E869B7992BE08E77A5E /* PlusROM.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PlusROM.cxx; path = Core/src/emucore/PlusROM.cxx; sourceTree = SOURCE_ROOT; };
+		1AF03BA5E3E85F4AEE8C35ED /* PointingDevice.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PointingDevice.cxx; path = Core/src/emucore/PointingDevice.cxx; sourceTree = SOURCE_ROOT; };
+		106A2104A9FB5AF843E62732 /* Props.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Props.cxx; path = Core/src/emucore/Props.cxx; sourceTree = SOURCE_ROOT; };
+		8F0D83170DC633A618376BBB /* PropsSet.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PropsSet.cxx; path = Core/src/emucore/PropsSet.cxx; sourceTree = SOURCE_ROOT; };
+		C050CD4E83B3CBE28D58EB6E /* QuadTari.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = QuadTari.cxx; path = Core/src/emucore/QuadTari.cxx; sourceTree = SOURCE_ROOT; };
+		0289DF9D9162DA373D433B81 /* SaveKey.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = SaveKey.cxx; path = Core/src/emucore/SaveKey.cxx; sourceTree = SOURCE_ROOT; };
+		00304856821647079873FB91 /* Serializer.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Serializer.cxx; path = Core/src/emucore/Serializer.cxx; sourceTree = SOURCE_ROOT; };
+		570AC50B73A136D13D8A7B33 /* Settings.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Settings.cxx; path = Core/src/emucore/Settings.cxx; sourceTree = SOURCE_ROOT; };
+		9D53BF6017A10AEFC7E1ADAF /* Switches.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Switches.cxx; path = Core/src/emucore/Switches.cxx; sourceTree = SOURCE_ROOT; };
+		AD46FCF10B0A62048F834C36 /* System.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = System.cxx; path = Core/src/emucore/System.cxx; sourceTree = SOURCE_ROOT; };
+		666E3741969370414235406D /* Thumbulator.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Thumbulator.cxx; path = Core/src/emucore/Thumbulator.cxx; sourceTree = SOURCE_ROOT; };
+		06FD8D638DF83CA52295268F /* BusTransactionQueue.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = BusTransactionQueue.cxx; path = Core/src/emucore/elf/BusTransactionQueue.cxx; sourceTree = SOURCE_ROOT; };
+		AF568101E11A4E12F37A6B9C /* ElfEnvironment.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = ElfEnvironment.cxx; path = Core/src/emucore/elf/ElfEnvironment.cxx; sourceTree = SOURCE_ROOT; };
+		4320C87C6CC6060A6112788E /* ElfLinker.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = ElfLinker.cxx; path = Core/src/emucore/elf/ElfLinker.cxx; sourceTree = SOURCE_ROOT; };
+		254780B455F5325BC6E3B9FC /* ElfParser.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = ElfParser.cxx; path = Core/src/emucore/elf/ElfParser.cxx; sourceTree = SOURCE_ROOT; };
+		1FAA6E3B7B8E1314B4106870 /* ElfUtil.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = ElfUtil.cxx; path = Core/src/emucore/elf/ElfUtil.cxx; sourceTree = SOURCE_ROOT; };
+		6417FA0018BAD179217A4906 /* VcsLib.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = VcsLib.cxx; path = Core/src/emucore/elf/VcsLib.cxx; sourceTree = SOURCE_ROOT; };
+		AA6B4BB10D4CF244A59EA767 /* AudioChannel.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = AudioChannel.cxx; path = Core/src/emucore/tia/AudioChannel.cxx; sourceTree = SOURCE_ROOT; };
+		9FB10317F38BF425A109ECB6 /* Audio.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Audio.cxx; path = Core/src/emucore/tia/Audio.cxx; sourceTree = SOURCE_ROOT; };
+		8303735E10EA953D6E17A0F6 /* Background.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Background.cxx; path = Core/src/emucore/tia/Background.cxx; sourceTree = SOURCE_ROOT; };
+		5C893ABE16DF6717AE18E742 /* Ball.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Ball.cxx; path = Core/src/emucore/tia/Ball.cxx; sourceTree = SOURCE_ROOT; };
+		19A14DC0EA490C9D16CE29E2 /* DrawCounterDecodes.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = DrawCounterDecodes.cxx; path = Core/src/emucore/tia/DrawCounterDecodes.cxx; sourceTree = SOURCE_ROOT; };
+		699FE1FE466A46650A6319E7 /* AbstractFrameManager.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = AbstractFrameManager.cxx; path = "Core/src/emucore/tia/frame-manager/AbstractFrameManager.cxx"; sourceTree = SOURCE_ROOT; };
+		51DD22B03F1B467B2D9059C7 /* FrameLayoutDetector.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = FrameLayoutDetector.cxx; path = "Core/src/emucore/tia/frame-manager/FrameLayoutDetector.cxx"; sourceTree = SOURCE_ROOT; };
+		1A9BCC6C985B1DA44C7FA7FC /* FrameManager.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = FrameManager.cxx; path = "Core/src/emucore/tia/frame-manager/FrameManager.cxx"; sourceTree = SOURCE_ROOT; };
+		701463256EECE777E0B1A5E4 /* JitterEmulation.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = JitterEmulation.cxx; path = "Core/src/emucore/tia/frame-manager/JitterEmulation.cxx"; sourceTree = SOURCE_ROOT; };
+		8B9A25848BB37579505F8A57 /* LatchedInput.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = LatchedInput.cxx; path = Core/src/emucore/tia/LatchedInput.cxx; sourceTree = SOURCE_ROOT; };
+		CAF225B0F7E7AA6DE2DAA108 /* Missile.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Missile.cxx; path = Core/src/emucore/tia/Missile.cxx; sourceTree = SOURCE_ROOT; };
+		83221190BAABA5B3E359A876 /* AnalogReadout.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = AnalogReadout.cxx; path = Core/src/emucore/tia/AnalogReadout.cxx; sourceTree = SOURCE_ROOT; };
+		C662219120B7F1CD5C83CBEF /* Player.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Player.cxx; path = Core/src/emucore/tia/Player.cxx; sourceTree = SOURCE_ROOT; };
+		76D219AA9C1AA1C18F2B9193 /* Playfield.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Playfield.cxx; path = Core/src/emucore/tia/Playfield.cxx; sourceTree = SOURCE_ROOT; };
+		18D00EC7E10DE6142BB70B3D /* TIASurface.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = TIASurface.cxx; path = Core/src/emucore/TIASurface.cxx; sourceTree = SOURCE_ROOT; };
+		3BA1374622EE2CBE6FFA6A21 /* TIA.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = TIA.cxx; path = Core/src/emucore/tia/TIA.cxx; sourceTree = SOURCE_ROOT; };
+		C2722F7615C4512DB89DE33B /* FSNodePOSIX.cxx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = FSNodePOSIX.cxx; path = Core/src/os/unix/FSNodePOSIX.cxx; sourceTree = SOURCE_ROOT; };
+		F6B56F082B5790A773A4FB99 /* StellaGameCore.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = StellaGameCore.mm; path = StellaGameCore.mm; sourceTree = SOURCE_ROOT; };
+		AE13F001A94A69953F2A9563 /* StellaGameCore.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = StellaGameCore.h; path = StellaGameCore.h; sourceTree = SOURCE_ROOT; };
+		199C428DA552087FBDED1024 /* OE2600SystemResponderClient.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = OE2600SystemResponderClient.h; path = Core/openemu/OE2600SystemResponderClient.h; sourceTree = SOURCE_ROOT; };
+		E4FD739E4151BAAD15C41906 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = SOURCE_ROOT; };
+		E954EFC60E76E6B409DDF629 /* ControlsPreference.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; name = ControlsPreference.xib; path = ControlsPreference.xib; sourceTree = SOURCE_ROOT; };
+		08E453279186CF91D494CB2D /* en */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = SOURCE_ROOT; };
+		D1297A812832EF730011C12E /* Stella.oecoreplugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Stella.oecoreplugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0F2468961CB8EEAC8A1050E /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		9FFA51C5D88E5E4FC53C62C2 /* OpenEmuBase.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenEmuBase.framework; path = OpenEmuBase.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B14164416D3A549E955B447 /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = System/Library/Frameworks/OpenGL.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7D5941E3441F561E13576873 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D3D01BFBCEB75CB6F5A3B15 /* Cocoa.framework in Frameworks */,
+				942DB81B0FC2CF6E72EEFA8A /* OpenEmuBase.framework in Frameworks */,
+				9F7237C846991983BACE5DA4 /* OpenGL.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		88932FD6DD0EDC80FBF1C921 = {
+			isa = PBXGroup;
+			children = (
+				62B422B76186ADE3B0C124D4 /* Classes */,
+				03AD86BE436AF07101E6D051 /* Resources */,
+				B5F8C239DB343219E528CAC2 /* Frameworks */,
+				7C8B46E1BE0338B0F04EEC14 /* Sources */,
+				C4E1BA22244072B6948DC015 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		62B422B76186ADE3B0C124D4 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				F6B56F082B5790A773A4FB99 /* StellaGameCore.mm */,
+				AE13F001A94A69953F2A9563 /* StellaGameCore.h */,
+				199C428DA552087FBDED1024 /* OE2600SystemResponderClient.h */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		03AD86BE436AF07101E6D051 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E4FD739E4151BAAD15C41906 /* Info.plist */,
+				2587AA8985F0B9D080FB03F3 /* InfoPlist.strings */,
+				E954EFC60E76E6B409DDF629 /* ControlsPreference.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		B5F8C239DB343219E528CAC2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A0F2468961CB8EEAC8A1050E /* Cocoa.framework */,
+				9FFA51C5D88E5E4FC53C62C2 /* OpenEmuBase.framework */,
+				8B14164416D3A549E955B447 /* OpenGL.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C4E1BA22244072B6948DC015 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D1297A812832EF730011C12E /* Stella.oecoreplugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7C8B46E1BE0338B0F04EEC14 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				CDC991CBD65AFE3DAFD7BF34 /* AudioQueue.cxx */,
+				EB671095CE7C27DE3D4D9EBA /* AudioSettings.cxx */,
+				FB3D67A286967E65E49EAC4B /* Base.cxx */,
+				3DAA09A09C7703B832803F33 /* Bezel.cxx */,
+				FA7B8DF39655D1D597D9CA6E /* DevSettingsHandler.cxx */,
+				2B04B567E5223C70059586C5 /* FpsMeter.cxx */,
+				7E6D43CDCBC2532A6DC3BDA5 /* JoyMap.cxx */,
+				A8FEDDE2B7E9EC2C1349268A /* KeyMap.cxx */,
+				8FC6D4C9454BBE3565EC912E /* Logger.cxx */,
+				CA34432A0417C5BC86670236 /* MouseControl.cxx */,
+				1CE2BEEED2C481BE29AA5696 /* PaletteHandler.cxx */,
+				787199CBFCE32FE931FBA650 /* PhosphorHandler.cxx */,
+				C092D07184B99B8FB0C6DDB2 /* PhysicalJoystick.cxx */,
+				40F0629F93B80CEEEAA47271 /* PJoystickHandler.cxx */,
+				A8F288050E29BA31E93CDE03 /* PKeyboardHandler.cxx */,
+				6F5C1F23C4E67A79EA3FF82B /* RewindManager.cxx */,
+				ED59D380BC6916E0714227A9 /* StaggeredLogger.cxx */,
+				96384A8ED95C74DF68C35609 /* StateManager.cxx */,
+				ADFC5ADBA58AD85B9F854041 /* TimerManager.cxx */,
+				BE890CA65AFC669063D7DB22 /* VideoModeHandler.cxx */,
+				35D4CEF8262B8F847D5981A3 /* AtariNTSC.cxx */,
+				428677B22FB768304E4974F3 /* NTSCFilter.cxx */,
+				4DC15E3DEB7E685DF821009A /* CompositeKeyValueRepository.cxx */,
+				11C56803D5C8901614670890 /* CompositeKVRJsonAdapter.cxx */,
+				3C59448AABB3954B732451D4 /* KeyValueRepositoryConfigfile.cxx */,
+				31055497913AD4734F27129A /* KeyValueRepositoryJsonFile.cxx */,
+				1440E2F6174F18BB426F516F /* KeyValueRepositoryPropertyFile.cxx */,
+				4BDF97A3DF1FCDDD5CBAE637 /* AtariVox.cxx */,
+				118CE5699B8F60452C4A47CC /* Bankswitch.cxx */,
+				22B4FC7A2B86DCBBB4ABF32C /* Booster.cxx */,
+				3515DE26BB24ABCF9EEB201E /* Cart.cxx */,
+				ACDC417F034471800E4852F1 /* CartCreator.cxx */,
+				0D13FF80DE6F0CB977A14DB0 /* CartDetector.cxx */,
+				9DB65CD4D47BC9FC61018C8C /* CartEnhanced.cxx */,
+				167BF1A1982598CD0345D83F /* Cart03E0.cxx */,
+				C06A31190BDC15D8DE24AE43 /* Cart0840.cxx */,
+				7094749472D547413B8EBD8C /* Cart0FA0.cxx */,
+				65CE07088E42F6409A1DBE18 /* Cart2K.cxx */,
+				64F265F8E76356F5E8706575 /* Cart3E.cxx */,
+				B52DDD7523034F0C4610501B /* Cart3EPlus.cxx */,
+				B18F0407AA920BE629A8EEA4 /* Cart3EX.cxx */,
+				6EA795EABB343EF72FECE6A9 /* Cart3F.cxx */,
+				20A10DACD324AF52264F7CD5 /* Cart4A50.cxx */,
+				7594D38BBD011A65ECA9BF42 /* Cart4K.cxx */,
+				42925D764AF6B01A8B7C95FB /* Cart4KSC.cxx */,
+				E6C23B0C78993C8C13B00794 /* CartAR.cxx */,
+				9EBA5F9B30B0EFAE0845305D /* CartARM.cxx */,
+				C6FBF0311A850F312CE04049 /* CartBF.cxx */,
+				C5E68060C193F629E8484B42 /* CartBFSC.cxx */,
+				7A3A173CBA59291C1A605EBB /* CartBUS.cxx */,
+				350B649C5E13D935D3EE6047 /* CartCDF.cxx */,
+				53CB1121BDFEF6D54DAD676C /* CartCM.cxx */,
+				4499342CD95401D2FE274BAA /* CartCTY.cxx */,
+				F076A26F4B8ECECC673238EA /* CartCV.cxx */,
+				2E9DE49669E4E82E3968D4F4 /* CartDF.cxx */,
+				B02D375A75C50EC5B9481E0C /* CartDFSC.cxx */,
+				262F4B2E0BFB92CE7208F543 /* CartDPC.cxx */,
+				69CC117C2D2599078DE82955 /* CartDPCPlus.cxx */,
+				3AF672C9347AD6196B73CD8F /* CartE0.cxx */,
+				0FCD66F634824A90E3E0B4E6 /* CartE7.cxx */,
+				868F6C9C78B58FB7F69DC441 /* CartEF.cxx */,
+				E62B0C3DFC22B5609D7CF7AB /* CartEFSC.cxx */,
+				950F8E5873C43BAF6547326D /* CartELF.cxx */,
+				7EBA605B7BC732DCF03C2658 /* CartF0.cxx */,
+				3E52BDB38EC753B016CD09FC /* CartF4.cxx */,
+				276404B619A860854FB8F0D9 /* CartF4SC.cxx */,
+				153B47450840598DA34029BB /* CartF6.cxx */,
+				907C9A0DD66D4168E267CE3E /* CartF6SC.cxx */,
+				A9CBFD581D0398E1CEFC0FD7 /* CartF8.cxx */,
+				6A7C1A605128AEA721CA9847 /* CartF8SC.cxx */,
+				F796E0AFE9E0C750FB5253C7 /* CartFA2.cxx */,
+				DA8E13520291B775BAA519E6 /* CartFA.cxx */,
+				9197837A79237C2C5EFDC2FA /* CartFC.cxx */,
+				61638BA67EBD0D17BE5A7C36 /* CartFE.cxx */,
+				D773D99BC00DB621F0ABB374 /* CartGL.cxx */,
+				DC324F459927CD11B3BAE147 /* CartJANE.cxx */,
+				4830829E799340C6A8C80D72 /* CartMDM.cxx */,
+				ED8884DFDF95F724B72F64B2 /* CartMVC.cxx */,
+				6A72F0B1004459A8564DB103 /* CartSB.cxx */,
+				BC118F767E73897613AD1D6C /* CartTVBoy.cxx */,
+				276176EC4771DE610E3F7562 /* CartUA.cxx */,
+				EA784648F5A015E31D5143E5 /* CartWD.cxx */,
+				5023DEF69D7359D138AD44B9 /* CartWF8.cxx */,
+				7617914362AF14C6D866FFE1 /* CartX07.cxx */,
+				CAE81C7DA538485824C44546 /* CompuMate.cxx */,
+				2EA2183F971B51AB6F0DAD7B /* Console.cxx */,
+				21625552C94A93242F4F02CC /* Control.cxx */,
+				F84F7017A42DFF2561E6E51F /* ControllerDetector.cxx */,
+				FFBC233B223B7B8BC2C51534 /* CortexM0.cxx */,
+				B36D3BF7DFDF50C1923CA6DD /* DispatchResult.cxx */,
+				3B51618278493EBD5AF2F1FA /* Driving.cxx */,
+				8067A8AE8A92A66D5B36B02F /* EmulationTiming.cxx */,
+				B5CB15DF73F4CFACE50AC72B /* EmulationWorker.cxx */,
+				4B93327E0178E3B6753ED947 /* EventHandler.cxx */,
+				16B51981DB3ED164ADC5953E /* FBSurface.cxx */,
+				1070460257E9300527FEE7DA /* FrameBuffer.cxx */,
+				3C76BD08B5BD3BE949C1D2AA /* FSNode.cxx */,
+				DD5AE76398D7239879792830 /* Genesis.cxx */,
+				9FD7025AEE0798ED71C8D060 /* GlobalKeyHandler.cxx */,
+				1143AD800D04559DFA321017 /* Joy2BPlus.cxx */,
+				DDC99DFEE10B00BE717B328B /* Joystick.cxx */,
+				D92294283BA0A43C8B6D43AE /* Keyboard.cxx */,
+				D4DE8A07ED1F568ED95093F5 /* KidVid.cxx */,
+				8D29ACAC3A5AAB8A76E3B95B /* Lightgun.cxx */,
+				23F4AC87AE035E88EA9D326F /* M6502.cxx */,
+				5ED446253B527389C602EB1B /* M6532.cxx */,
+				D0CC046C015610081C14E380 /* MD5.cxx */,
+				466512658ECCF0476D60B2BD /* MindLink.cxx */,
+				F3FA3C1BB2600C1BEE671C44 /* MT24LC256.cxx */,
+				31330782539E403895C57BF9 /* OSystem.cxx */,
+				3FEFC4C35269534B571E0C4A /* Paddles.cxx */,
+				BA1A0E869B7992BE08E77A5E /* PlusROM.cxx */,
+				1AF03BA5E3E85F4AEE8C35ED /* PointingDevice.cxx */,
+				106A2104A9FB5AF843E62732 /* Props.cxx */,
+				8F0D83170DC633A618376BBB /* PropsSet.cxx */,
+				C050CD4E83B3CBE28D58EB6E /* QuadTari.cxx */,
+				0289DF9D9162DA373D433B81 /* SaveKey.cxx */,
+				00304856821647079873FB91 /* Serializer.cxx */,
+				570AC50B73A136D13D8A7B33 /* Settings.cxx */,
+				9D53BF6017A10AEFC7E1ADAF /* Switches.cxx */,
+				AD46FCF10B0A62048F834C36 /* System.cxx */,
+				666E3741969370414235406D /* Thumbulator.cxx */,
+				06FD8D638DF83CA52295268F /* BusTransactionQueue.cxx */,
+				AF568101E11A4E12F37A6B9C /* ElfEnvironment.cxx */,
+				4320C87C6CC6060A6112788E /* ElfLinker.cxx */,
+				254780B455F5325BC6E3B9FC /* ElfParser.cxx */,
+				1FAA6E3B7B8E1314B4106870 /* ElfUtil.cxx */,
+				6417FA0018BAD179217A4906 /* VcsLib.cxx */,
+				AA6B4BB10D4CF244A59EA767 /* AudioChannel.cxx */,
+				9FB10317F38BF425A109ECB6 /* Audio.cxx */,
+				8303735E10EA953D6E17A0F6 /* Background.cxx */,
+				5C893ABE16DF6717AE18E742 /* Ball.cxx */,
+				19A14DC0EA490C9D16CE29E2 /* DrawCounterDecodes.cxx */,
+				699FE1FE466A46650A6319E7 /* AbstractFrameManager.cxx */,
+				51DD22B03F1B467B2D9059C7 /* FrameLayoutDetector.cxx */,
+				1A9BCC6C985B1DA44C7FA7FC /* FrameManager.cxx */,
+				701463256EECE777E0B1A5E4 /* JitterEmulation.cxx */,
+				8B9A25848BB37579505F8A57 /* LatchedInput.cxx */,
+				CAF225B0F7E7AA6DE2DAA108 /* Missile.cxx */,
+				83221190BAABA5B3E359A876 /* AnalogReadout.cxx */,
+				C662219120B7F1CD5C83CBEF /* Player.cxx */,
+				76D219AA9C1AA1C18F2B9193 /* Playfield.cxx */,
+				18D00EC7E10DE6142BB70B3D /* TIASurface.cxx */,
+				3BA1374622EE2CBE6FFA6A21 /* TIA.cxx */,
+				C2722F7615C4512DB89DE33B /* FSNodePOSIX.cxx */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C90366239F1B7B20B81FC25D /* Stella */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7F62D48D3D0E7DA20C867D8D /* Build configuration list for PBXNativeTarget "Stella" */;
+			buildPhases = (
+				F4E8A4C83BA40CF9467F3547 /* Resources */,
+				30860C9C14AB6C75B1219B28 /* Sources */,
+				7D5941E3441F561E13576873 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Stella;
+			productName = Stella;
+			productReference = D1297A812832EF730011C12E /* Stella.oecoreplugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1781F676DEDF5767F3243DB0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = 14106D35A17AD4574F55E1ED /* Build configuration list for PBXProject "Stella" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				English,
+				en,
+				Base,
+			);
+			mainGroup = 88932FD6DD0EDC80FBF1C921;
+			productRefGroup = C4E1BA22244072B6948DC015 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C90366239F1B7B20B81FC25D /* Stella */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F4E8A4C83BA40CF9467F3547 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8239C32CE6C78F9F93A67A1B /* InfoPlist.strings in Resources */,
+				1D446001D0228FEBD8E1712B /* ControlsPreference.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		30860C9C14AB6C75B1219B28 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6502B1514E2DF46D98203EE5 /* AudioQueue.cxx in Sources */,
+				66F5595BE7D4AC2348784F4D /* AudioSettings.cxx in Sources */,
+				DB5616D40406843DE4B802C1 /* Base.cxx in Sources */,
+				4FD72E10F85DF22E9580EF4E /* Bezel.cxx in Sources */,
+				9ACAC2758BD562D717F9E02C /* DevSettingsHandler.cxx in Sources */,
+				42A616B47DD0D22F7FEBFBD6 /* FpsMeter.cxx in Sources */,
+				89933AD33A8067C0E4C3C676 /* JoyMap.cxx in Sources */,
+				68AFF48CB08C5D72F275C4E3 /* KeyMap.cxx in Sources */,
+				B4DD5D8997666EE536497BFD /* Logger.cxx in Sources */,
+				186DD41D67F955394D8D83EC /* MouseControl.cxx in Sources */,
+				11A298ED41D6A39E4FB1EA07 /* PaletteHandler.cxx in Sources */,
+				9B09EEFD31F3985138A23532 /* PhosphorHandler.cxx in Sources */,
+				FA299241216CB98C337E8B24 /* PhysicalJoystick.cxx in Sources */,
+				4472CDCDFAD575CE8E4BCC5F /* PJoystickHandler.cxx in Sources */,
+				FFB020037EC7D538E34878BC /* PKeyboardHandler.cxx in Sources */,
+				C698A3BCBCF41D67BF330263 /* RewindManager.cxx in Sources */,
+				1281D1508A20C23537F4A32A /* StaggeredLogger.cxx in Sources */,
+				14EB22CBDD9B82E589ED8A04 /* StateManager.cxx in Sources */,
+				6A3A11375DF9A788110CDF00 /* TimerManager.cxx in Sources */,
+				6F72FACF23240535A1337664 /* VideoModeHandler.cxx in Sources */,
+				527C5A5EE58D15BDAC498743 /* AtariNTSC.cxx in Sources */,
+				F625C9EB1967EF032422C553 /* NTSCFilter.cxx in Sources */,
+				72FADDAC10DC387082684DF9 /* CompositeKeyValueRepository.cxx in Sources */,
+				F89BA3D494056F568FB3B129 /* CompositeKVRJsonAdapter.cxx in Sources */,
+				390CCEB7030152D1EE613C1C /* KeyValueRepositoryConfigfile.cxx in Sources */,
+				64CEB674A7BAE43E8C6019F0 /* KeyValueRepositoryJsonFile.cxx in Sources */,
+				51EC51038A026D20376B7A19 /* KeyValueRepositoryPropertyFile.cxx in Sources */,
+				4536606806B4BDB6DCE74E02 /* AtariVox.cxx in Sources */,
+				E04AF884E773520077737D0F /* Bankswitch.cxx in Sources */,
+				E6316AF1E54D14F38B5BDAC3 /* Booster.cxx in Sources */,
+				EA2C87AB31BA02E411E0EF87 /* Cart.cxx in Sources */,
+				71424A1F5A9832A089D0E994 /* CartCreator.cxx in Sources */,
+				70D0A2E467F50D34C0AAF13E /* CartDetector.cxx in Sources */,
+				1B4DEC9D8B04834588676918 /* CartEnhanced.cxx in Sources */,
+				82225BDE43AF56E075B8B0DD /* Cart03E0.cxx in Sources */,
+				9DCE527079CEAD5D79B8838F /* Cart0840.cxx in Sources */,
+				F4DC452BE15085419CC6904F /* Cart0FA0.cxx in Sources */,
+				DB3BB976D296826F9BAB9D11 /* Cart2K.cxx in Sources */,
+				8EC5295437F91D0CB6ED3C59 /* Cart3E.cxx in Sources */,
+				A3C1A3C430FA44203BF62038 /* Cart3EPlus.cxx in Sources */,
+				92BAB8BB03AC813BB3267D10 /* Cart3EX.cxx in Sources */,
+				5F5A95F6657B66E48F89FEDC /* Cart3F.cxx in Sources */,
+				9AD06C72D2BF3599AEF08C62 /* Cart4A50.cxx in Sources */,
+				DC5926E344184BA751D91AF5 /* Cart4K.cxx in Sources */,
+				1F2A8BB099E875AB224B7CCC /* Cart4KSC.cxx in Sources */,
+				26A078566D758A2CE35F3B5E /* CartAR.cxx in Sources */,
+				F87D6639C4C6C8D1E83BC1C2 /* CartARM.cxx in Sources */,
+				62F3EAA29FEA5F472FD3E618 /* CartBF.cxx in Sources */,
+				4FED270921A5D5EF75395529 /* CartBFSC.cxx in Sources */,
+				DA5262A0B8BD7CBD70CD71A7 /* CartBUS.cxx in Sources */,
+				47BF42604CC149FD88DB4C87 /* CartCDF.cxx in Sources */,
+				09F46385AF6A926FA508CAE8 /* CartCM.cxx in Sources */,
+				6BB036706D76FEE66A596118 /* CartCTY.cxx in Sources */,
+				92498A26EC26D1F20A395CE4 /* CartCV.cxx in Sources */,
+				5F92447A713B6A9C22B6DF8E /* CartDF.cxx in Sources */,
+				FAFFF6C416B1F77A1B8C41CE /* CartDFSC.cxx in Sources */,
+				1887C279701CDA6C2F6450D2 /* CartDPC.cxx in Sources */,
+				F92130854CD17BDC73EAA4AE /* CartDPCPlus.cxx in Sources */,
+				6E4E1474535EDFCE12B65A3E /* CartE0.cxx in Sources */,
+				4E2AFE1053A40D52B124EF52 /* CartE7.cxx in Sources */,
+				32DBCA0707AAA550DD7F5555 /* CartEF.cxx in Sources */,
+				28BE32D9293CA14ACB13B342 /* CartEFSC.cxx in Sources */,
+				9AC0BBD4A88745D3B6AB418B /* CartELF.cxx in Sources */,
+				F6BE3E3C3168A26D5E8AB501 /* CartF0.cxx in Sources */,
+				57014D013B60F24A10D7F54A /* CartF4.cxx in Sources */,
+				68390C1D36672F588E27901E /* CartF4SC.cxx in Sources */,
+				D1758F2EB438D0B7E9B26680 /* CartF6.cxx in Sources */,
+				B9E9DE98D94AD810894E9E24 /* CartF6SC.cxx in Sources */,
+				1DFA716E47AA1A8652979478 /* CartF8.cxx in Sources */,
+				8932127B35CFE04C8E57A0FE /* CartF8SC.cxx in Sources */,
+				E0FF56677FF4B4FFAECF05C9 /* CartFA2.cxx in Sources */,
+				AC8BFB58BB2EDDA5523FBC63 /* CartFA.cxx in Sources */,
+				ECA6DA033F4F9F46DE5D84C1 /* CartFC.cxx in Sources */,
+				356500334C5046D7A5EA84BD /* CartFE.cxx in Sources */,
+				3820BC34ABEA353D2CF0BF62 /* CartGL.cxx in Sources */,
+				FFA36B71D8E1DEDF8CBF4234 /* CartJANE.cxx in Sources */,
+				924FC03822F9DBEC17BA0D75 /* CartMDM.cxx in Sources */,
+				2D1F1BD7AE7786D61C92C23D /* CartMVC.cxx in Sources */,
+				610A25CD2E3891A247A11BC6 /* CartSB.cxx in Sources */,
+				51CD1853ACDF7A32F4C1FFFD /* CartTVBoy.cxx in Sources */,
+				46B77BE8E33665C6770005D3 /* CartUA.cxx in Sources */,
+				3EB71546F3FCBDD1F8D4B75C /* CartWD.cxx in Sources */,
+				3C7140A2C0A0D6561C29644D /* CartWF8.cxx in Sources */,
+				F02DE84B0B92E5D90512FD80 /* CartX07.cxx in Sources */,
+				ADCA885C91FEC314CC0CD3CF /* CompuMate.cxx in Sources */,
+				8E5E38FC223FEE42836A9249 /* Console.cxx in Sources */,
+				7EEE6F2311562673F9BE11D8 /* Control.cxx in Sources */,
+				44D36A38B6A13CBB4B5D173B /* ControllerDetector.cxx in Sources */,
+				551CC64EDCF05C72A0CAFF39 /* CortexM0.cxx in Sources */,
+				D5F6856AE76B42F2C3044645 /* DispatchResult.cxx in Sources */,
+				865D14F0F84B95C7F6295856 /* Driving.cxx in Sources */,
+				6858C0798DDB9B2F2E36E875 /* EmulationTiming.cxx in Sources */,
+				FD7789AFBC14E5A2DE1B5C3C /* EmulationWorker.cxx in Sources */,
+				2EAE56EE0DA95013D7DE8C10 /* EventHandler.cxx in Sources */,
+				304A828C6A75F9ED79072103 /* FBSurface.cxx in Sources */,
+				0A67F3F6FD68A87924A56429 /* FrameBuffer.cxx in Sources */,
+				D66CD85D378A3949EF26C013 /* FSNode.cxx in Sources */,
+				F2A7F37789569AF2BFD670AA /* Genesis.cxx in Sources */,
+				66E92A5D801ABEFB1C94EBAB /* GlobalKeyHandler.cxx in Sources */,
+				6E1E7E62460568761F7B3719 /* Joy2BPlus.cxx in Sources */,
+				BAE156A629C2DB20207868C1 /* Joystick.cxx in Sources */,
+				E52BFB4FB45A67B2281316EF /* Keyboard.cxx in Sources */,
+				31A3D739F5C250E2B5B4340A /* KidVid.cxx in Sources */,
+				002C78BF9826D7DFB7487D2D /* Lightgun.cxx in Sources */,
+				FB01B5012D670243F70FFB9A /* M6502.cxx in Sources */,
+				8D529E38015FC418C43273F2 /* M6532.cxx in Sources */,
+				64322B42B7FA75F11ADF2388 /* MD5.cxx in Sources */,
+				EDE98CE61BBB1ADE0B63071E /* MindLink.cxx in Sources */,
+				9061ED3D197E23115DA3EFFE /* MT24LC256.cxx in Sources */,
+				7105D893F075928F13EC0256 /* OSystem.cxx in Sources */,
+				8BAA673558D2036C8F5C98C9 /* Paddles.cxx in Sources */,
+				5B987B1BC049C2C8C54DA6B0 /* PlusROM.cxx in Sources */,
+				5FCFC9DB4794EB7BFE67D286 /* PointingDevice.cxx in Sources */,
+				4AA7A0C6994C0B96016443AB /* Props.cxx in Sources */,
+				0FF2C1C9F655E86659D4C0C7 /* PropsSet.cxx in Sources */,
+				889B1CD41C37DF54E2CBE39D /* QuadTari.cxx in Sources */,
+				CC0E9702824E65023B672FDE /* SaveKey.cxx in Sources */,
+				CFBAA63FA90953DD379CF33D /* Serializer.cxx in Sources */,
+				D28B29F565F6DB7D530050AB /* Settings.cxx in Sources */,
+				C48021BAAA243EA1580510E0 /* Switches.cxx in Sources */,
+				C1626025F0A4D5234651072B /* System.cxx in Sources */,
+				7A1906BCD9486FC135BD0C3F /* Thumbulator.cxx in Sources */,
+				F4415541DB928931BCB35713 /* BusTransactionQueue.cxx in Sources */,
+				AFA6A7B71535C28D337F7BBC /* ElfEnvironment.cxx in Sources */,
+				6605D593B01557CF20D35666 /* ElfLinker.cxx in Sources */,
+				25C89605D6D60D8C970C0DCE /* ElfParser.cxx in Sources */,
+				46A76B7009805C5166A42E5B /* ElfUtil.cxx in Sources */,
+				E07C582EDE5CBA6D4A06E223 /* VcsLib.cxx in Sources */,
+				727B74FFFE7A1C032AA4DCF6 /* AudioChannel.cxx in Sources */,
+				5BB3C31511DC9F70247956F4 /* Audio.cxx in Sources */,
+				5BA07A4AC08E1E6DC32227D0 /* Background.cxx in Sources */,
+				C829D6A7D18AD2F5ADDB85D4 /* Ball.cxx in Sources */,
+				8C3E31FBF7A3656FD7B3848D /* DrawCounterDecodes.cxx in Sources */,
+				84C92C68C9CF6B5E428295C5 /* AbstractFrameManager.cxx in Sources */,
+				0E4DE75F0ECE614D60E44370 /* FrameLayoutDetector.cxx in Sources */,
+				9A3997A0DD5436D11E734BE3 /* FrameManager.cxx in Sources */,
+				246FB71C469670F81248FD68 /* JitterEmulation.cxx in Sources */,
+				6181AA30B6F9033D21BDF43A /* LatchedInput.cxx in Sources */,
+				E864992E09FCC89F8CFEE16E /* Missile.cxx in Sources */,
+				182F810C0B3BB8D5DC4A3235 /* AnalogReadout.cxx in Sources */,
+				38FE1CAC3B70B14E1997BBEB /* Player.cxx in Sources */,
+				DEE500305B394F80096ACF05 /* Playfield.cxx in Sources */,
+				C8C723E06C34C7BD58EFA90E /* TIASurface.cxx in Sources */,
+				14D17822220BA0AF54464152 /* TIA.cxx in Sources */,
+				80514FC6E373BBEC2670E566 /* FSNodePOSIX.cxx in Sources */,
+				0618F8C00598A9DC21F99D15 /* StellaGameCore.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		2587AA8985F0B9D080FB03F3 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				08E453279186CF91D494CB2D /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D8A045AC7ECE0993B1DA2CCD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		D59C3432DC46498E98046531 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"NDEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		6C5477F5DE27FB09257BC989 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(BUILT_PRODUCTS_DIR)",
+				);
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					OPENEMU,
+					BSPF_MACOS,
+					SOUND_SUPPORT,
+					"HAVE_STDINT_H=1",
+					"HAVE_STRINGS_H=1",
+					"\"$(inherited)\"",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Core/openemu",
+					"$(SRCROOT)/Core/src",
+					"$(SRCROOT)/Core/src/common",
+					"$(SRCROOT)/Core/src/common/audio",
+					"$(SRCROOT)/Core/src/common/tv_filters",
+					"$(SRCROOT)/Core/src/emucore",
+					"$(SRCROOT)/Core/src/emucore/elf",
+					"$(SRCROOT)/Core/src/emucore/tia",
+					"$(SRCROOT)/Core/src/os/unix",
+					"$(SRCROOT)/Core/src/lib/json",
+					"$(SRCROOT)/Core/src/lib/httplib",
+				);
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"@loader_path/../Frameworks",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "org.openemu.${PRODUCT_NAME:identifier}";
+				PRODUCT_NAME = Stella;
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = oecoreplugin;
+			};
+			name = Debug;
+		};
+		665851D7CCEA403CAE3A184E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(BUILT_PRODUCTS_DIR)",
+				);
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					OPENEMU,
+					BSPF_MACOS,
+					SOUND_SUPPORT,
+					"HAVE_STDINT_H=1",
+					"HAVE_STRINGS_H=1",
+					"\"$(inherited)\"",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Core/openemu",
+					"$(SRCROOT)/Core/src",
+					"$(SRCROOT)/Core/src/common",
+					"$(SRCROOT)/Core/src/common/audio",
+					"$(SRCROOT)/Core/src/common/tv_filters",
+					"$(SRCROOT)/Core/src/emucore",
+					"$(SRCROOT)/Core/src/emucore/elf",
+					"$(SRCROOT)/Core/src/emucore/tia",
+					"$(SRCROOT)/Core/src/os/unix",
+					"$(SRCROOT)/Core/src/lib/json",
+					"$(SRCROOT)/Core/src/lib/httplib",
+				);
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"@loader_path/../Frameworks",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "org.openemu.${PRODUCT_NAME:identifier}";
+				PRODUCT_NAME = Stella;
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = oecoreplugin;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		14106D35A17AD4574F55E1ED /* Build configuration list for PBXProject "Stella" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8A045AC7ECE0993B1DA2CCD /* Debug */,
+				D59C3432DC46498E98046531 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7F62D48D3D0E7DA20C867D8D /* Build configuration list for PBXNativeTarget "Stella" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C5477F5DE27FB09257BC989 /* Debug */,
+				665851D7CCEA403CAE3A184E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1781F676DEDF5767F3243DB0 /* Project object */;
+}

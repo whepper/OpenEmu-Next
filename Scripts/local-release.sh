@@ -155,12 +155,11 @@ python3 Scripts/generate_core_feed.py \
     --tag cores \
     --expected-cores "${EXPECTED_CORES}"
 
-GENERATE_APPCAST="$(find "${repo_root}/DerivedData/SourcePackages/artifacts" -type f -name generate_appcast -print -quit)"
-if [[ -z "${GENERATE_APPCAST}" || ! -x "${GENERATE_APPCAST}" ]]; then
-    echo "error: could not locate Sparkle generate_appcast under DerivedData/SourcePackages/artifacts" >&2
+SPARKLE_BIN="${repo_root}/Vendor/Packages/Sparkle/Artifacts/bin"
+if [[ ! -x "${SPARKLE_BIN}/generate_appcast" ]]; then
+    echo "error: could not locate Sparkle generate_appcast under Vendor/Packages/Sparkle/Artifacts/bin" >&2
     exit 1
 fi
-SPARKLE_BIN="$(dirname "${GENERATE_APPCAST}")"
 
 FEED_DIR="${DIST_DIR}/feed-work"
 rm -rf "${FEED_DIR}"

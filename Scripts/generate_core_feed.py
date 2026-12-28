@@ -10,7 +10,7 @@ Everything generated here is published to the rolling GitHub ``cores`` release:
   * ``<slug>_<version>.zip``         - arm64 core plugin archive
 
 Only Python 3 standard library plus macOS ``ditto``, ``codesign`` and ``lipo``
-are required. Source plugin bundles and submodule files are never modified: a
+are required. Source plugin bundles and vendored source files are never modified: a
 staged copy is created to patch ``SUFeedURL`` and re-sign ad-hoc before zipping.
 """
 

@@ -13,7 +13,7 @@ The EdDSA key pair is created and stored in the maintainer's macOS Keychain
 under the dedicated account `openemu-next`:
 
 ```bash
-SPARKLE_BIN=DerivedData/SourcePackages/artifacts/sparkle/Sparkle/bin
+SPARKLE_BIN=Vendor/Packages/Sparkle/Artifacts/bin
 
 # Check for an existing public key
 "$SPARKLE_BIN/generate_keys" -p --account openemu-next
@@ -118,7 +118,7 @@ python3 Scripts/generate_core_feed.py \
 The generator validates that every Mach-O binary in every core plugin is
 arm64-only and fails otherwise, reports the core count, and checks for stable
 filename slug collisions. It patches `SUFeedURL` to our own appcast URL only in
-a staged copy of each plugin (never in source/submodule files), re-signs the
+a staged copy of each plugin (never in vendored source files), re-signs the
 staged copy ad-hoc, and then creates the zip. The generated XMLs and asset URLs
 all use the `--repository` and `--tag` inputs. The legacy
 `OpenEmu/OECoreListUpdater` tool for upstream per-core JSON lists is not used by
@@ -157,9 +157,8 @@ Or use **Actions → Release → Run workflow** with `version` (for example
 
 The `Release` workflow:
 
-1. Checks out the repository and recursively initializes submodules, rewriting
-   nested `git@github.com:` URLs (notably picodrive's libpicofe/cyclone
-   submodules) to HTTPS so CI can fetch them without SSH keys.
+1. Checks out the repository; all emulator cores, shader sources, and Swift
+   packages are vendored, so no submodules are fetched or initialized.
 2. Writes the resolved app version/build into `OpenEmu-Info.plist` before
    building.
 3. Builds the Release arm64 app and all cores with the `OpenEmu + Cores` scheme
@@ -231,16 +230,16 @@ The script mirrors the workflow:
 
 ### Core version bumps
 
-The core zips are built from the submodule checkouts used by the workflow, and
+The core zips are built from the vendored core sources in this repository, and
 the app compares `sparkle:version` (the plugin's `CFBundleVersion`) against the
 installed core version. Same-named core zips are replaced with the current
 build artifacts on every release to keep feed metadata and contents consistent,
 but installed-user updates still require bumping `CFBundleVersion`. When a core
 changes and should be offered as an update to existing users, bump that core
-plugin's `CFBundleVersion` in its source submodule (and update the submodule
-pointer in this repository). Changing only core source code without bumping
-`CFBundleVersion` leaves the appcast version unchanged, so `CoreUpdater` will
-not treat it as an update. Keep
+plugin's `CFBundleVersion` in its vendored source folder (see `SOURCES.md` for
+the origin and pinned commit of each source tree). Changing only core source
+code without bumping `CFBundleVersion` leaves the appcast version unchanged, so
+`CoreUpdater` will not treat it as an update. Keep
 `CFBundleShortVersionString` optional (it is emitted as
 `sparkle:shortVersionString` when present). If the set of built cores changes,
 update the `--expected-cores` value in the workflow.
