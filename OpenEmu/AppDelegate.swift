@@ -40,7 +40,7 @@ extension OEDBRom: CachedLastPlayedInfoItem {}
 class AppDelegate: NSObject {
     
     static let websiteAddress = "https://github.com/whepper/OpenEmu-Next"
-    static let userGuideAddress = "https://github.com/whepper/OpenEmu-Next/blob/master/README.md"
+    static let userGuideAddress = "https://github.com/whepper/OpenEmu-Next/wiki/User-guide"
     static let releaseNotesAddress = "https://github.com/whepper/OpenEmu-Next/releases"
     static let feedbackAddress = "https://github.com/whepper/OpenEmu-Next/issues"
     

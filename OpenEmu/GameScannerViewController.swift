@@ -28,7 +28,7 @@ import OpenEmuSystem
 final class GameScannerViewController: NSViewController {
 
     @objc public static let OEGameScannerToggleNotification = Notification.Name("OEGameScannerToggleNotification")
-    private static let importGuideURL = URL(string: "https://github.com/whepper/OpenEmu-Next/blob/master/README.md")!
+    private static let importGuideURL = URL(string: "https://github.com/whepper/OpenEmu-Next/wiki/User-guide:-Importing")!
 
     @IBOutlet weak var scannerView: NSView!
     
