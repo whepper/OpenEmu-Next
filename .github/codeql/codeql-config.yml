@@ -1,0 +1,10 @@
+name: "OpenEmu-Next CodeQL configuration"
+
+# The vendored Reicast emulator ships legacy Android and Chrome Native Client
+# shells that are never built by this project (macOS builds only the
+# shell/apple/emulator-osx target). Exclude them so CodeQL stays focused on
+# code that actually ships.
+paths-ignore:
+  - "Reicast/reicast-emulator/shell/android-studio/**"
+  - "Reicast/reicast-emulator/shell/nacl/**"
+  - "Reicast/reicast-emulator/shell/nacl_lin/**"
