@@ -9,7 +9,7 @@ assignees: ''
 
 Summary of issue
 
-Read https://github.com/OpenEmu/OpenEmu/wiki/Troubleshooting:-Reporting-problems
+Read https://github.com/whepper/OpenEmu-Next/wiki/Troubleshooting:-Reporting-problems
 
 # Steps to reproduce
 
